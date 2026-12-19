@@ -153,8 +153,7 @@ function About() {
             musicians in Paddington to chase a place in London’s music scene. The cost of living
             and the realities of the business eventually called for a rethink. He pivoted to
             DJing, but kept the bass around his neck, cueing disco tracks and firing slap-bass
-            lines over them in the spirit of Norman Cook. Different setting, same instinct:
-            make it move.
+            lines over them in the spirit of Norman Cook.
           </p>
         </div>
       </section>
