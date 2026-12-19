@@ -1,0 +1,451 @@
+# Aotearoa Music Makers — Wikipedia Enrichment Review
+
+## Summary Statistics
+- **Total seeded acts**: 443
+- **Valid Wikipedia music articles resolved**: 437/443 (98.6%) (6 missing/disambig/non-music, 43 redirected)
+- **Genre populated**: 381/443 (86.0%) — confidence: {'high': 323, 'medium': 58, 'low': 62}
+- **City populated**: 318/443 (71.8%)
+- **Region populated**: 328/443 (74.0%) — origin confidence: {'low': 115, 'high': 269, 'medium': 59}
+- **Original `bio_short` generated**: 437/443 (98.6%)
+- **Originality check (6-gram overlap vs. Wikipedia lead)**: 422/437 bios have zero 6-gram overlap (max shared 6-grams: 3, avg ratio: 0.0017)
+
+### Bio Length Scaling by Fame Tier
+- **iconic**: 20 acts — min 43w, avg 58.2w, max 74w
+- **well_known**: 86 acts — min 15w, avg 42.0w, max 59w
+- **moderate**: 190 acts — min 14w, avg 30.9w, max 41w
+- **lesser_known**: 141 acts — min 12w, avg 16.3w, max 23w
+
+### Wikimedia Commons Imagery (PD / CC0 + CC BY / CC BY-SA)
+Licence policy: Wikimedia Commons Public Domain / CC0 and CC BY / CC BY-SA are used. Fair-use and non-free local enwiki images stay excluded.
+- **PD / CC0 (unchanged)**: 25/443 (5.6%)
+- **CC BY / CC BY-SA included (attribution required)**: 157/443 (35.4%)
+- **Total acts with an image**: 182/443 (41.1%)
+- **CC candidates excluded (wrong subject or non-CC-BY licence)**: 7/443 (1.6%)
+- **Fair-use / local enwiki non-free only (excluded)**: 15/443 (3.4%)
+- **No image found**: 239/443 (54.0%)
+- **CC BY / CC BY-SA included but lacking a usable source URL**: 0
+- **CC licence breakdown**: {'CC BY-SA 2.0': 27, 'CC BY 2.0': 34, 'CC BY 3.0': 13, 'CC BY-SA 4.0': 29, 'CC BY 4.0': 26, 'CC BY-SA 3.0': 26, 'CC BY 2.5': 1, 'CC BY 3.0 nz': 1}
+
+## Genuine Public Domain / CC0 Images (unchanged)
+- **Bang Bang Eche** (`bang-bang-eche`) — `Public domain` — https://upload.wikimedia.org/wikipedia/commons/8/84/Bang%21_Bang%21_Eche%21_in_Wellington.jpg (source: https://commons.wikimedia.org/wiki/File:Bang!_Bang!_Eche!_in_Wellington.jpg)
+- **Rosina Buckman** (`rosina-buckman`) — `Public domain` — https://upload.wikimedia.org/wikipedia/commons/6/60/Singer_Rosina_Buckman_%28cropped%29.jpg (source: https://commons.wikimedia.org/wiki/File:Singer_Rosina_Buckman_(cropped).jpg)
+- **Shayne Carter** (`shayne-carter`) — `CC0` — https://upload.wikimedia.org/wikipedia/commons/8/87/Shayne_Carter_playing_guitar.jpg (source: https://commons.wikimedia.org/wiki/File:Shayne_Carter_playing_guitar.jpg)
+- **Drax Project** (`drax-project`) — `CC0` — https://upload.wikimedia.org/wikipedia/commons/9/90/Drax_Project_in_London.jpg (source: https://commons.wikimedia.org/wiki/File:Drax_Project_in_London.jpg)
+- **Ruby Frost** (`ruby-frost`) — `CC0` — https://upload.wikimedia.org/wikipedia/commons/f/fd/Rubyfrost.jpg (source: https://commons.wikimedia.org/wiki/File:Rubyfrost.jpg)
+- **Mika Haka** (`mika-haka`) — `CC0` — https://upload.wikimedia.org/wikipedia/commons/5/55/Mika_Haka_Black_and_white.jpg (source: https://commons.wikimedia.org/wiki/File:Mika_Haka_Black_and_white.jpg)
+- **Joan Hammond** (`joan-hammond`) — `Public domain` — https://upload.wikimedia.org/wikipedia/commons/e/ec/SLNSW_10099_Joan_Hammond_putting.jpg (source: https://commons.wikimedia.org/wiki/File:SLNSW_10099_Joan_Hammond_putting.jpg)
+- **Herbs** (`herbs`) — `Public domain` — https://upload.wikimedia.org/wikipedia/commons/3/38/Herbs_live_in_February_2009.JPG (source: https://commons.wikimedia.org/wiki/File:Herbs_live_in_February_2009.JPG)
+- **Fanny Howie** (`fanny-howie`) — `Public domain` — https://upload.wikimedia.org/wikipedia/commons/7/7a/Signed_photograph_of_Fanny_Rose_Howie%2C_about_1898_01_%28cropped%29.jpg (source: https://commons.wikimedia.org/wiki/File:Signed_photograph_of_Fanny_Rose_Howie,_about_1898_01_(cropped).jpg)
+- **Phil Joel** (`phil-joel`) — `Public domain` — https://upload.wikimedia.org/wikipedia/commons/4/45/Phil_Joel2.jpg (source: https://commons.wikimedia.org/wiki/File:Phil_Joel2.jpg)
+- **Kimbra** (`kimbra`) — `CC0` — https://upload.wikimedia.org/wikipedia/commons/8/87/Kimbra_in_concert%2C_February_2023.png (source: https://commons.wikimedia.org/wiki/File:Kimbra_in_concert,_February_2023.png)
+- **King Kapisi** (`king-kapisi`) — `CC0` — https://upload.wikimedia.org/wikipedia/commons/a/a2/Bill_Urale_MNZM_%28cropped%29.jpg (source: https://commons.wikimedia.org/wiki/File:Bill_Urale_MNZM_(cropped).jpg)
+- **Douglas Lilburn** (`douglas-lilburn`) — `Public domain` — https://upload.wikimedia.org/wikipedia/commons/a/aa/Douglas_Lilburn.jpg (source: https://commons.wikimedia.org/wiki/File:Douglas_Lilburn.jpg)
+- **John McGough** (`john-mcgough`) — `CC0` — https://upload.wikimedia.org/wikipedia/commons/b/b0/John-mcgough-nz-musician.jpg (source: https://commons.wikimedia.org/wiki/File:John-mcgough-nz-musician.jpg)
+- **Mi-Sex** (`mi-sex`) — `Public domain` — https://upload.wikimedia.org/wikipedia/commons/9/9d/Misex01.jpg (source: https://commons.wikimedia.org/wiki/File:Misex01.jpg)
+- **Suzanne Prentice** (`suzanne-prentice`) — `CC0` — https://upload.wikimedia.org/wikipedia/commons/4/4a/Suzanne_Prentice_CNZM_%28cropped%29.jpg (source: https://commons.wikimedia.org/wiki/File:Suzanne_Prentice_CNZM_(cropped).jpg)
+- **Princess Chelsea** (`princess-chelsea`) — `CC0` — https://upload.wikimedia.org/wikipedia/commons/5/58/Princess_Chelsea_2018.png (source: https://commons.wikimedia.org/wiki/File:Princess_Chelsea_2018.png)
+- **John Rowles** (`john-rowles`) — `CC0` — https://upload.wikimedia.org/wikipedia/commons/e/e4/John_Rowles.jpg (source: https://commons.wikimedia.org/wiki/File:John_Rowles.jpg)
+- **Bruce Russell** (`bruce-russell`) — `CC0` — https://upload.wikimedia.org/wikipedia/commons/e/e8/Bruce_Russell_ONZM_investiture.jpg (source: https://commons.wikimedia.org/wiki/File:Bruce_Russell_ONZM_investiture.jpg)
+- **Salmonella Dub** (`salmonella-dub`) — `Public domain` — https://upload.wikimedia.org/wikipedia/commons/f/f6/SalmonellaDub16.jpg (source: https://commons.wikimedia.org/wiki/File:SalmonellaDub16.jpg)
+- **Screaming Meemees** (`screaming-meemees`) — `CC0` — https://upload.wikimedia.org/wikipedia/commons/5/51/Screaming_Meemees_at_Auckland_War_Memorial_Museum.jpg (source: https://commons.wikimedia.org/wiki/File:Screaming_Meemees_at_Auckland_War_Memorial_Museum.jpg)
+- **Split Enz** (`split-enz`) — `Public domain` — https://upload.wikimedia.org/wikipedia/commons/f/fd/Split_Enz_%22Time_and_Tide%22_%281982_A%26M_publicity_photo%29.jpg (source: https://commons.wikimedia.org/wiki/File:Split_Enz_%22Time_and_Tide%22_(1982_A%26M_publicity_photo).jpg)
+- **Stellar*** (`stellar`) — `Public domain` — https://upload.wikimedia.org/wikipedia/commons/a/a5/BohRunga.jpg (source: https://commons.wikimedia.org/wiki/File:BohRunga.jpg)
+- **Dame Kiri Te Kanawa** (`dame-kiri-te-kanawa`) — `CC0` — https://upload.wikimedia.org/wikipedia/commons/0/0a/Kiri_Te_Kanawa_80th_birthday_%28cropped%29.jpg (source: https://commons.wikimedia.org/wiki/File:Kiri_Te_Kanawa_80th_birthday_(cropped).jpg)
+- **Margaret Urlich** (`margaret-urlich`) — `CC0` — https://upload.wikimedia.org/wikipedia/commons/c/c6/Urlichonstage.jpg (source: https://commons.wikimedia.org/wiki/File:Urlichonstage.jpg)
+
+## CC BY / CC BY-SA Images Included (157)
+
+### Sample CC BY / CC BY-SA entries
+- **The 3Ds** (`the-3ds`) — `CC BY-SA 2.0` — by Ewan Munro — https://upload.wikimedia.org/wikipedia/commons/9/9a/The_3Ds%2C_at_the_Windmill%2C_Blenheim_Gardens_%28Brixton%2C_London%29.jpg (source: https://commons.wikimedia.org/wiki/File:The_3Ds,_at_the_Windmill,_Blenheim_Gardens_(Brixton,_London).jpg)
+- **Chris Abrahams** (`chris-abrahams`) — `CC BY 2.0` — by bigiain Sydney, Australia — https://upload.wikimedia.org/wikipedia/commons/b/bd/Chris_Abrahams.jpg (source: https://commons.wikimedia.org/wiki/File:Chris_Abrahams.jpg)
+- **Adeaze** (`adeaze`) — `CC BY 3.0` — by The Cafe (Archive) — https://upload.wikimedia.org/wikipedia/commons/d/d5/Adeaze_on_The_Cafe.jpg (source: https://commons.wikimedia.org/wiki/File:Adeaze_on_The_Cafe.jpg)
+- **Rudy Adrian** (`rudy-adrian`) — `CC BY-SA 4.0` — by Grutness — https://upload.wikimedia.org/wikipedia/commons/5/5a/Rudy_Adrian_240515.png (source: https://commons.wikimedia.org/wiki/File:Rudy_Adrian_240515.png)
+- **Age Pryor** (`age-pryor`) — `CC BY 4.0` — by Robigalia — https://upload.wikimedia.org/wikipedia/commons/9/92/Age_Pryor_1.jpg (source: https://commons.wikimedia.org/wiki/File:Age_Pryor_1.jpg)
+- **Alien Weaponry** (`alien-weaponry`) — `CC BY-SA 2.0` — by Wendy Collings from Wellington, New Zealand — https://upload.wikimedia.org/wikipedia/commons/b/b4/Alien_Weaponry_306_%2851461636504%29.jpg (source: https://commons.wikimedia.org/wiki/File:Alien_Weaponry_306_(51461636504).jpg)
+- **Anika Moa** (`anika-moa`) — `CC BY 2.0` — by Brendon & Keryn Doran — https://upload.wikimedia.org/wikipedia/commons/8/8e/Anikamoa.png (source: https://commons.wikimedia.org/wiki/File:Anikamoa.png)
+- **Avalanche City** (`avalanche-city`) — `CC BY 3.0` — by The Cafe (Archive) — https://upload.wikimedia.org/wikipedia/commons/8/88/Dave_Baxter_on_The_Cafe.jpg (source: https://commons.wikimedia.org/wiki/File:Dave_Baxter_on_The_Cafe.jpg)
+
+### Full list
+- **The 3Ds** (`the-3ds`) — `CC BY-SA 2.0` — by Ewan Munro — File:The 3Ds, at the Windmill, Blenheim Gardens (Brixton, London).jpg — source: https://commons.wikimedia.org/wiki/File:The_3Ds,_at_the_Windmill,_Blenheim_Gardens_(Brixton,_London).jpg
+- **Chris Abrahams** (`chris-abrahams`) — `CC BY 2.0` — by bigiain Sydney, Australia — File:Chris Abrahams.jpg — source: https://commons.wikimedia.org/wiki/File:Chris_Abrahams.jpg
+- **Adeaze** (`adeaze`) — `CC BY 3.0` — by The Cafe (Archive) — File:Adeaze on The Cafe.jpg — source: https://commons.wikimedia.org/wiki/File:Adeaze_on_The_Cafe.jpg
+- **Rudy Adrian** (`rudy-adrian`) — `CC BY-SA 4.0` — by Grutness — File:Rudy Adrian 240515.png — source: https://commons.wikimedia.org/wiki/File:Rudy_Adrian_240515.png
+- **Age Pryor** (`age-pryor`) — `CC BY 4.0` — by Robigalia — File:Age Pryor 1.jpg — source: https://commons.wikimedia.org/wiki/File:Age_Pryor_1.jpg
+- **Alien Weaponry** (`alien-weaponry`) — `CC BY-SA 2.0` — by Wendy Collings from Wellington, New Zealand — File:Alien Weaponry 306 (51461636504).jpg — source: https://commons.wikimedia.org/wiki/File:Alien_Weaponry_306_(51461636504).jpg
+- **Anika Moa** (`anika-moa`) — `CC BY 2.0` — by Brendon & Keryn Doran — File:Anikamoa.png — source: https://commons.wikimedia.org/wiki/File:Anikamoa.png
+- **Avalanche City** (`avalanche-city`) — `CC BY 3.0` — by The Cafe (Archive) — File:Dave Baxter on The Cafe.jpg — source: https://commons.wikimedia.org/wiki/File:Dave_Baxter_on_The_Cafe.jpg — flags: subject_review
+- **The Bats** (`the-bats`) — `CC BY-SA 4.0` — by Max Johns — File:New Zealand band The Bats.jpg — source: https://commons.wikimedia.org/wiki/File:New_Zealand_band_The_Bats.jpg
+- **Beastwars** (`beastwars`) — `CC BY-SA 4.0` — by CoryHarris94 — File:Beastwars 2016.jpg — source: https://commons.wikimedia.org/wiki/File:Beastwars_2016.jpg
+- **Daniel Bedingfield** (`daniel-bedingfield`) — `CC BY 2.0` — by Web Summit — File:Daniel Bedingfield (54137573611) (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Daniel_Bedingfield_(54137573611)_(cropped).jpg
+- **Benee** (`benee`) — `CC BY 4.0` — by Camryn Harker — File:Benee at Laneway Festival 2026 (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Benee_at_Laneway_Festival_2026_(cropped).jpg
+- **Betchadupa** (`betchadupa`) — `CC BY-SA 2.0` — by Kris Krug at https://www.flickr.com/photos/kk — File:Liam Finn shot by Kris Krug.jpg — source: https://commons.wikimedia.org/wiki/File:Liam_Finn_shot_by_Kris_Krug.jpg — flags: subject_review
+- **The Beths** (`the-beths`) — `CC BY 2.0` — by David Lee from Redmond, WA, USA — File:The Beths (52617610120).jpg — source: https://commons.wikimedia.org/wiki/File:The_Beths_(52617610120).jpg
+- **Birchville Cat Motel** (`birchville-cat-motel`) — `CC BY 2.0` — by jaimelesfraises — File:Birchvillecm1.jpg — source: https://commons.wikimedia.org/wiki/File:Birchvillecm1.jpg
+- **The Black Seeds** (`the-black-seeds`) — `CC BY-SA 2.0` — by Mike Higgott — File:BlackSeeds1.jpg — source: https://commons.wikimedia.org/wiki/File:BlackSeeds1.jpg
+- **Ginny Blackmore** (`ginny-blackmore`) — `CC BY-SA 3.0` — by Lisa Kasha — File:GinnyBlackmoreProfile.png — source: https://commons.wikimedia.org/wiki/File:GinnyBlackmoreProfile.png
+- **Jack Body** (`jack-body`) — `CC BY-SA 4.0` — by Gareth Watkins — File:Jack Body.jpeg — source: https://commons.wikimedia.org/wiki/File:Jack_Body.jpeg
+- **Jonathan Bree** (`jonathan-bree`) — `CC BY-SA 4.0` — by Gareth Shute — File:Jonathan Bree.jpg — source: https://commons.wikimedia.org/wiki/File:Jonathan_Bree.jpg
+- **Broods** (`broods`) — `CC BY 2.0` — by Justin Higuchi — File:Broods.jpg — source: https://commons.wikimedia.org/wiki/File:Broods.jpg
+- **The Brunettes** (`the-brunettes`) — `CC BY 2.0` — by Maryanne Ventrice — File:TheBrunettes.jpg — source: https://commons.wikimedia.org/wiki/File:TheBrunettes.jpg
+- **Richard James Burgess** (`richard-james-burgess`) — `CC BY-SA 4.0` — by Joe Vitale 5 — File:Richard James Burgess.jpg — source: https://commons.wikimedia.org/wiki/File:Richard_James_Burgess.jpg
+- **Edwin Carr** (`edwin-carr`) — `CC BY-SA 3.0` — by Dominique ENON — File:Edwin Carr.jpg — source: https://commons.wikimedia.org/wiki/File:Edwin_Carr.jpg
+- **Che Fu** (`che-fu`) — `CC BY 4.0` — by New Zealand Government, Office of the Governor-General — File:Che Fu MNZM (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Che_Fu_MNZM_(cropped).jpg
+- **The Checks** (`the-checks`) — `CC BY-SA 2.0` — by Robyn2000 — File:The Checks play at Homegrown festival in Wellington, NZ Feb 2012.jpeg — source: https://commons.wikimedia.org/wiki/File:The_Checks_play_at_Homegrown_festival_in_Wellington,_NZ_Feb_2012.jpeg
+- **The Chills** (`the-chills`) — `CC BY 2.0` — by Greg Neate from Sussex, UK — File:The Chills (1989).jpg — source: https://commons.wikimedia.org/wiki/File:The_Chills_(1989).jpg
+- **Clap Clap Riot** (`clap-clap-riot`) — `CC BY-SA 2.0` — by Wendy Collings from Wellington, New Zealand — File:Clap Clap Riot 170 (51477172471).jpg — source: https://commons.wikimedia.org/wiki/File:Clap_Clap_Riot_170_(51477172471).jpg
+- **Jemaine Clement** (`jemaine-clement`) — `CC BY-SA 4.0` — by Bryan Berlin — File:Jemaine Clement at the 2026 Tribeca Festival -15 (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Jemaine_Clement_at_the_2026_Tribeca_Festival_-15_(cropped).jpg — flags: personality_rights_note
+- **The Clean** (`the-clean`) — `CC BY-SA 2.0` — by Ewan Munro from London, UK — File:The Clean 1.jpg — source: https://commons.wikimedia.org/wiki/File:The_Clean_1.jpg
+- **Ray Columbus** (`ray-columbus`) — `CC BY-SA 2.0` — by Archives New Zealand from New Zealand — File:Ray Columbus (27002761860) (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Ray_Columbus_(27002761860)_(cropped).jpg
+- **Crowded House** (`crowded-house`) — `CC BY 2.0` — by Mick Muise — File:Crowded House.jpg — source: https://commons.wikimedia.org/wiki/File:Crowded_House.jpg
+- **Annie Crummer** (`annie-crummer`) — `CC BY-SA 3.0` — by Charmed1977 — File:Annie Crummer in concert.jpg — source: https://commons.wikimedia.org/wiki/File:Annie_Crummer_in_concert.jpg
+- **The D4** (`the-d4`) — `CC BY-SA 2.0` — by Masao Nakagami — File:D4Band.jpg — source: https://commons.wikimedia.org/wiki/File:D4Band.jpg
+- **Dartz** (`dartz`) — `CC BY-SA 4.0` — by Kiwifan69 — File:DARTZperformance21.jpg — source: https://commons.wikimedia.org/wiki/File:DARTZperformance21.jpg
+- **The Datsuns** (`the-datsuns`) — `CC BY 2.0` — by THOR — File:TheDatsuns.jpg — source: https://commons.wikimedia.org/wiki/File:TheDatsuns.jpg
+- **Mark de Clive-Lowe** (`mark-de-clive-lowe`) — `CC BY-SA 3.0` — by Prunk — File:Mark de Clive-Lowe in Ljubljana, Slovenia by Jan Prunk (2013).JPG — source: https://commons.wikimedia.org/wiki/File:Mark_de_Clive-Lowe_in_Ljubljana,_Slovenia_by_Jan_Prunk_(2013).JPG
+- **Julia Deans** (`julia-deans`) — `CC BY 4.0` — by New Zealand Government, Office of the Governor-General — File:Julia Deans (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Julia_Deans_(cropped).jpg
+- **Delaney Davidson** (`delaney-davidson`) — `CC BY 4.0` — by Government House (New Zealand) https://gg.govt.nz/copyright-and-licensing — File:Black Sea, Golden Ladder album preview party DM1 3171-2 - Delaney Davidson.jpg — source: https://commons.wikimedia.org/wiki/File:Black_Sea,_Golden_Ladder_album_preview_party_DM1_3171-2_-_Delaney_Davidson.jpg
+- **The Dead C** (`the-dead-c`) — `CC BY 3.0` — by ARCHIVES-LIVE Ben Lx — File:DeadC2010.png — source: https://commons.wikimedia.org/wiki/File:DeadC2010.png
+- **Deja Voodoo** (`deja-voodoo`) — `CC BY-SA 2.0` — by Michael Coghlan from Adelaide, Australia — File:Deja Voodoo (32628120784).jpg — source: https://commons.wikimedia.org/wiki/File:Deja_Voodoo_(32628120784).jpg
+- **Devilskin** (`devilskin`) — `CC BY 3.0` — by The Cafe (Archive) — File:Jennie Skulander, Tony "Nail" Vincent on The Cafe.jpg — source: https://commons.wikimedia.org/wiki/File:Jennie_Skulander,_Tony_%22Nail%22_Vincent_on_The_Cafe.jpg
+- **Johnny Devlin** (`johnny-devlin`) — `CC BY 4.0` — by New Zealand Government, Office of the Governor-General — File:Johnny Devlin MNZM (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Johnny_Devlin_MNZM_(cropped).jpg
+- **Dimmer** (`dimmer`) — `CC BY-SA 3.0` — by Reesec69 — File:Dimmer 01.jpg — source: https://commons.wikimedia.org/wiki/File:Dimmer_01.jpg
+- **Disasteradio** (`disasteradio`) — `CC BY-SA 2.0` — by Wendy Collings from Wellington, New Zealand — File:Disasteradio 031 (51460718111).jpg — source: https://commons.wikimedia.org/wiki/File:Disasteradio_031_(51460718111).jpg
+- **Dave Dobbyn** (`dave-dobbyn`) — `CC BY 4.0` — by New Zealand Government, Office of the Governor-General — File:Sir Dave Dobbyn, April 2021.jpg — source: https://commons.wikimedia.org/wiki/File:Sir_Dave_Dobbyn,_April_2021.jpg
+- **Graeme Downes** (`graeme-downes`) — `CC BY 4.0` — by New Zealand Government, Office of the Governor-General — File:Graeme Downes MNZM (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Graeme_Downes_MNZM_(cropped).jpg
+- **Dr Kevorkian & the Suicide Machine** (`dr-kevorkian-and-the-suicide-machine`) — `CC BY-SA 3.0` — by jordan reyne — File:Jordanreyne-2013-04.jpg — source: https://commons.wikimedia.org/wiki/File:Jordanreyne-2013-04.jpg — flags: subject_review
+- **Dragon** (`dragon`) — `CC BY 2.0` — by Mandy Hall — File:Dragon at the ARIA Hall of Fame.jpg — source: https://commons.wikimedia.org/wiki/File:Dragon_at_the_ARIA_Hall_of_Fame.jpg
+- **Elemeno P** (`elemeno-p`) — `CC BY-SA 2.0` — by Steffen Rusten from Auckland, New Zealand — File:Elemenop.jpg — source: https://commons.wikimedia.org/wiki/File:Elemenop.jpg
+- **Evermore** (`evermore`) — `CC BY-SA 3.0` — by Flominator ( talk ) — File:Evermore in Freiburg 1010103.jpg — source: https://commons.wikimedia.org/wiki/File:Evermore_in_Freiburg_1010103.jpg
+- **Fat Freddy's Drop** (`fat-freddys-drop`) — `CC BY-SA 3.0` — by Sanellie — File:Fat Freddys Drop Group Photo.jpg — source: https://commons.wikimedia.org/wiki/File:Fat_Freddys_Drop_Group_Photo.jpg
+- **Fazerdaze** (`fazerdaze`) — `CC BY-SA 4.0` — by Chensiyuan — File:1 fazerdaze singapore 2023.jpg — source: https://commons.wikimedia.org/wiki/File:1_fazerdaze_singapore_2023.jpg
+- **The Feelers** (`the-feelers`) — `CC BY 2.0` — by Mark — File:The Feelers.jpg — source: https://commons.wikimedia.org/wiki/File:The_Feelers.jpg
+- **Liam Finn** (`liam-finn`) — `CC BY-SA 3.0` — by Mike Walen — File:Liam Mullane Finn.jpg — source: https://commons.wikimedia.org/wiki/File:Liam_Mullane_Finn.jpg
+- **Neil Finn** (`neil-finn`) — `CC BY 2.0` — by Raph_PH — File:FlMacWerchter080619 16 (49921108512) (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:FlMacWerchter080619_16_(49921108512)_(cropped).jpg — flags: subject_review
+- **Tim Finn** (`tim-finn`) — `CC BY 2.0` — by Stuart Sevastos — File:Tim Finn @ Sir Stewart Bovell Park (8 1 12) (6693050143).jpg — source: https://commons.wikimedia.org/wiki/File:Tim_Finn_@_Sir_Stewart_Bovell_Park_(8_1_12)_(6693050143).jpg
+- **Flight of the Conchords** (`flight-of-the-conchords`) — `CC BY 2.0` — by Raph_PH — File:Flight Of The Conchords - Soho Theatre - Sunday 25th February 2018 ConchordsSoho250218-7 (38761512730) (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Flight_Of_The_Conchords_-_Soho_Theatre_-_Sunday_25th_February_2018_ConchordsSoho250218-7_(38761512730)_(cropped).jpg
+- **Fly My Pretties** (`fly-my-pretties`) — `CC BY-SA 2.0` — by Kristina D.C. Hoeppner — File:Fly My Pretties 2013.jpg — source: https://commons.wikimedia.org/wiki/File:Fly_My_Pretties_2013.jpg
+- **Brooke Fraser** (`brooke-fraser`) — `CC BY 2.0` — by Justin Higuchi from Los Angeles, CA, USA — File:Brooke Fraser 01 29 2015 -24 (16237699620).jpg — source: https://commons.wikimedia.org/wiki/File:Brooke_Fraser_01_29_2015_-24_(16237699620).jpg
+- **From Scratch** (`from-scratch`) — `CC BY-SA 4.0` — by Schwede66 — File:From Scratch 923.jpg — source: https://commons.wikimedia.org/wiki/File:From_Scratch_923.jpg
+- **Fur Patrol** (`fur-patrol`) — `CC BY 3.0` — by Ratpony — File:Starrynights7.jpg — source: https://commons.wikimedia.org/wiki/File:Starrynights7.jpg
+- **Futurians** (`futurians`) — `CC BY 2.5` — by Sheridan Dickson — File:Futurians.jpg — source: https://commons.wikimedia.org/wiki/File:Futurians.jpg
+- **Goldenhorse** (`goldenhorse`) — `CC BY 2.0` — by Digging For Fire — File:Goldenhorse 2005.jpg — source: https://commons.wikimedia.org/wiki/File:Goldenhorse_2005.jpg
+- **Nathan Haines** (`nathan-haines`) — `CC BY 2.0` — by Mark — File:Nathan Haines.jpg — source: https://commons.wikimedia.org/wiki/File:Nathan_Haines.jpg
+- **Ria Hall** (`ria-hall`) — `CC BY 2.0` — by US Embassy from New Zealand — File:Wahine Toa Leadership Conference, October 28 2016 (29981680323).jpg — source: https://commons.wikimedia.org/wiki/File:Wahine_Toa_Leadership_Conference,_October_28_2016_(29981680323).jpg
+- **Hammond Gamble** (`hammond-gamble`) — `CC BY-SA 4.0` — by Timothy Barnett — File:Hammond Gamble.jpg — source: https://commons.wikimedia.org/wiki/File:Hammond_Gamble.jpg
+- **John Hanlon** (`john-hanlon`) — `CC BY-SA 3.0` — by The original uploader was Pcaabplroa at Wikipedia . — File:John hanlon.jpg — source: https://commons.wikimedia.org/wiki/File:John_hanlon.jpg
+- **Aldous Harding** (`aldous-harding`) — `CC BY-SA 4.0` — by Quejaytee — File:Aldous Harding at the 2026 Montreux Jazz Festival 04.jpg — source: https://commons.wikimedia.org/wiki/File:Aldous_Harding_at_the_2026_Montreux_Jazz_Festival_04.jpg — flags: personality_rights_note
+- **Headless Chickens** (`headless-chickens`) — `CC BY-SA 3.0` — by YSSYguy at English Wikipedia — File:ChickensHomebake.JPG — source: https://commons.wikimedia.org/wiki/File:ChickensHomebake.JPG
+- **Head Like A Hole** (`head-like-a-hole`) — `CC BY-SA 3.0` — by Hemi23 — File:Head Like a Hole band photo.jpg — source: https://commons.wikimedia.org/wiki/File:Head_Like_a_Hole_band_photo.jpg
+- **Home Brew** (`home-brew`) — `CC BY-SA 2.0` — by Robyn2000 — File:Home Brew, Homegrown festival, Wellington, 2012.jpg — source: https://commons.wikimedia.org/wiki/File:Home_Brew,_Homegrown_festival,_Wellington,_2012.jpg
+- **Calum Hood** (`calum-hood`) — `CC BY-SA 4.0` — by Misha Buzadji — File:Calum Hood (5 Seconds of Summer) at The O2 Arena, London, 2 April 2026 (17).jpg — source: https://commons.wikimedia.org/wiki/File:Calum_Hood_(5_Seconds_of_Summer)_at_The_O2_Arena,_London,_2_April_2026_(17).jpg
+- **Horomona Horo** (`horomona-horo`) — `CC BY 4.0` — by New Zealand Government, Office of the Governor-General — File:Horomona Horo (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Horomona_Horo_(cropped).jpg
+- **House of Shem** (`house-of-shem`) — `CC BY 3.0` — by Mjdrysdale — File:House of Shem.jpg — source: https://commons.wikimedia.org/wiki/File:House_of_Shem.jpg
+- **Howard Morrison Quartet** (`howard-morrison-quartet`) — `CC BY 4.0` — by Rykenberg Photography — File:Howard Morrison Quartet at the Crystal Palace Ballroom, Mt Eden Road, 1959 (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Howard_Morrison_Quartet_at_the_Crystal_Palace_Ballroom,_Mt_Eden_Road,_1959_(cropped).jpg
+- **Al Hunter** (`al-hunter`) — `CC BY-SA 3.0` — by Sinzt ( talk ) — File:Al hunter.jpg — source: https://commons.wikimedia.org/wiki/File:Al_hunter.jpg
+- **I Am Giant** (`i-am-giant`) — `CC BY-SA 4.0` — by 4possm — File:I Am Giant 2017.jpg — source: https://commons.wikimedia.org/wiki/File:I_Am_Giant_2017.jpg
+- **Greg Johnson** (`greg-johnson`) — `CC BY-SA 2.0` — by Wendy Collings from Wellington, New Zealand — File:Greg Johnson 200 (51477403658).jpg — source: https://commons.wikimedia.org/wiki/File:Greg_Johnson_200_(51477403658).jpg
+- **Katchafire** (`katchafire`) — `CC BY-SA 4.0` — by Ciell — File:ZC22 Katchafire (4).jpg — source: https://commons.wikimedia.org/wiki/File:ZC22_Katchafire_(4).jpg
+- **Kids of 88** (`kids-of-88`) — `CC BY-SA 3.0` — by Catherine Conroy, Online Marketing, Sony Music Entertainment — File:KIDSOF88final.jpg — source: https://commons.wikimedia.org/wiki/File:KIDSOF88final.jpg
+- **Eliza Keil** (`eliza-keil`) — `CC BY 4.0` — by Rykenberg Photography — File:Studio portrait of singer Eliza Keil, 1968 - 2 (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Studio_portrait_of_singer_Eliza_Keil,_1968_-_2_(cropped).jpg
+- **Chris Knox** (`chris-knox`) — `CC BY-SA 4.0` — by Spmp1970 — File:Chrisknox.jpg — source: https://commons.wikimedia.org/wiki/File:Chrisknox.jpg
+- **Ladi6** (`ladi6`) — `CC BY 2.0` — by Trey Guinn , Penyulap — File:Ladi 6tc.jpg — source: https://commons.wikimedia.org/wiki/File:Ladi_6tc.jpg
+- **Ladyhawke** (`ladyhawke`) — `CC BY 2.0` — by Matt Dinnery from Sunderland, United Kingdom — File:Evolution Festival 2009.jpg — source: https://commons.wikimedia.org/wiki/File:Evolution_Festival_2009.jpg
+- **Shona Laing** (`shona-laing`) — `CC BY-SA 3.0` — by Dramatic — File:Shona Laing.jpg — source: https://commons.wikimedia.org/wiki/File:Shona_Laing.jpg
+- **Like A Storm** (`like-a-storm`) — `CC BY-SA 4.0` — by AnarchistiCookie — File:Chris playing the didgeridoo live.jpg — source: https://commons.wikimedia.org/wiki/File:Chris_playing_the_didgeridoo_live.jpg — flags: subject_review
+- **Lorde** (`lorde`) — `CC BY 4.0` — by Raph_PH — File:Lorde Glasto2025-9 (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Lorde_Glasto2025-9_(cropped).jpg
+- **Eddie Low** (`eddie-low`) — `CC BY 2.0` — by Archives New Zealand — File:Eddie Low in 1970s.png — source: https://commons.wikimedia.org/wiki/File:Eddie_Low_in_1970s.png
+- **Jordan Luck** (`jordan-luck`) — `CC BY 4.0` — by New Zealand Government, Office of the Governor-General — File:Jordan Luck MNZM (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Jordan_Luck_MNZM_(cropped).jpg
+- **Tim Maddren** (`tim-maddren`) — `CC BY 4.0` — by Tim Navarro — File:Tim Maddren.jpg — source: https://commons.wikimedia.org/wiki/File:Tim_Maddren.jpg
+- **Malvina Major** (`malvina-major`) — `CC BY 4.0` — by New Zealand Government, Office of the Governor-General — File:Malvina Major ONZ 2018 (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Malvina_Major_ONZ_2018_(cropped).jpg
+- **Marlon Williams** (`marlon-williams`) — `CC BY 2.0` — by Bruce Baker — File:Marlon Williams.jpg — source: https://commons.wikimedia.org/wiki/File:Marlon_Williams.jpg
+- **Moana Maree Maniapoto** (`moana-maree-maniapoto`) — `CC BY 3.0` — by The Cafe (Archive) — File:Moana Maniapoto on The Cafe.jpg — source: https://commons.wikimedia.org/wiki/File:Moana_Maniapoto_on_The_Cafe.jpg
+- **Dennis Marsh** (`dennis-marsh`) — `CC BY 4.0` — by New Zealand Government, Office of the Governor-General — File:Dennis Marsh MNZM (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Dennis_Marsh_MNZM_(cropped).jpg
+- **Elizabeth Marvelly** (`elizabeth-marvelly`) — `CC BY 4.0` — by New Zealand Government, Office of the Governor-General — File:Lizzie Marvelly 2018 (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Lizzie_Marvelly_2018_(cropped).jpg
+- **Ricky May** (`ricky-may`) — `CC BY 4.0` — by Rykenberg Photography — File:Ricky May at the Colony Club, Nelson Street, 1961 (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Ricky_May_at_the_Colony_Club,_Nelson_Street,_1961_(cropped).jpg
+- **Jamie McDell** (`jamie-mcdell`) — `CC BY 3.0` — by The Cafe (Archive) — File:Jamie McDell on The Cafe.jpg — source: https://commons.wikimedia.org/wiki/File:Jamie_McDell_on_The_Cafe.jpg
+- **Bret McKenzie** (`bret-mckenzie`) — `CC BY-SA 2.0` — by Mingle Media TV — File:Bret McKenzie Muppets Most Wanted Premiere (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Bret_McKenzie_Muppets_Most_Wanted_Premiere_(cropped).jpg
+- **Ryan McPhun and the Ruby Suns** (`ryan-mcphun-and-the-ruby-suns`) — `CC BY 2.0` — by rawkblog.blogspot.com — File:TheRubySuns.jpg — source: https://commons.wikimedia.org/wiki/File:TheRubySuns.jpg
+- **Midnight Youth** (`midnight-youth`) — `CC BY-SA 2.0` — by techedlive — File:Midnight Youth.jpg — source: https://commons.wikimedia.org/wiki/File:Midnight_Youth.jpg
+- **Mild Orange** (`mild-orange`) — `CC BY-SA 4.0` — by OhHelloRememberMe — File:Baden2019.jpg — source: https://commons.wikimedia.org/wiki/File:Baden2019.jpg
+- **The Mint Chicks** (`the-mint-chicks`) — `CC BY-SA 2.0` — by Flickr user pumicehead / Brent Simpson — File:Mint Chicks.jpg — source: https://commons.wikimedia.org/wiki/File:Mint_Chicks.jpg
+- **Misfits of Science** (`misfits-of-science`) — `CC BY 4.0` — by MisfitsofScience — File:MOS MMMHMM.png — source: https://commons.wikimedia.org/wiki/File:MOS_MMMHMM.png
+- **Moana and the Moahunters** (`moana-and-the-moahunters`) — `CC BY 3.0` — by The Cafe (Archive) — File:Moana Maniapoto on The Cafe.jpg — source: https://commons.wikimedia.org/wiki/File:Moana_Maniapoto_on_The_Cafe.jpg
+- **Connan Mockasin** (`connan-mockasin`) — `CC BY 2.0` — by Paul Hudson — File:Connan Mockasin 2011.jpg — source: https://commons.wikimedia.org/wiki/File:Connan_Mockasin_2011.jpg
+- **The Mockers** (`the-mockers`) — `CC BY-SA 2.0` — by Wendy Collings from Wellington, New Zealand — File:The Mockers 205 (51459312957).jpg — source: https://commons.wikimedia.org/wiki/File:The_Mockers_205_(51459312957).jpg
+- **Willy Moon** (`willy-moon`) — `CC BY-SA 3.0` — by aarosenthal — File:Willy Moon Midi 2012.jpg — source: https://commons.wikimedia.org/wiki/File:Willy_Moon_Midi_2012.jpg
+- **Jenny Morris** (`jenny-morris`) — `CC BY-SA 2.0` — by Eva Rinaldi — File:Jenny Morris at APRA Music Awards 2012.jpg — source: https://commons.wikimedia.org/wiki/File:Jenny_Morris_at_APRA_Music_Awards_2012.jpg
+- **Mt Eden** (`mt-eden`) — `CC BY-SA 4.0` — by Mtedendnb08 — File:Mt. Eden.jpg — source: https://commons.wikimedia.org/wiki/File:Mt._Eden.jpg
+- **Muroki** (`muroki`) — `CC BY 4.0` — by Gwlanog — File:Muroki 2024.jpg — source: https://commons.wikimedia.org/wiki/File:Muroki_2024.jpg
+- **Warwick Murray** (`warwick-murray`) — `CC BY-SA 4.0` — by Wozza1972 — File:Warwick Murray, PhD.jpg — source: https://commons.wikimedia.org/wiki/File:Warwick_Murray,_PhD.jpg
+- **The Naked and Famous** (`the-naked-and-famous`) — `CC BY-SA 4.0` — by Jax 0677 — File:The Naked And Famous 2016 003.jpg — source: https://commons.wikimedia.org/wiki/File:The_Naked_And_Famous_2016_003.jpg
+- **The Narcs** (`the-narcs`) — `CC BY 3.0` — by The Cafe (Archive) — File:Liam Ryan, Tony Waine on The Cafe.jpg — source: https://commons.wikimedia.org/wiki/File:Liam_Ryan,_Tony_Waine_on_The_Cafe.jpg
+- **Tami Neilson** (`tami-neilson`) — `CC BY-SA 2.0` — by Andrew Lorien — File:Tami Neilson.jpg — source: https://commons.wikimedia.org/wiki/File:Tami_Neilson.jpg
+- **Mike Nock** (`mike-nock`) — `CC BY-SA 2.0` — by Andrew Lorien — File:Mike Nock.jpg — source: https://commons.wikimedia.org/wiki/File:Mike_Nock.jpg
+- **Simon O'Neill** (`simon-oneill`) — `CC BY 2.0` — by Siegfried1971 — File:Simon O'Neill, Tenor.jpg — source: https://commons.wikimedia.org/wiki/File:Simon_O%27Neill,_Tenor.jpg
+- **Opshop** (`opshop`) — `CC BY-SA 2.0` — by techedlive — File:Opshop.jpg — source: https://commons.wikimedia.org/wiki/File:Opshop.jpg
+- **Rosy Parlane** (`rosy-parlane`) — `CC BY 2.0` — by Sheridan Dickson — File:Rosy Parlane, Port Chalmers 2011.jpg — source: https://commons.wikimedia.org/wiki/File:Rosy_Parlane,_Port_Chalmers_2011.jpg
+- **Payola** (`payola`) — `CC BY-SA 3.0` — by unknown — File:Sophia Tupuola.jpg — source: https://commons.wikimedia.org/wiki/File:Sophia_Tupuola.jpg
+- **The Phoenix Foundation** (`the-phoenix-foundation`) — `CC BY-SA 2.0` — by Emily Walker — File:Sam, Luke & Conrad.jpg — source: https://commons.wikimedia.org/wiki/File:Sam,_Luke_%26_Conrad.jpg
+- **Anita Prime** (`anita-prime`) — `CC BY 4.0` — by New Zealand Government, Office of the Governor-General — File:Anita Prime QSM (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Anita_Prime_QSM_(cropped).jpg
+- **Push Push** (`push-push`) — `CC BY-SA 4.0` — by WikiMediaNZ — File:Push Push Photo 1.jpg — source: https://commons.wikimedia.org/wiki/File:Push_Push_Photo_1.jpg
+- **John Rae** (`john-rae`) — `CC BY-SA 4.0` — by Jock rae — File:John Rae musician-composer.jpg — source: https://commons.wikimedia.org/wiki/File:John_Rae_musician-composer.jpg
+- **Nadia Reid** (`nadia-reid`) — `CC BY-SA 2.0` — by Kevin Prince — File:Nadia sings (50662622467).jpg — source: https://commons.wikimedia.org/wiki/File:Nadia_sings_(50662622467).jpg
+- **The Renderers** (`the-renderers`) — `CC BY-SA 4.0` — by Smallestbeast — File:The Renderers, The Redwood, Los Angeles 2014.jpg — source: https://commons.wikimedia.org/wiki/File:The_Renderers,_The_Redwood,_Los_Angeles_2014.jpg
+- **Jordan Reyne** (`jordan-reyne`) — `CC BY-SA 3.0` — by jordan reyne — File:Jordanreyne-2013-04.jpg — source: https://commons.wikimedia.org/wiki/File:Jordanreyne-2013-04.jpg
+- **The Ruby Suns** (`the-ruby-suns`) — `CC BY 2.0` — by rawkblog.blogspot.com — File:TheRubySuns.jpg — source: https://commons.wikimedia.org/wiki/File:TheRubySuns.jpg
+- **Dane Rumble** (`dane-rumble`) — `CC BY-SA 3.0` — by Taifarious1 — File:Dane Rumble, Sky Tower Concert 26-3-10 .jpg — source: https://commons.wikimedia.org/wiki/File:Dane_Rumble,_Sky_Tower_Concert_26-3-10_.jpg
+- **Bic Runga** (`bic-runga`) — `CC BY 3.0` — by Nick Chappell — File:Runga2 small.jpg — source: https://commons.wikimedia.org/wiki/File:Runga2_small.jpg
+- **Savage** (`savage`) — `CC BY-SA 3.0` — by Rishi C — File:Savage Deceptikonz 2007 (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Savage_Deceptikonz_2007_(cropped).jpg
+- **Scribe** (`scribe`) — `CC BY-SA 2.0` — by GFC Films — File:Scribe New Zealand Rapper 2019 (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Scribe_New_Zealand_Rapper_2019_(cropped).jpg
+- **Shepherds Reign** (`shepherds-reign`) — `CC BY 3.0` — by The Cafe (Archive) — File:Shepherds Reign on The Cafe.jpg — source: https://commons.wikimedia.org/wiki/File:Shepherds_Reign_on_The_Cafe.jpg
+- **Shihad** (`shihad`) — `CC BY 2.0` — by Que Sara Sera — File:Shihad - 2016.jpg — source: https://commons.wikimedia.org/wiki/File:Shihad_-_2016.jpg
+- **Shocking Pinks** (`shocking-pinks`) — `CC BY 2.0` — by Paul Hudson from United Kingdom — File:Rockaway Beach Day 3 Shocking Pinks (22094233892).jpg — source: https://commons.wikimedia.org/wiki/File:Rockaway_Beach_Day_3_Shocking_Pinks_(22094233892).jpg
+- **Six60** (`six60`) — `CC BY-SA 3.0` — by Six60 — File:Six60 homegrown 2012.JPG — source: https://commons.wikimedia.org/wiki/File:Six60_homegrown_2012.JPG
+- **SJD** (`sjd`) — `CC BY-SA 4.0` — by GreekDuke2 — File:SJD in a screenshot in his West Auckland HQ, 2015.png — source: https://commons.wikimedia.org/wiki/File:SJD_in_a_screenshot_in_his_West_Auckland_HQ,_2015.png
+- **Slim** (`slim`) — `CC BY-SA 4.0` — by Chamwad — File:Slim media photo Chch bluewall.jpg — source: https://commons.wikimedia.org/wiki/File:Slim_media_photo_Chch_bluewall.jpg
+- **Jon Stevens** (`jon-stevens`) — `CC BY-SA 3.0` — by Jon Stevens — File:Jon Stevens.jpg — source: https://commons.wikimedia.org/wiki/File:Jon_Stevens.jpg
+- **Straitjacket Fits** (`straitjacket-fits`) — `CC BY 3.0 nz` — by Unknown photographer — File:Straitjacket Fits 1991.jpg — source: https://commons.wikimedia.org/wiki/File:Straitjacket_Fits_1991.jpg
+- **Tiki Taane** (`tiki-taane`) — `CC BY 4.0` — by Wiremu Stadtwald Demchick — File:Tiki Taane at Soundsplash 03.JPG — source: https://commons.wikimedia.org/wiki/File:Tiki_Taane_at_Soundsplash_03.JPG
+- **Inia Te Wiata** (`inia-te-wiata`) — `CC BY 2.0` — by Archives New Zealand — File:Inia Te Wiata.jpg — source: https://commons.wikimedia.org/wiki/File:Inia_Te_Wiata.jpg
+- **Jon Toogood** (`jon-toogood`) — `CC BY 4.0` — by New Zealand Government, Office of the Governor-General — File:Jon Toogood 2020 (cropped).jpg — source: https://commons.wikimedia.org/wiki/File:Jon_Toogood_2020_(cropped).jpg
+- **Topp Twins** (`topp-twins`) — `CC BY 2.0` — by canmark — File:The Topp Twins.jpg — source: https://commons.wikimedia.org/wiki/File:The_Topp_Twins.jpg — flags: personality_rights_note
+- **TrinityRoots** (`trinityroots`) — `CC BY 4.0` — by Wiremu Stadtwald Demchick — File:TrinityRoots at Soundsplash 12.JPG — source: https://commons.wikimedia.org/wiki/File:TrinityRoots_at_Soundsplash_12.JPG
+- **Truth** (`truth`) — `CC BY 3.0` — by Truthtristan — File:Truth-416.jpg — source: https://commons.wikimedia.org/wiki/File:Truth-416.jpg
+- **Ulcerate** (`ulcerate`) — `CC BY 2.0` — by Amaya & Laurent — File:Ulcerate 2014.jpg — source: https://commons.wikimedia.org/wiki/File:Ulcerate_2014.jpg
+- **Unknown Mortal Orchestra** (`unknown-mortal-orchestra`) — `CC BY 2.0` — by Gabri Guerrero — File:Unknown Mortal Orchestra (2015).jpg — source: https://commons.wikimedia.org/wiki/File:Unknown_Mortal_Orchestra_(2015).jpg
+- **The Veils** (`the-veils`) — `CC BY 4.0` — by Hay Kranen — File:The Veils Melkweg 2023 (Q1469861).jpg — source: https://commons.wikimedia.org/wiki/File:The_Veils_Melkweg_2023_(Q1469861).jpg
+- **Stan Walker** (`stan-walker`) — `CC BY-SA 4.0` — by Champochampo — File:Stan Walker Wiki Image (cropped).png — source: https://commons.wikimedia.org/wiki/File:Stan_Walker_Wiki_Image_(cropped).png
+- **Dean Wareham** (`dean-wareham`) — `CC BY-SA 4.0` — by Dhpito — File:Dean-wareham-agapito-22.jpg — source: https://commons.wikimedia.org/wiki/File:Dean-wareham-agapito-22.jpg
+- **Darren Watson** (`darren-watson`) — `CC BY-SA 4.0` — by Darren Watson NZ — File:Darren Watson 2017.jpg — source: https://commons.wikimedia.org/wiki/File:Darren_Watson_2017.jpg
+- **Hayley Westenra** (`hayley-westenra`) — `CC BY-SA 3.0` — by The original uploader was Andrew D White at English Wikipedia . — File:HayleyWestenraWikipedia1.jpg — source: https://commons.wikimedia.org/wiki/File:HayleyWestenraWikipedia1.jpg
+- **Gin Wigmore** (`gin-wigmore`) — `CC BY-SA 2.0` — by techedlive — File:Gin Wigmore.jpg — source: https://commons.wikimedia.org/wiki/File:Gin_Wigmore.jpg
+- **Pixie Williams** (`pixie-williams`) — `CC BY-SA 3.0` — by BlueSmokeRecords — File:Pixie Williams.jpg — source: https://commons.wikimedia.org/wiki/File:Pixie_Williams.jpg
+- **Martin Winch** (`martin-winch`) — `CC BY-SA 3.0` — by Pauline Berry — File:Martin Winch.jpg — source: https://commons.wikimedia.org/wiki/File:Martin_Winch.jpg
+- **Yulia** (`yulia`) — `CC BY-SA 3.0` — by EvilQueenAcidBurn (XenaDance on Flickr ) — File:Yulia MacLean.jpg — source: https://commons.wikimedia.org/wiki/File:Yulia_MacLean.jpg
+- **Yumi Zouma** (`yumi-zouma`) — `CC BY 4.0` — by Yumi75020 — File:Yumi Zouma.jpg — source: https://commons.wikimedia.org/wiki/File:Yumi_Zouma.jpg
+
+## CC BY / CC BY-SA Images Lacking a Usable Source URL (0)
+- None. Every included CC BY / CC BY-SA image has a Wikimedia Commons file page URL in `image_source_url`.
+
+## CC Candidates Excluded After Review (7)
+- **Black River Drive** (`black-river-drive`) — File:Black River Drive band.jpg — `Attribution` — not_cc_by_or_by_sa: Licence 'Attribution' is not CC BY / CC BY-SA
+- **GST** (`gst`) — File:Opshop.jpg — `CC BY-SA 2.0` — subject_mismatch: Commons file is a photo of Opshop, not GST
+- **Hello Sailor** (`hello-sailor`) — File:Hello sailor^ - geograph.org.uk - 805404.jpg — `CC BY-SA 2.0` — subject_mismatch: Commons file shows a village scarecrow ('Hello sailor!'), not the band
+- **Jennie** (`jennie`) — File:20260526 Jennie Kim 04.jpg — `CC BY 4.0` — subject_mismatch: Commons file shows BLACKPINK's Jennie Kim (South Korea), not the NZ act
+- **P-Money** (`p-money`) — File:ScribeBDO2007.jpg — `CC BY 2.0` — subject_mismatch: Commons file shows Scribe, not P-Money
+- **Rosé** (`rose`) — File:Blackpink Rosé Rimowa 1.jpg — `CC BY 3.0` — subject_mismatch: Commons file shows BLACKPINK's Rose at a Seoul event, not the NZ act
+- **The Rumour** (`the-rumour`) — File:The Surfires.JPG — `CC BY-SA 3.0` — subject_mismatch: Commons file shows The Surfires (c.1965), not The Rumour
+
+## Included CC Images Flagged for Review (8)
+- **Avalanche City** (`avalanche-city`) — File:Dave Baxter on The Cafe.jpg — Photo shows Dave Baxter from Avalanche City on a TV interview set
+- **Betchadupa** (`betchadupa`) — File:Liam Finn shot by Kris Krug.jpg — Photo shows Liam Finn (Betchadupa member)
+- **Jemaine Clement** (`jemaine-clement`) — File:Jemaine Clement at the 2026 Tribeca Festival -15 (cropped).jpg — Commons marks personality rights restrictions
+- **Dr Kevorkian & the Suicide Machine** (`dr-kevorkian-and-the-suicide-machine`) — File:Jordanreyne-2013-04.jpg — Photo shows Jordan Reyne (the act behind this project)
+- **Neil Finn** (`neil-finn`) — File:FlMacWerchter080619 16 (49921108512) (cropped).jpg — Commons description mentions Fleetwood Mac at Werchter; confirm Neil Finn is pictured
+- **Aldous Harding** (`aldous-harding`) — File:Aldous Harding at the 2026 Montreux Jazz Festival 04.jpg — Commons marks personality rights restrictions
+- **Like A Storm** (`like-a-storm`) — File:Chris playing the didgeridoo live.jpg — Photo caption only says 'Chris playing the didgeridoo live'
+- **Topp Twins** (`topp-twins`) — File:The Topp Twins.jpg — Commons marks personality rights restrictions
+
+## Sample Outputs Across Fame Tiers
+
+### Tier: `iconic`
+- **Daniel Bedingfield** (`daniel-bedingfield` | 25942 bytes, 20 langlinks)
+  - Genre: `Contemporary R&B, R&B, Pop, UK garage` (high) | City/Region: `None`, `None` (low)
+  - Image: `cc_included` (CC BY 2.0)
+  - Bio (63w): Rooted in Aotearoa New Zealand, Daniel Bedingfield stepped onto the contemporary R&B stage in 2000 as a songwriter and vocalist. Weaving together contemporary R&B and pop, Daniel Bedingfield drew wide attention with tracks such as "Gotta Get thru This". Career milestones along the way include chart-topping releases. Celebrated both locally and overseas, Daniel Bedingfield remains a defining name in modern New Zealand music.
+- **Benee** (`benee` | 75150 bytes, 18 langlinks)
+  - Genre: `Pop` (medium) | City/Region: `Auckland`, `Auckland` (high)
+  - Image: `cc_included` (CC BY 4.0)
+  - Bio (55w): Rooted in Auckland, Benee stepped onto the pop stage in 2017 as a songwriter and vocalist. Standout entries in the catalogue include the album Hey U X and the track "Glitter". Critical and commercial highlights encompass Aotearoa Music Awards honours. Celebrated both locally and overseas, Benee remains a defining name in modern New Zealand music.
+- **Broods** (`broods` | 65800 bytes, 10 langlinks)
+  - Genre: `Indie pop, Electronica, Electropop, Trip hop` (high) | City/Region: `Nelson`, `Nelson` (high)
+  - Image: `cc_included` (CC BY 2.0)
+  - Bio (53w): Hailing from Nelson, indie pop duo Broods first began releasing music in 2013. Weaving together indie pop and electronica, Broods drew wide attention with tracks such as "Bridges". Career milestones along the way include Aotearoa Music Awards honours. Celebrated both locally and overseas, Broods remains a defining name in modern New Zealand music.
+- **Jemaine Clement** (`jemaine-clement` | 46491 bytes, 50 langlinks)
+  - Genre: `Musical comedy` (medium) | City/Region: `Masterton`, `Wellington` (high)
+  - Image: `cc_included` (CC BY-SA 4.0)
+  - Bio (43w): Hailing from Masterton, Wellington, musical comedy producer Jemaine Clement first began releasing music in 1994. Working in musical comedy, Jemaine Clement earned a dedicated audience across Aotearoa. Celebrated both locally and overseas, Jemaine Clement remains a defining name in modern New Zealand music.
+
+### Tier: `well_known`
+- **Chris Abrahams** (`chris-abrahams` | 33289 bytes, 5 langlinks)
+  - Genre: `Jazz, Experimental, Krautrock, Electronic` (high) | City/Region: `None`, `None` (low)
+  - Image: `cc_included` (CC BY 2.0)
+  - Bio (34w): Rooted in Aotearoa New Zealand, Chris Abrahams stepped onto the jazz stage in 1980 as a musician. Recording alongside imprints such as Hot/Making Waves and Vegetable/Vitamin, Chris Abrahams carved out a lasting local following.
+- **Alien Weaponry** (`alien-weaponry` | 30902 bytes, 17 langlinks)
+  - Genre: `Groove metal, Thrash metal, Alternative metal` (high) | City/Region: `Waipū`, `Northland` (high)
+  - Image: `cc_included` (CC BY-SA 2.0)
+  - Bio (49w): Emerging out of Waipū, Northland in the 2010s, Alien Weaponry built a signature sound in groove metal as a band. Recording alongside imprints such as Napalm Records, Alien Weaponry carved out a lasting local following. The story intersects with wider Aotearoa music circles including Wyatt Channings and Ethan Trembath.
+- **Anika Moa** (`anika-moa` | 22326 bytes, 8 langlinks)
+  - Genre: `Pop` (high) | City/Region: `Christchurch`, `Canterbury` (high)
+  - Image: `cc_included` (CC BY 2.0)
+  - Bio (35w): Hailing from Christchurch, Canterbury, pop musician Anika Moa first began releasing music in 1998. Standout entries in the catalogue include the album Thinking Room and the track "Youthful". Critical and commercial highlights encompass chart-topping releases.
+- **The Beths** (`the-beths` | 23568 bytes, 3 langlinks)
+  - Genre: `Indie rock, Indie pop, Power pop` (high) | City/Region: `Auckland`, `Auckland` (high)
+  - Image: `cc_included` (CC BY 2.0)
+  - Bio (51w): Rooted in Auckland, The Beths stepped onto the indie rock stage in 2014 as a band. Moving across indie rock and indie pop, The Beths anchored their catalogue with releases including Future Me Hates Me. Releases through Carpark Records and Ivy League Records helped carry The Beths's work to wider audiences.
+
+### Tier: `moderate`
+- **The 3Ds** (`the-3ds` | 10324 bytes, 1 langlinks)
+  - Genre: `Noise pop, Indie rock` (high) | City/Region: `Dunedin`, `Otago` (high)
+  - Image: `cc_included` (CC BY-SA 2.0)
+  - Bio (31w): Hailing from Dunedin, Otago, noise pop band The 3Ds first began releasing music in 1988. Recording alongside imprints such as Flying Nun Records, The 3Ds carved out a lasting local following.
+- **8 Foot Sativa** (`8-foot-sativa` | 12995 bytes, 4 langlinks)
+  - Genre: `Death metal, Thrash metal, Melodic death metal` (high) | City/Region: `Auckland`, `Auckland` (high)
+  - Image: `missing`
+  - Bio (34w): Hailing from Auckland, death metal band 8 Foot Sativa first began releasing music in 1998. Recording alongside imprints such as Intergalactic Records and Roadrunner Records, 8 Foot Sativa carved out a lasting local following.
+- **Aaradhna** (`aaradhna` | 14956 bytes, 2 langlinks)
+  - Genre: `R&B, Soul, Pop` (high) | City/Region: `Wellington`, `Wellington` (high)
+  - Image: `missing`
+  - Bio (31w): Rooted in Wellington, Aaradhna stepped onto the R&B stage in 2004 as a songwriter and vocalist. Weaving together R&B and soul, Aaradhna drew wide attention with tracks such as "Getting Stronger".
+- **Able Tasmans** (`able-tasmans` | 9648 bytes, 2 langlinks)
+  - Genre: `Indie pop, Folk rock` (high) | City/Region: `Auckland`, `Auckland` (high)
+  - Image: `missing`
+  - Bio (35w): Emerging out of Auckland in the 1980s, Able Tasmans built a signature sound in indie pop as a duo. Recording alongside imprints such as Flying Nun Records, Able Tasmans carved out a lasting local following.
+
+### Tier: `lesser_known`
+- **1814** (`1814` | 3743 bytes, 0 langlinks)
+  - Genre: `Reggae, Roots reggae, Roots Rock Reggae` (high) | City/Region: `None`, `None` (low)
+  - Image: `missing`
+  - Bio (14w): Associated with Aotearoa New Zealand, 1814 works in the reggae tradition as a band.
+- **3 The Hard Way** (`3-the-hard-way` | 6715 bytes, 1 langlinks)
+  - Genre: `Hip hop` (high) | City/Region: `None`, `None` (low)
+  - Image: `missing`
+  - Bio (23w): Emerging out of Aotearoa New Zealand in the 1990s, 3 The Hard Way built a signature sound in hip hop as a band.
+- **48May** (`48may` | 6201 bytes, 1 langlinks)
+  - Genre: `Pop rock, Pop-punk` (high) | City/Region: `Hamilton`, `Waikato` (high)
+  - Image: `missing`
+  - Bio (19w): Emerging out of Hamilton, Waikato in the 2000s, 48May built a signature sound in pop rock as a band.
+- **Adeaze** (`adeaze` | 7303 bytes, 1 langlinks)
+  - Genre: `R&B, Reggaesoul` (high) | City/Region: `Auckland`, `Auckland` (high)
+  - Image: `cc_included` (CC BY 3.0)
+  - Bio (17w): Emerging out of Auckland in the 2000s, Adeaze built a signature sound in R&B as a duo.
+
+## Flagged Items for User Review
+### 1. Missing, Disambiguation, or Wrong Wikipedia Targets (6)
+- **The Birds** (`the-birds`): url=`None` — reason: no wikipedia_url in seed.sql
+- **Confessor** (`confessor`): url=`https://en.wikipedia.org/wiki/Confessor` — reason: non-music Wikipedia page (Confessor)
+- **Renee Maurice** (`renee-maurice`): url=`https://en.wikipedia.org/wiki/Renee_Maurice` — reason: redirected to TV season page (New Zealand's Got Talent series 3)
+- **Nurture** (`nurture`): url=`None` — reason: no wikipedia_url in seed.sql
+- **Suzanne Paul** (`suzanne-paul`): url=`https://en.wikipedia.org/wiki/Suzanne_Paul` — reason: non-music Wikipedia page (Suzanne Paul)
+- **Vayne** (`vayne`): url=`None` — reason: no wikipedia_url in seed.sql
+
+### 2. Low-Confidence Origin Mappings (109)
+- **1814** (`1814`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **3 The Hard Way** (`3-the-hard-way`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Chris Abrahams** (`chris-abrahams`): city=`None`, region=`None` — note: non-NZ infobox:origin (Sydney, New South Wales, Australia)
+- **The Fan Club** (`the-fan-club`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Steve Allen** (`steve-allen`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Annah Mac** (`annah-mac`): city=`None`, region=`None` — note: missing
+- **Christopher Banks** (`christopher-banks`): city=`None`, region=`None` — note: missing
+- **Daniel Bedingfield** (`daniel-bedingfield`): city=`None`, region=`None` — note: non-NZ infobox:origin (London, England)
+- **Blam Blam Blam** (`blam-blam-blam`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Blerta** (`blerta`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Jack Body** (`jack-body`): city=`None`, region=`None` — note: infobox:birth_place only states New Zealand
+- **Kevin Borich** (`kevin-borich`): city=`None`, region=`None` — note: infobox:birth_place only states New Zealand
+- **John Christopher Bradshaw** (`john-christopher-bradshaw`): city=`None`, region=`None` — note: missing
+- **Breaks Co-Op** (`breaks-co-op`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Jonathan Bree** (`jonathan-bree`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Bressa Creeting Cake** (`bressa-creeting-cake`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Bridgette Allen** (`bridgette-allen`): city=`None`, region=`None` — note: infobox:birth_place only states New Zealand
+- **Richard James Burgess** (`richard-james-burgess`): city=`None`, region=`None` — note: non-NZ infobox:birth_place (London, England)
+- **The Cakekitchen** (`the-cakekitchen`): city=`None`, region=`None` — note: missing
+- **Edwin Carr** (`edwin-carr`): city=`None`, region=`None` — note: missing
+- **The Chicks** (`the-chicks`): city=`None`, region=`None` — note: missing
+- **Darcy Clay** (`darcy-clay`): city=`None`, region=`None` — note: missing
+- **Chanel Cole** (`chanel-cole`): city=`None`, region=`None` — note: missing
+- **Coconut Rough** (`coconut-rough`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Ray Columbus** (`ray-columbus`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Crowded House** (`crowded-house`): city=`None`, region=`None` — note: non-NZ infobox:origin (Melbourne, Victoria, Australia)
+- **Annie Crummer** (`annie-crummer`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Dam Native** (`dam-native`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **DD Smash** (`dd-smash`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Johnny Devlin** (`johnny-devlin`): city=`None`, region=`None` — note: infobox:birth_place only states New Zealand
+- **Die! Die! Die!** (`die-die-die`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Dimmer** (`dimmer`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Dr Kevorkian & the Suicide Machine** (`dr-kevorkian-and-the-suicide-machine`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Elemeno P** (`elemeno-p`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Foamy Ed** (`foamy-ed`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **From Scratch** (`from-scratch`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Goldenhorse** (`goldenhorse`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Hammond Gamble** (`hammond-gamble`): city=`None`, region=`None` — note: missing
+- **John Hanlon** (`john-hanlon`): city=`None`, region=`None` — note: missing
+- **Headband** (`headband`): city=`None`, region=`None` — note: non-NZ infobox:origin (Adelaide, South Australia, Australia)
+- **Hello Sailor** (`hello-sailor`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Hogsnort Rupert** (`hogsnort-rupert`): city=`None`, region=`None` — note: missing
+- **Calum Hood** (`calum-hood`): city=`None`, region=`None` — note: non-NZ infobox:birth_place (Sydney, New South Wales, Australia)
+- **Horomona Horo** (`horomona-horo`): city=`None`, region=`None` — note: infobox:birth_place only states New Zealand
+- **House of Downtown** (`house-of-downtown`): city=`None`, region=`None` — note: missing
+- **House of Shem** (`house-of-shem`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Fanny Howie** (`fanny-howie`): city=`None`, region=`None` — note: infobox:birth_place only states New Zealand
+- **Human Instinct** (`human-instinct`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Ivy Lies** (`ivy-lies`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Jean-Paul Sartre Experience** (`jean-paul-sartre-experience`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Peter Jefferies** (`peter-jefferies`): city=`None`, region=`None` — note: missing
+- **Jennie** (`jennie`): city=`None`, region=`None` — note: missing
+- **K.One** (`kone`): city=`None`, region=`None` — note: missing
+- **KERI** (`keri`): city=`None`, region=`None` — note: missing
+- **Alphonso Keil** (`alphonso-keil`): city=`None`, region=`None` — note: infobox:origin only states New Zealand
+- **Eliza Keil** (`eliza-keil`): city=`None`, region=`None` — note: non-NZ infobox:origin (Western Samoa)
+- **Freddie Keil** (`freddie-keil`): city=`None`, region=`None` — note: non-NZ infobox:origin (Western Samoa)
+- **Herma Keil** (`herma-keil`): city=`None`, region=`None` — note: non-NZ infobox:origin (Western Samoa)
+- **Olaf Keil** (`olaf-keil`): city=`None`, region=`None` — note: non-NZ infobox:birth_place (Apia, Western Samoa)
+- **Kimo** (`kimo`): city=`None`, region=`None` — note: missing
+- ... and 49 more (see `reports/enrichment_report.json`).
+
+### 3. Low-Confidence / Missing Genre Mappings (56)
+- **Age Pryor** (`age-pryor`): genre=`None` — note: missing
+- **Annah Mac** (`annah-mac`): genre=`None` — note: missing
+- **Christopher Banks** (`christopher-banks`): genre=`None` — note: missing
+- **Blerta** (`blerta`): genre=`None` — note: missing
+- **John Christopher Bradshaw** (`john-christopher-bradshaw`): genre=`None` — note: missing
+- **The Cakekitchen** (`the-cakekitchen`): genre=`None` — note: missing
+- **Shayne Carter** (`shayne-carter`): genre=`None` — note: missing
+- **Darcy Clay** (`darcy-clay`): genre=`None` — note: missing
+- **Dribbling Darts** (`dribbling-darts`): genre=`None` — note: missing
+- **David Farquhar** (`david-farquhar`): genre=`None` — note: missing
+- **Fly My Pretties** (`fly-my-pretties`): genre=`None` — note: missing
+- **Fred Dagg (John Clarke)** (`fred-dagg-john-clarke`): genre=`None` — note: missing
+- **Golden Harvest** (`golden-harvest`): genre=`None` — note: missing
+- **Mika Haka** (`mika-haka`): genre=`None` — note: missing
+- **Joan Hammond** (`joan-hammond`): genre=`None` — note: missing
+- **John Hanlon** (`john-hanlon`): genre=`None` — note: missing
+- **Luke Hurley** (`luke-hurley`): genre=`None` — note: missing
+- **Billy T. James** (`billy-t-james`): genre=`None` — note: missing
+- **Peter Jefferies** (`peter-jefferies`): genre=`None` — note: missing
+- **Jennie** (`jennie`): genre=`None` — note: missing
+- **K.One** (`kone`): genre=`None` — note: missing
+- **KERI** (`keri`): genre=`None` — note: missing
+- **Douglas Lilburn** (`douglas-lilburn`): genre=`None` — note: missing
+- **Malvina Major** (`malvina-major`): genre=`None` — note: missing
+- **Dave McArtney** (`dave-mcartney`): genre=`None` — note: missing
+- **John McGough** (`john-mcgough`): genre=`None` — note: missing
+- **Merekotia Amohau** (`merekotia-amohau`): genre=`None` — note: missing
+- **Monte Video and the Cassettes** (`monte-video-and-the-cassettes`): genre=`None` — note: missing
+- **Sir Howard Morrison** (`sir-howard-morrison`): genre=`None` — note: missing
+- **Warwick Murray** (`warwick-murray`): genre=`None` — note: missing
+- **The Narcs** (`the-narcs`): genre=`None` — note: missing
+- **Oscar Natzka** (`oscar-natzka`): genre=`None` — note: missing
+- **Netherworld Dancing Toys** (`netherworld-dancing-toys`): genre=`None` — note: missing
+- **Emma Paki** (`emma-paki`): genre=`None` — note: missing
+- **Abe Phillips** (`abe-phillips`): genre=`None` — note: missing
+- **Peter Posa** (`peter-posa`): genre=`None` — note: missing
+- **Anita Prime** (`anita-prime`): genre=`None` — note: missing
+- **Dalvanius Prime** (`dalvanius-prime`): genre=`None` — note: missing
+- **The Radars** (`the-radars`): genre=`None` — note: missing
+- **Don Richardson** (`don-richardson`): genre=`None` — note: missing
+- **The Rising Stars** (`the-rising-stars`): genre=`None` — note: missing
+- **Rosé** (`rose`): genre=`None` — note: missing
+- **Satellite Spies** (`satellite-spies`): genre=`None` — note: missing
+- **The Shadracks** (`the-shadracks`): genre=`None` — note: missing
+- **Southside of Bombay** (`southside-of-bombay`): genre=`None` — note: missing
+- **Nigel Stanford** (`nigel-stanford`): genre=`None` — note: missing
+- **The Stereo Bus** (`the-stereo-bus`): genre=`None` — note: missing
+- **Frankie Stevens** (`frankie-stevens`): genre=`None` — note: missing
+- **Strawpeople** (`strawpeople`): genre=`None` — note: missing
+- **Strike** (`strike`): genre=`None` — note: missing
+- **Annie Whittle** (`annie-whittle`): genre=`None` — note: missing
+- **Pixie Williams** (`pixie-williams`): genre=`None` — note: missing
+- **Martin Winch** (`martin-winch`): genre=`None` — note: missing
+- **Working With Walt** (`working-with-walt`): genre=`None` — note: missing
+- **Dion Workman** (`dion-workman`): genre=`None` — note: missing
+- **The Yandall Sisters** (`the-yandall-sisters`): genre=`None` — note: missing

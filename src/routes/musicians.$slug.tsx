@@ -2,8 +2,15 @@ import { useSuspenseQuery } from "@tanstack/react-query";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 
+import { MagazinePortrait } from "@/components/magazine-portrait";
 import { ListingNotFound, RouteError } from "@/components/route-states";
 import { musicianQuery, placeOf, type Musician } from "@/lib/musicians";
+
+type MusicianWithOptionalImage = Musician & {
+  image_url?: string | null;
+  image_license?: string | null;
+  image_source_url?: string | null;
+};
 
 export const Route = createFileRoute("/musicians/$slug")({
   loader: ({ context, params }) => context.queryClient.ensureQueryData(musicianQuery(params.slug)),
@@ -34,7 +41,7 @@ export const Route = createFileRoute("/musicians/$slug")({
 });
 
 /** Only http(s) links are shown, so a mistyped entry can never become a script link. */
-function safeUrl(value: string | null): string | null {
+function safeUrl(value: string | null | undefined): string | null {
   if (!value) return null;
   try {
     const url = new URL(value.trim());
@@ -58,9 +65,12 @@ function linksOf(musician: Musician) {
 
 function MusicianPage() {
   const { slug } = Route.useParams();
-  const { data: musician } = useSuspenseQuery(musicianQuery(slug));
+  const { data } = useSuspenseQuery(musicianQuery(slug));
+  const musician: MusicianWithOptionalImage = data;
   const links = linksOf(musician);
   const place = placeOf(musician);
+  const portraitUrl = safeUrl(musician.image_url);
+  const portraitSourceUrl = safeUrl(musician.image_source_url);
   const facts = [
     { label: "Genre", value: musician.genre?.trim() || null },
     { label: "Based in", value: place },
@@ -118,43 +128,57 @@ function MusicianPage() {
           </dl>
         </section>
 
-        <section aria-labelledby="links-heading">
-          <h2
-            id="links-heading"
-            className="font-mono text-xs uppercase tracking-widest text-muted-foreground"
-          >
-            Links
-          </h2>
-          {links.length > 0 ? (
-            <ul className="mt-4 border-t border-border">
-              {links.map((link) => (
-                <li key={link.label} className="border-b border-border">
-                  <a
-                    href={link.url}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="group grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 py-3.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-                  >
-                    <span className="min-w-0">
-                      <span className="block transition-colors group-hover:text-primary">
-                        {link.label}
+        <aside className="space-y-10">
+          {portraitUrl ? (
+            <div className="pt-2">
+              <MagazinePortrait
+                imageUrl={portraitUrl}
+                alt={`${musician.name} portrait`}
+                license={musician.image_license}
+                sourceUrl={portraitSourceUrl}
+                caption={musician.name}
+              />
+            </div>
+          ) : null}
+
+          <section aria-labelledby="links-heading">
+            <h2
+              id="links-heading"
+              className="font-mono text-xs uppercase tracking-widest text-muted-foreground"
+            >
+              Links
+            </h2>
+            {links.length > 0 ? (
+              <ul className="mt-4 border-t border-border">
+                {links.map((link) => (
+                  <li key={link.label} className="border-b border-border">
+                    <a
+                      href={link.url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="group grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 py-3.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                    >
+                      <span className="min-w-0">
+                        <span className="block transition-colors group-hover:text-primary">
+                          {link.label}
+                        </span>
+                        <span className="block truncate text-sm text-muted-foreground">
+                          {link.host}
+                        </span>
                       </span>
-                      <span className="block truncate text-sm text-muted-foreground">
-                        {link.host}
-                      </span>
-                    </span>
-                    <ArrowUpRight
-                      className="size-4 shrink-0 text-muted-foreground transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-primary"
-                      aria-hidden
-                    />
-                  </a>
-                </li>
-              ))}
-            </ul>
-          ) : (
-            <p className="mt-4 text-muted-foreground">No links have been added yet.</p>
-          )}
-        </section>
+                      <ArrowUpRight
+                        className="size-4 shrink-0 text-muted-foreground transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-primary"
+                        aria-hidden
+                      />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p className="mt-4 text-muted-foreground">No links have been added yet.</p>
+            )}
+          </section>
+        </aside>
       </div>
     </article>
   );

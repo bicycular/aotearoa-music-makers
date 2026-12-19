@@ -1,0 +1,164 @@
+/* Magazine-style pop-out, scroll-reveal, and rotate/spin image treatments.
+ * Uses GPU-accelerated CSS transforms & transitions with full prefers-reduced-motion support.
+ */
+
+.magazine-popout {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  max-width: 24rem;
+  perspective: 1000px;
+}
+
+.magazine-popout__card {
+  position: relative;
+  padding: 0.625rem 0.625rem 0.875rem;
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow:
+    0 10px 24px -12px oklch(0.2 0.02 60 / 0.22),
+    0 2px 6px -2px oklch(0.2 0.02 60 / 0.12);
+  transform-origin: 50% 60%;
+  transform: translateY(28px) scale(0.92) rotate(-5.5deg) rotateY(-8deg);
+  opacity: 0;
+  will-change: transform, opacity;
+  transition:
+    transform 680ms cubic-bezier(0.22, 1.18, 0.36, 1),
+    opacity 460ms ease-out,
+    box-shadow 380ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.magazine-popout.is-visible .magazine-popout__card {
+  opacity: 1;
+  transform: translateY(0) scale(1) rotate(-1.75deg) rotateY(0deg);
+}
+
+.magazine-popout.is-visible:hover .magazine-popout__card,
+.magazine-popout.is-visible:focus-within .magazine-popout__card {
+  transform: translateY(-6px) scale(1.035) rotate(1.35deg) rotateY(2deg);
+  box-shadow:
+    0 22px 40px -16px oklch(0.2 0.02 60 / 0.32),
+    0 8px 16px -6px oklch(0.2 0.02 60 / 0.16);
+}
+
+/* Subtle editorial tape strip at the top edge */
+.magazine-popout__card::before {
+  content: "";
+  position: absolute;
+  top: -0.5rem;
+  left: 50%;
+  width: 4.5rem;
+  height: 1.15rem;
+  background-color: oklch(0.92 0.02 85 / 0.78);
+  border: 1px solid oklch(0.82 0.015 80 / 0.45);
+  transform: translateX(-50%) rotate(1.5deg);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.dark .magazine-popout__card::before {
+  background-color: oklch(0.32 0.015 60 / 0.75);
+  border-color: oklch(0.45 0.015 60 / 0.45);
+}
+
+.magazine-popout__frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: calc(var(--radius-sm) + 1px);
+  background-color: var(--color-muted);
+  aspect-ratio: 4 / 5;
+}
+
+.magazine-popout__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  transform: scale(1.01);
+  transition: transform 520ms cubic-bezier(0.22, 1, 0.36, 1), filter 380ms ease;
+}
+
+.magazine-popout.is-visible:hover .magazine-popout__img,
+.magazine-popout.is-visible:focus-within .magazine-popout__img {
+  transform: scale(1.065) rotate(-0.6deg);
+}
+
+/* Circular Public Domain editorial stamp that spins smoothly on hover */
+.magazine-popout__badge {
+  position: absolute;
+  right: -0.65rem;
+  bottom: -0.65rem;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.1rem;
+  height: 3.1rem;
+  border-radius: 9999px;
+  background-color: var(--color-primary);
+  color: var(--color-primary-foreground);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  box-shadow: 0 6px 14px -4px oklch(0.2 0.04 32 / 0.4);
+  transform: rotate(-10deg);
+  transition: transform 700ms cubic-bezier(0.22, 1.12, 0.36, 1);
+}
+
+.magazine-popout.is-visible:hover .magazine-popout__badge,
+.magazine-popout.is-visible:focus-within .magazine-popout__badge {
+  transform: rotate(350deg) scale(1.08);
+}
+
+.magazine-popout__caption {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 0.65rem;
+  padding-inline: 0.125rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  line-height: 1.35;
+  color: var(--color-muted-foreground);
+}
+
+.magazine-popout__credit {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color 180ms ease;
+}
+
+.magazine-popout__credit:hover {
+  color: var(--color-foreground);
+}
+
+.magazine-popout__attribution {
+  margin: 0.35rem 0 0;
+  padding-inline: 0.125rem;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  line-height: 1.4;
+  color: var(--color-muted-foreground);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .magazine-popout__card,
+  .magazine-popout.is-visible .magazine-popout__card,
+  .magazine-popout.is-visible:hover .magazine-popout__card,
+  .magazine-popout.is-visible:focus-within .magazine-popout__card,
+  .magazine-popout__img,
+  .magazine-popout.is-visible:hover .magazine-popout__img,
+  .magazine-popout__badge,
+  .magazine-popout.is-visible:hover .magazine-popout__badge {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    will-change: auto;
+  }
+}
