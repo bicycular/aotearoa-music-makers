@@ -24,6 +24,14 @@ OUT = pathlib.Path(__file__).resolve().parent.parent / "db" / "seed.sql"
 # Wikipedia disambiguation suffixes that are not part of the act's name.
 DISAMBIGUATION = re.compile(r"\s+\((band|musician|singer|group|duo|rapper)\)$", re.I)
 SPECIAL = {"ø": "o", "Ø": "O", "æ": "ae", "Æ": "AE", "ß": "ss", "đ": "d", "ł": "l", "&": " and "}
+EXCLUDED_SLUGS = {
+    "the-birds": "no wikipedia_url in seed.sql",
+    "confessor": "non-music Wikipedia page (Confessor)",
+    "renee-maurice": "redirected to TV season page (New Zealand's Got Talent series 3)",
+    "nurture": "no wikipedia_url in seed.sql",
+    "suzanne-paul": "non-music Wikipedia page (Suzanne Paul)",
+    "vayne": "no wikipedia_url in seed.sql",
+}
 
 
 def slugify(name: str) -> str:
@@ -70,6 +78,8 @@ def parse(page: str) -> list[dict]:
         names.add(name.casefold())
 
         base = slug = slugify(name)
+        if base in EXCLUDED_SLUGS:
+            continue
         n = 2
         while slug in slugs:
             slug, n = f"{base}-{n}", n + 1
@@ -82,8 +92,8 @@ def sql(value: str | None) -> str:
     return "NULL" if value is None else "'" + value.replace("'", "''") + "'"
 
 
-def main() -> None:
-    rows = parse(fetch_html())
+def write_seed(rows: list[dict]) -> None:
+    rows = [r for r in rows if r["slug"] not in EXCLUDED_SLUGS]
     lines = [
         "-- Musicians NZ — seed data",
         f"-- {len(rows)} acts from https://en.wikipedia.org/wiki/{PAGE} (CC BY-SA 4.0)",
@@ -96,6 +106,10 @@ def main() -> None:
     ]
     OUT.write_text("\n".join(lines), encoding="utf-8")
     print(f"Wrote {len(rows)} musicians to {OUT}")
+
+
+def main() -> None:
+    write_seed(parse(fetch_html()))
 
 
 if __name__ == "__main__":
