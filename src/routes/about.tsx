@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 
 const TITLE = "About — Musicians NZ";
 const DESCRIPTION =
-  "What Musicians NZ is, where its listings come from, and what each entry in the directory contains.";
+  "Meet Musicians NZ curator Iain Mackay, and learn about the directory, its listings and their sources.";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -86,6 +86,57 @@ function About() {
           </p>
         </section>
       </div>
+
+      <section aria-labelledby="curator-heading" className="mt-14 border-t border-border pt-10">
+        <p className="font-mono text-xs uppercase tracking-widest text-muted-foreground">
+          The curator
+        </p>
+        <h2 id="curator-heading" className="mt-3 font-display text-4xl sm:text-5xl">
+          Iain Mackay
+        </h2>
+        <p className="mt-3 font-mono text-xs uppercase tracking-widest text-primary">
+          Auckland-based bassist · Classical roots, restless spirit
+        </p>
+
+        <div className="mt-6 max-w-3xl space-y-5 leading-relaxed text-muted-foreground">
+          <p>
+            Musicians NZ curator Iain Mackay has a musical history that runs from classical
+            discipline to pick-driven grit and disco-floor grooves. Trained in the Franz Simandl
+            tradition by the late, legendary New Zealand bassist Kenny Pearson, he built his
+            foundations on scales, posture and precision — before finding his own way to make
+            the instrument speak.
+          </p>
+          <p>
+            Iain began playing electric bass in the mid-1980s, moving from a Fender Precision to
+            a Fender Jazz Bass. In 1987, an oil-finish Kramer Spector NS2 and a Trace Elliot stack
+            became his signature setup: deep lows, bright tops and scooped mids, capturing the
+            unmistakable sound of the era. His playing took him into line-ups with the Sloane
+            Rangers, Berm, Johnny Spacific, Billy TK Jnr and Deadmore.
+          </p>
+          <p>
+            Some of his earliest lessons happened on stage. At just 17, Iain would cover for
+            Pearson at his Stanley’s Nightclub residency while his mentor hustled between gigs.
+            Fresh-faced and armed with sheet music, he sight-read ’70s and ’80s covers alongside
+            musicians including Lyn Buchanan until Kenny arrived to take over. It was a practical
+            education in listening, keeping up and holding down the groove.
+          </p>
+          <p>
+            By the late ’80s, the discipline that had shaped him was also something to push
+            against. Tired of the hours spent refining scales and technique, Iain traded the
+            classical rulebook for a harder attack: “I dumped it all and started playing with a
+            pick as hard as I could without breaking strings.”
+          </p>
+          <p>
+            The UK followed in the 1990s. With Britain in a deep recession, Britpop beginning to
+            stir and grunge chiming with his new approach, Iain teamed up with two fellow Kiwi
+            musicians in Paddington to chase a place in London’s music scene. The cost of living
+            and the realities of the business eventually called for a rethink. He pivoted to
+            DJing — but kept the bass around his neck, cueing disco tracks and firing slap-bass
+            lines over them in the spirit of Norman Cook. Different setting, same instinct:
+            make it move.
+          </p>
+        </div>
+      </section>
     </div>
   );
 }
