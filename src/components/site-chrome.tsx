@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import logo from "../assets/musicians-logo.png.asset.json";
 
 import { ThemeToggle } from "./theme-toggle";
 
@@ -11,9 +12,17 @@ export function SiteHeader() {
       <div className="mx-auto grid max-w-5xl grid-cols-[minmax(0,1fr)_auto] items-center gap-2 px-5 py-3 sm:px-8">
         <Link
           to="/"
-          className="min-w-0 truncate rounded-md font-display text-2xl leading-none tracking-tight focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+          aria-label="Musicians NZ home"
+          className="min-w-0 w-full max-w-44 rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring sm:max-w-60"
         >
-          Musicians <span className="italic text-primary">NZ</span>
+          <img
+            src={logo.url}
+            alt="Musicians.co.nz"
+            width={915}
+            height={284}
+            fetchPriority="high"
+            className="block h-auto w-full dark:invert"
+          />
         </Link>
         <nav aria-label="Main" className="flex shrink-0 items-center gap-0.5">
           <Link
