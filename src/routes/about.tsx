@@ -1,6 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import portrait from "@/assets/iain-mackay-portrait.png.asset.json";
+import seatedPortrait from "@/assets/iain-mackay-seated.png.asset.json";
 
-const TITLE = "About — Musicians NZ";
+const TITLE = "About | Musicians NZ";
 const DESCRIPTION =
   "Meet Musicians NZ curator Iain Mackay, and learn about the directory, its listings and their sources.";
 
@@ -34,7 +36,7 @@ function About() {
           <h2 className="font-display text-3xl">What it is</h2>
           <p className="mt-3 leading-relaxed text-muted-foreground">
             Musicians NZ lists bands, singers, composers and players from Aotearoa New Zealand in
-            one alphabetical index. There is no cover art and nothing to sign up for — just names,
+            one alphabetical index. There is no cover art and nothing to sign up for: just names,
             a few facts, and links to where each act can be found.
           </p>
           <p className="mt-4">
@@ -98,12 +100,31 @@ function About() {
           Auckland-based bassist · Classical roots, restless spirit
         </p>
 
+        <div className="mt-8 grid max-w-xl grid-cols-2 gap-4 sm:gap-6">
+          <img
+            src={portrait.url}
+            alt="Portrait of Iain Mackay in a grey jacket"
+            width={1505}
+            height={1920}
+            loading="lazy"
+            className="h-auto w-full"
+          />
+          <img
+            src={seatedPortrait.url}
+            alt="Iain Mackay seated in a dark suit"
+            width={1505}
+            height={1920}
+            loading="lazy"
+            className="h-auto w-full"
+          />
+        </div>
+
         <div className="mt-6 max-w-3xl space-y-5 leading-relaxed text-muted-foreground">
           <p>
             Musicians NZ curator Iain Mackay has a musical history that runs from classical
             discipline to pick-driven grit and disco-floor grooves. Trained in the Franz Simandl
             tradition by the late, legendary New Zealand bassist Kenny Pearson, he built his
-            foundations on scales, posture and precision — before finding his own way to make
+            foundations on scales, posture and precision before finding his own way to make
             the instrument speak.
           </p>
           <p>
@@ -131,7 +152,7 @@ function About() {
             stir and grunge chiming with his new approach, Iain teamed up with two fellow Kiwi
             musicians in Paddington to chase a place in London’s music scene. The cost of living
             and the realities of the business eventually called for a rethink. He pivoted to
-            DJing — but kept the bass around his neck, cueing disco tracks and firing slap-bass
+            DJing, but kept the bass around his neck, cueing disco tracks and firing slap-bass
             lines over them in the spirit of Norman Cook. Different setting, same instinct:
             make it move.
           </p>
