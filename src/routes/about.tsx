@@ -111,7 +111,7 @@ function About() {
             a Fender Jazz Bass. In 1987, an oil-finish Kramer Spector NS2 and a Trace Elliot stack
             became his signature setup: deep lows, bright tops and scooped mids, capturing the
             unmistakable sound of the era. His playing took him into line-ups with the Sloane
-            Rangers, Berm, Johnny Spacific, Billy TK Jnr and Deadmore.
+            Rangers, Berm, Johnny Spacific, Billy TK Jnr, Fingerknife and Dreadmore.
           </p>
           <p>
             Some of his earliest lessons happened on stage. At just 17, Iain would cover for
