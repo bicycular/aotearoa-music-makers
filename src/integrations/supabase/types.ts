@@ -23,6 +23,9 @@ export type Database = {
           created_at: string
           genre: string | null
           id: string
+          image_license: string | null
+          image_source_url: string | null
+          image_url: string | null
           name: string
           region: string | null
           slug: string
@@ -39,6 +42,9 @@ export type Database = {
           created_at?: string
           genre?: string | null
           id?: string
+          image_license?: string | null
+          image_source_url?: string | null
+          image_url?: string | null
           name: string
           region?: string | null
           slug: string
@@ -54,6 +60,9 @@ export type Database = {
           created_at?: string
           genre?: string | null
           id?: string
+          image_license?: string | null
+          image_source_url?: string | null
+          image_url?: string | null
           name?: string
           region?: string | null
           slug?: string
