@@ -21,19 +21,24 @@ export const Route = createFileRoute("/about")({
 });
 
 const link =
-  "underline decoration-border underline-offset-4 transition-colors hover:text-primary hover:decoration-primary";
+  "font-medium underline decoration-primary/50 underline-offset-4 transition-colors hover:text-primary hover:decoration-primary";
 
 function About() {
   return (
-    <div className="mx-auto max-w-5xl px-5 pb-8 pt-14 sm:px-8 sm:pt-24">
-      <p className="font-mono text-xs uppercase tracking-widest text-muted-foreground">About</p>
-      <h1 className="mt-4 max-w-3xl font-display text-5xl leading-[0.95] tracking-tight text-balance sm:text-7xl">
-        A plain directory for <span className="italic text-primary">New Zealand Musicians</span>
+    <div className="mx-auto max-w-6xl px-5 pb-8 pt-12 sm:px-8 sm:pt-20">
+      <p className="inline-flex rounded-full bg-accent px-3 py-1.5 font-mono text-[0.65rem] font-medium uppercase tracking-[0.16em] text-accent-foreground">
+        About
+      </p>
+      <h1 className="mt-6 max-w-4xl font-display text-5xl font-semibold leading-[0.92] tracking-[-0.05em] text-balance sm:text-7xl">
+        A plain directory for{" "}
+        <span className="font-editorial font-normal italic tracking-[-0.02em] text-primary">
+          New Zealand Musicians
+        </span>
       </h1>
 
-      <div className="mt-12 grid gap-x-12 gap-y-10 border-t border-border pt-10 md:grid-cols-2">
-        <section>
-          <h2 className="font-display text-3xl">What it is</h2>
+      <div className="mt-12 grid gap-px overflow-hidden rounded-2xl border border-border bg-border md:grid-cols-2">
+        <section className="bg-card p-6 sm:p-8">
+          <h2 className="font-display text-2xl font-semibold tracking-tight">What it is</h2>
           <p className="mt-3 leading-relaxed text-muted-foreground">
             Musicians NZ lists bands, singers, composers and players from Aotearoa New Zealand in
             one alphabetical index. There is no cover art and nothing to sign up for: just names,
@@ -46,8 +51,8 @@ function About() {
           </p>
         </section>
 
-        <section>
-          <h2 className="font-display text-3xl">What a listing holds</h2>
+        <section className="bg-card p-6 sm:p-8">
+          <h2 className="font-display text-2xl font-semibold tracking-tight">What a listing holds</h2>
           <p className="mt-3 leading-relaxed text-muted-foreground">
             Each entry can carry a genre, a home town and region, a short biography, and links to
             the act's own website, Bandcamp and Wikipedia pages. Details are being added over time,
@@ -55,8 +60,8 @@ function About() {
           </p>
         </section>
 
-        <section>
-          <h2 className="font-display text-3xl">Where the names come from</h2>
+        <section className="bg-card p-6 sm:p-8">
+          <h2 className="font-display text-2xl font-semibold tracking-tight">Where the names come from</h2>
           <p className="mt-3 leading-relaxed text-muted-foreground">
             The starting list is taken from Wikipedia's{" "}
             <a
@@ -80,8 +85,8 @@ function About() {
           </p>
         </section>
 
-        <section>
-          <h2 className="font-display text-3xl">How it is ordered</h2>
+        <section className="bg-card p-6 sm:p-8">
+          <h2 className="font-display text-2xl font-semibold tracking-tight">How it is ordered</h2>
           <p className="mt-3 leading-relaxed text-muted-foreground">
             Names are filed by their first letter, ignoring a leading “The”, with numbers first.
             Search ignores macrons and capitals, so “patea maori” finds Pātea Māori Club.
@@ -89,14 +94,17 @@ function About() {
         </section>
       </div>
 
-      <section aria-labelledby="curator-heading" className="mt-14 border-t border-border pt-10">
+      <section aria-labelledby="curator-heading" className="mt-16 border-t-2 border-foreground pt-10">
         <p className="font-mono text-xs uppercase tracking-widest text-muted-foreground">
           The curator
         </p>
-        <h2 id="curator-heading" className="mt-3 font-display text-4xl sm:text-5xl">
+        <h2
+          id="curator-heading"
+          className="mt-3 font-display text-4xl font-semibold tracking-[-0.04em] sm:text-6xl"
+        >
           Iain Mackay
         </h2>
-        <p className="mt-3 font-mono text-xs uppercase tracking-widest text-primary">
+        <p className="mt-4 inline-flex rounded-full bg-accent px-3 py-1.5 font-mono text-[0.65rem] font-medium uppercase tracking-[0.14em] text-accent-foreground">
           Auckland-based bassist · Classical roots, restless spirit
         </p>
 
@@ -107,7 +115,7 @@ function About() {
             width={1505}
             height={1920}
             loading="lazy"
-            className="h-auto w-full"
+            className="h-auto w-full rounded-xl border border-border bg-card"
           />
           <img
             src={seatedPortrait.url}
@@ -115,11 +123,11 @@ function About() {
             width={1505}
             height={1920}
             loading="lazy"
-            className="h-auto w-full"
+            className="h-auto w-full rounded-xl border border-border bg-card"
           />
         </div>
 
-        <div className="mt-6 max-w-3xl space-y-5 leading-relaxed text-muted-foreground">
+        <div className="mt-8 max-w-3xl space-y-5 leading-relaxed text-muted-foreground sm:text-lg">
           <p>
             Musicians NZ curator Iain Mackay has a musical history that runs from classical
             discipline to pick-driven grit and disco-floor grooves. Trained in the Franz Simandl

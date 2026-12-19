@@ -4,16 +4,16 @@ import logo from "../assets/musicians-logo.png.asset.json";
 import { ThemeToggle } from "./theme-toggle";
 
 const navLink =
-  "rounded-md px-2.5 py-1.5 text-sm text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring";
+  "rounded-full px-3 py-1.5 text-xs font-medium transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:text-sm";
 
 export function SiteHeader() {
   return (
-    <header className="border-b border-border">
-      <div className="mx-auto grid max-w-5xl grid-cols-[minmax(0,1fr)_auto] items-center gap-2 px-5 py-3 sm:px-8">
+    <header className="border-b border-border bg-background">
+      <div className="mx-auto grid max-w-6xl grid-cols-[minmax(0,1fr)_auto] items-center gap-3 px-5 py-4 sm:px-8">
         <Link
           to="/"
           aria-label="Musicians NZ home"
-          className="min-w-0 w-full max-w-44 rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring sm:max-w-60"
+          className="min-w-0 w-full max-w-40 rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring sm:max-w-52"
         >
           <img
             src={logo.url}
@@ -24,16 +24,23 @@ export function SiteHeader() {
             className="block h-auto w-full dark:invert"
           />
         </Link>
-        <nav aria-label="Main" className="flex shrink-0 items-center gap-0.5">
+        <nav
+          aria-label="Main"
+          className="flex shrink-0 items-center gap-0.5 rounded-full border border-border bg-card p-1"
+        >
           <Link
             to="/"
             className={navLink}
             activeOptions={{ exact: true, includeSearch: false }}
-            activeProps={{ className: "text-foreground" }}
+            activeProps={{ className: "bg-accent text-accent-foreground" }}
           >
             Directory
           </Link>
-          <Link to="/about" className={navLink} activeProps={{ className: "text-foreground" }}>
+          <Link
+            to="/about"
+            className={navLink}
+            activeProps={{ className: "bg-accent text-accent-foreground" }}
+          >
             About
           </Link>
           <ThemeToggle />
@@ -45,13 +52,15 @@ export function SiteHeader() {
 
 export function SiteFooter() {
   return (
-    <footer className="mt-24 border-t border-border">
-      <div className="mx-auto flex max-w-5xl flex-col gap-2 px-5 py-8 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between sm:px-8">
-        <p>
-          <span className="text-foreground">musicians.co.nz</span> — a directory of musicians from
-          Aotearoa New Zealand.
+    <footer className="mt-20 border-t-2 border-foreground">
+      <div className="mx-auto flex max-w-6xl flex-col gap-5 px-5 py-8 text-sm text-muted-foreground sm:flex-row sm:items-end sm:justify-between sm:px-8">
+        <p className="max-w-md leading-relaxed">
+          <span className="block font-display text-2xl font-semibold tracking-tight text-foreground">
+            musicians.co.nz
+          </span>
+          <span className="mt-1 block">A directory of musicians from Aotearoa New Zealand.</span>
         </p>
-        <p>
+        <p className="max-w-xs leading-relaxed sm:text-right">
           Listings start from{" "}
           <a
             href="https://en.wikipedia.org/wiki/List_of_New_Zealand_musicians"

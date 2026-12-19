@@ -77,22 +77,22 @@ function MusicianPage() {
   ];
 
   return (
-    <article className="mx-auto max-w-5xl px-5 pb-8 pt-8 sm:px-8 sm:pt-12">
+    <article className="mx-auto max-w-6xl px-5 pb-8 pt-8 sm:px-8 sm:pt-12">
       <Link
         to="/"
-        className="inline-flex items-center gap-1.5 rounded-sm text-sm text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+        className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-3 py-1.5 text-sm font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
       >
         <ArrowLeft className="size-4" aria-hidden />
         Directory
       </Link>
 
-      <header className="mt-10 border-b border-border pb-10 sm:mt-14 sm:pb-14">
+      <header className="mt-10 border-b-2 border-foreground pb-10 sm:mt-14 sm:pb-14">
         {musician.active ? null : (
-          <p className="mb-4 font-mono text-xs uppercase tracking-widest text-muted-foreground">
+          <p className="mb-4 inline-flex rounded-full bg-accent px-3 py-1.5 font-mono text-[0.65rem] font-medium uppercase tracking-[0.16em] text-accent-foreground">
             No longer active
           </p>
         )}
-        <h1 className="font-display text-5xl leading-[0.95] tracking-tight text-balance wrap-break-word sm:text-7xl">
+        <h1 className="font-display text-5xl font-semibold leading-[0.92] tracking-[-0.045em] text-balance wrap-break-word sm:text-7xl">
           {musician.name}
         </h1>
       </header>
@@ -101,7 +101,7 @@ function MusicianPage() {
         <section aria-labelledby="about-heading">
           <h2
             id="about-heading"
-            className="font-mono text-xs uppercase tracking-widest text-muted-foreground"
+            className="font-mono text-xs font-medium uppercase tracking-[0.18em] text-primary"
           >
             About
           </h2>
@@ -116,7 +116,7 @@ function MusicianPage() {
             </p>
           )}
 
-          <dl className="mt-10 grid max-w-prose grid-cols-[7rem_minmax(0,1fr)] gap-y-3 border-t border-border pt-6 text-sm">
+          <dl className="mt-10 grid max-w-prose grid-cols-[7rem_minmax(0,1fr)] gap-y-3 rounded-xl border border-border bg-card p-5 text-sm">
             {facts.map((fact) => (
               <div key={fact.label} className="contents">
                 <dt className="text-muted-foreground">{fact.label}</dt>
@@ -144,14 +144,14 @@ function MusicianPage() {
           <section aria-labelledby="links-heading">
             <h2
               id="links-heading"
-              className="font-mono text-xs uppercase tracking-widest text-muted-foreground"
+              className="font-mono text-xs font-medium uppercase tracking-[0.18em] text-primary"
             >
               Links
             </h2>
             {links.length > 0 ? (
-              <ul className="mt-4 border-t border-border">
+              <ul className="mt-4 overflow-hidden rounded-xl border border-border bg-card px-5">
                 {links.map((link) => (
-                  <li key={link.label} className="border-b border-border">
+                  <li key={link.label} className="border-b border-border last:border-b-0">
                     <a
                       href={link.url}
                       target="_blank"
@@ -159,7 +159,7 @@ function MusicianPage() {
                       className="group grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 py-3.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
                     >
                       <span className="min-w-0">
-                        <span className="block transition-colors group-hover:text-primary">
+                        <span className="block font-medium transition-colors group-hover:text-primary">
                           {link.label}
                         </span>
                         <span className="block truncate text-sm text-muted-foreground">

@@ -1,6 +1,6 @@
 import { useSuspenseQuery } from "@tanstack/react-query";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Search, X } from "lucide-react";
+import { ArrowUpRight, Search, X } from "lucide-react";
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 
 import { ListingNotFound, RouteError } from "@/components/route-states";
@@ -74,22 +74,31 @@ function Directory() {
   const searching = deferredQuery.trim().length > 0;
 
   return (
-    <div className="mx-auto max-w-5xl px-5 sm:px-8">
-      <section className="pb-10 pt-14 sm:pb-14 sm:pt-24">
-        <p className="font-mono text-xs uppercase tracking-widest text-muted-foreground">
-          Aotearoa New Zealand · {musicians.length.toLocaleString("en-NZ")} listings
-        </p>
-        <h1 className="mt-4 max-w-3xl font-display text-5xl leading-[0.95] tracking-tight text-balance sm:text-7xl">
-          Every New Zealand musician, <span className="italic text-primary">A to Z.</span>
+    <div className="mx-auto max-w-6xl px-5 sm:px-8">
+      <section className="pb-10 pt-12 sm:pb-16 sm:pt-20">
+        <div className="flex flex-wrap items-center gap-3">
+          <p className="inline-flex items-center gap-2 rounded-full bg-accent px-3 py-1.5 font-mono text-[0.65rem] font-medium uppercase tracking-[0.16em] text-accent-foreground">
+            <span className="size-1.5 rounded-full bg-accent-foreground" aria-hidden />
+            Aotearoa New Zealand
+          </p>
+          <p className="font-mono text-xs uppercase tracking-widest text-muted-foreground">
+            {musicians.length.toLocaleString("en-NZ")} listings
+          </p>
+        </div>
+        <h1 className="mt-6 max-w-5xl font-display text-5xl font-semibold leading-[0.92] tracking-[-0.055em] text-balance sm:text-7xl lg:text-8xl">
+          Every New Zealand musician,{" "}
+          <span className="ml-1 inline-block font-editorial font-normal italic tracking-[-0.02em] text-primary sm:ml-2">
+            A to Z.
+          </span>
         </h1>
-        <p className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
+        <p className="mt-7 max-w-lg text-base leading-relaxed text-muted-foreground sm:text-lg">
           A plain, searchable directory of the bands, singers, composers and players who make music
           in Aotearoa.
         </p>
 
-        <div className="relative mt-9 max-w-xl">
+        <div className="relative mt-9 max-w-2xl">
           <Search
-            className="pointer-events-none absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-muted-foreground"
+            className="pointer-events-none absolute left-4 top-1/2 size-5 -translate-y-1/2 text-muted-foreground"
             aria-hidden
           />
           <input
@@ -101,20 +110,20 @@ function Directory() {
             aria-label="Search the directory"
             autoComplete="off"
             spellCheck={false}
-            className="h-12 w-full rounded-md border border-input bg-card pl-10 pr-11 text-base placeholder:text-muted-foreground focus-visible:border-ring focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring [&::-webkit-search-cancel-button]:hidden"
+            className="h-14 w-full rounded-full border-2 border-foreground bg-card pl-12 pr-12 text-base font-medium shadow-[5px_5px_0_0_var(--color-foreground)] transition-[border-color,box-shadow] placeholder:font-normal placeholder:text-muted-foreground focus-visible:border-primary focus-visible:shadow-[5px_5px_0_0_var(--color-primary)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring [&::-webkit-search-cancel-button]:hidden"
           />
           {query ? (
             <button
               type="button"
               onClick={() => setQuery("")}
               aria-label="Clear search"
-              className="absolute right-2 top-1/2 inline-flex size-8 -translate-y-1/2 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-accent hover:text-foreground focus-visible:outline-2 focus-visible:outline-ring"
+              className="absolute right-2.5 top-1/2 inline-flex size-9 -translate-y-1/2 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-2 focus-visible:outline-ring"
             >
               <X className="size-4" aria-hidden />
             </button>
           ) : null}
         </div>
-        <p className="mt-3 min-h-5 text-sm text-muted-foreground" aria-live="polite">
+        <p className="mt-4 min-h-5 font-mono text-xs text-muted-foreground" aria-live="polite">
           {searching
             ? `${shown.toLocaleString("en-NZ")} ${shown === 1 ? "match" : "matches"} for “${deferredQuery.trim()}”`
             : ""}
@@ -123,22 +132,22 @@ function Directory() {
 
       <nav
         aria-label="Jump to letter"
-        className="sticky top-0 z-10 -mx-5 border-y border-border bg-background/90 px-5 backdrop-blur-md sm:-mx-8 sm:px-8"
+        className="sticky top-0 z-10 -mx-5 border-y-2 border-foreground bg-background/95 px-5 backdrop-blur-md sm:-mx-8 sm:px-8"
       >
-        <ul className="flex gap-0.5 overflow-x-auto py-2 font-mono text-sm [scrollbar-width:none] sm:justify-between">
+        <ul className="flex gap-1 overflow-x-auto py-2.5 font-display text-sm font-semibold [scrollbar-width:none] sm:justify-between">
           {INDEX_LETTERS.map((letter) => (
             <li key={letter} className="shrink-0">
               {available.has(letter) ? (
                 <a
                   href={`#${anchorId(letter)}`}
-                  className="inline-flex h-8 min-w-8 items-center justify-center rounded-md px-1.5 transition-colors hover:bg-accent hover:text-primary focus-visible:outline-2 focus-visible:outline-ring"
+                  className="inline-flex h-9 min-w-9 items-center justify-center rounded-full px-2 transition-all hover:-translate-y-0.5 hover:bg-accent hover:text-accent-foreground focus-visible:outline-2 focus-visible:outline-ring"
                 >
                   {letter}
                 </a>
               ) : (
                 <span
                   aria-hidden
-                  className="inline-flex h-8 min-w-8 items-center justify-center px-1.5 text-muted-foreground/40"
+                  className="inline-flex h-9 min-w-9 items-center justify-center px-2 text-muted-foreground/30"
                 >
                   {letter}
                 </span>
@@ -150,7 +159,7 @@ function Directory() {
 
       {groups.length === 0 ? (
         <div className="py-20">
-          <h2 className="font-display text-3xl">
+          <h2 className="font-display text-3xl font-semibold tracking-tight">
             {musicians.length === 0 ? "No listings yet" : "No one by that name yet"}
           </h2>
           <p className="mt-2 max-w-prose text-muted-foreground">
@@ -162,7 +171,7 @@ function Directory() {
             <button
               type="button"
               onClick={() => setQuery("")}
-              className="mt-6 inline-flex items-center justify-center rounded-md border border-input px-4 py-2 text-sm font-medium transition-colors hover:bg-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+              className="mt-6 inline-flex items-center justify-center rounded-full border-2 border-foreground px-5 py-2.5 text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
             >
               Clear search
             </button>
@@ -175,15 +184,20 @@ function Directory() {
               key={group.letter}
               id={anchorId(group.letter)}
               aria-labelledby={`${anchorId(group.letter)}-heading`}
-              className="grid scroll-mt-16 gap-x-8 gap-y-3 border-b border-border py-8 last:border-b-0 sm:grid-cols-[6.5rem_minmax(0,1fr)] sm:py-10"
+              className="grid scroll-mt-20 gap-x-8 gap-y-5 border-b border-border py-9 last:border-b-0 sm:grid-cols-[7rem_minmax(0,1fr)] sm:py-12"
             >
-              <h2
-                id={`${anchorId(group.letter)}-heading`}
-                className="font-display text-5xl leading-none whitespace-nowrap text-primary sm:text-6xl"
-              >
-                {group.letter}
-              </h2>
-              <ul className="columns-1 gap-x-8 sm:columns-2 lg:columns-3">
+              <div className="flex items-baseline gap-3 sm:block">
+                <h2
+                  id={`${anchorId(group.letter)}-heading`}
+                  className="font-display text-5xl font-semibold leading-none tracking-[-0.06em] whitespace-nowrap text-primary sm:text-7xl"
+                >
+                  {group.letter}
+                </h2>
+                <span className="font-mono text-[0.65rem] uppercase tracking-[0.16em] text-muted-foreground sm:mt-3 sm:block">
+                  {group.items.length} {group.items.length === 1 ? "listing" : "listings"}
+                </span>
+              </div>
+              <ul className="columns-1 gap-x-10 sm:columns-2 lg:columns-3">
                 {group.items.map((musician) => (
                   <MusicianRow key={musician.slug} musician={musician} />
                 ))}
@@ -199,16 +213,26 @@ function Directory() {
 function MusicianRow({ musician }: { musician: MusicianListItem }) {
   const detail = [musician.genre, placeOf(musician)].filter(Boolean).join(" · ");
   return (
-    <li className="break-inside-avoid">
+    <li className="break-inside-avoid border-b border-border/70">
       <Link
         to="/musicians/$slug"
         params={{ slug: musician.slug }}
-        className="group block rounded-sm py-1.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+        className="group flex items-start justify-between gap-3 py-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
       >
-        <span className="underline decoration-transparent underline-offset-4 transition-colors group-hover:text-primary group-hover:decoration-primary">
-          {musician.name}
+        <span className="min-w-0">
+          <span className="block font-medium leading-snug underline decoration-transparent underline-offset-4 transition-colors group-hover:text-primary group-hover:decoration-primary">
+            {musician.name}
+          </span>
+          {detail ? (
+            <span className="mt-0.5 block text-sm leading-snug text-muted-foreground">
+              {detail}
+            </span>
+          ) : null}
         </span>
-        {detail ? <span className="block text-sm text-muted-foreground">{detail}</span> : null}
+        <ArrowUpRight
+          className="mt-0.5 size-4 shrink-0 text-muted-foreground opacity-40 transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-primary group-hover:opacity-100 group-focus-visible:opacity-100"
+          aria-hidden
+        />
       </Link>
     </li>
   );
