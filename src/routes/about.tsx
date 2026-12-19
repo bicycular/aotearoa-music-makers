@@ -28,7 +28,7 @@ function About() {
     <div className="mx-auto max-w-5xl px-5 pb-8 pt-14 sm:px-8 sm:pt-24">
       <p className="font-mono text-xs uppercase tracking-widest text-muted-foreground">About</p>
       <h1 className="mt-4 max-w-3xl font-display text-5xl leading-[0.95] tracking-tight text-balance sm:text-7xl">
-        A plain directory for <span className="italic text-primary">New Zealand music.</span>
+        A plain directory for <span className="italic text-primary">New Zealand Musicians</span>
       </h1>
 
       <div className="mt-12 grid gap-x-12 gap-y-10 border-t border-border pt-10 md:grid-cols-2">
