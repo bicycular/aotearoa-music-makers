@@ -14,10 +14,18 @@ export interface MagazinePortraitProps {
 
 type LicenseKind = "pd" | "cc" | "other";
 
-/** Classify the stored image_license so the right credit treatment is rendered. */
+/**
+ * Classify the stored image_license so the right credit treatment is rendered.
+ * "pd" (the spinning stamp) is only returned for genuine Public Domain / CC0 licences.
+ * Any Creative Commons licence (including non-commercial CC BY-NC variants) is "cc",
+ * and unclear rights ("Unknown", "Rights unknown", "All rights reserved", ...) are "other".
+ */
 export function licenseKind(license: string | null | undefined): LicenseKind {
   const value = (license ?? "").trim().toLowerCase();
   if (!value) return "other";
+  if (/unknown|unclear|undetermined|not determined|all rights reserved|\bnc\b|non-?commercial/.test(value)) {
+    return /\bcc[- ]?by\b|creative commons/.test(value) ? "cc" : "other";
+  }
   if (/\bcc[- ]?by\b/.test(value)) return "cc";
   if (/public domain|^pd\b|\bcc0\b|cc-zero/.test(value)) return "pd";
   return "other";
@@ -33,12 +41,24 @@ const SOURCE_NAMES: Array<[RegExp, string]> = [
   [/(^|\.)wikimedia\.org$|(^|\.)wikipedia\.org$/, "Wikimedia Commons"],
   [/(^|\.)aucklandlibraries\.govt\.nz$/, "Auckland Libraries"],
   [/(^|\.)digitalnz\.org$/, "DigitalNZ"],
-  [/(^|\.)natlib\.govt\.nz$/, "National Library of New Zealand"],
   [/(^|\.)aucklandmuseum\.com$/, "Auckland Museum"],
   [/(^|\.)tepapa\.govt\.nz$/, "Te Papa"],
   [/(^|\.)canterburystories\.nz$/, "Christchurch City Libraries"],
   [/(^|\.)recollect\.co\.nz$/, "Recollect"],
+  [/(^|\.)flickr\.com$|(^|\.)staticflickr\.com$/, "Flickr"],
+  [/(^|\.)teara\.govt\.nz$/, "Te Ara"],
+  [/(^|\.)knowledgebank\.org\.nz$/, "Hawke's Bay Knowledge Bank"],
+  [/(^|\.)pastperfectonline\.com$/, "PastPerfect"],
   [/(^|\.)trove\.nla\.gov\.au$|(^|\.)nla\.gov\.au$/, "Trove"],
+];
+
+/** More specific hosts that should win over the general SOURCE_NAMES match. */
+const SPECIFIC_SOURCE_NAMES: Array<[RegExp, string]> = [
+  [/^tiaki\.natlib\.govt\.nz$|(^|\.)natlib\.govt\.nz$/, "Alexander Turnbull Library"],
+  [/^uhcl\.recollect\.co\.nz$/, "Upper Hutt City Library"],
+  [/^dunedin\.recollect\.co\.nz$/, "Dunedin Public Libraries"],
+  [/^paekoroki\.tauranga\.govt\.nz$/, "Tauranga City Libraries"],
+  [/^timdc\.pastperfectonline\.com$/, "South Canterbury Museum"],
 ];
 
 /**
@@ -60,7 +80,7 @@ export function sourceLabel(
   } catch {
     return "Wikimedia Commons";
   }
-  for (const [pattern, label] of SOURCE_NAMES) {
+  for (const [pattern, label] of [...SPECIFIC_SOURCE_NAMES, ...SOURCE_NAMES]) {
     if (pattern.test(host)) return label;
   }
   return host.replace(/^www\./, "") || "Wikimedia Commons";

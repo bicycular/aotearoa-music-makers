@@ -1,0 +1,1241 @@
+{
+  "generated_at_local": "2026-12-21T08:20:33",
+  "timezone": "Pacific/Auckland",
+  "scope": "253 seeded acts still without a usable portrait after the 182 Wikimedia PD/CC images and after max-merritt and peter-posa (cb76bd7).",
+  "repo_modified": false,
+  "staging_root": "/workspace/amm-widened-pool",
+  "counts": {
+    "tier_a_commons": 9,
+    "tier_b_cc_nc": 32,
+    "tier_c_turnbull_unknown": 10,
+    "new_coverage": 51,
+    "remaining_without_portrait": 202,
+    "targets": 253
+  },
+  "dedup_rule": "Each artist is placed only in the lowest-risk tier that has a genuine portrait.",
+  "approved": [
+    {
+      "artist": "Balu Brigada",
+      "slug": "balu-brigada",
+      "tier": "tier_a_commons",
+      "risk": "low",
+      "license_or_rights": "CC BY-SA 4.0",
+      "credit": "Gabybilo",
+      "source_landing_url": "https://commons.wikimedia.org/wiki/File:Concert_balu_brigada_Montr%C3%A9al.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Concert_balu_brigada_Montr%C3%A9al.jpg",
+      "commons_file": "File:Concert balu brigada Montréal.jpg",
+      "local_path": "/workspace/amm-widened-pool/images/tier_a_commons/balu-brigada.jpg",
+      "dimensions": [
+        3024,
+        4032
+      ],
+      "format": "JPEG",
+      "visual_check": "Concert shot of Balu Brigada; performers on stage, faces partly lit."
+    },
+    {
+      "artist": "Blam Blam Blam",
+      "slug": "blam-blam-blam",
+      "tier": "tier_a_commons",
+      "risk": "low",
+      "license_or_rights": "CC BY 2.0",
+      "credit": "Mark  from Auckland, New Zealand",
+      "source_landing_url": "https://commons.wikimedia.org/wiki/File:Don_McGlashan_Kings_Arms_Tavern_2007.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Don_McGlashan_Kings_Arms_Tavern_2007.jpg",
+      "commons_file": "File:Don McGlashan Kings Arms Tavern 2007.jpg",
+      "local_path": "/workspace/amm-widened-pool/images/tier_a_commons/blam-blam-blam.jpg",
+      "dimensions": [
+        1510,
+        1274
+      ],
+      "format": "JPEG",
+      "visual_check": "Don McGlashan, Blam Blam Blam member, with tuba. Member portrait, not the full band."
+    },
+    {
+      "artist": "David Kilgour",
+      "slug": "david-kilgour",
+      "tier": "tier_a_commons",
+      "risk": "low",
+      "license_or_rights": "Public domain",
+      "credit": "Eislerg",
+      "source_landing_url": "https://commons.wikimedia.org/wiki/File:Kilgour.JPG",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Kilgour.JPG",
+      "commons_file": "File:Kilgour.JPG",
+      "local_path": "/workspace/amm-widened-pool/images/tier_a_commons/david-kilgour.jpg",
+      "dimensions": [
+        400,
+        470
+      ],
+      "format": "JPEG",
+      "visual_check": "David Kilgour playing guitar on stage."
+    },
+    {
+      "artist": "Jan Hellriegel",
+      "slug": "jan-hellriegel",
+      "tier": "tier_a_commons",
+      "risk": "low",
+      "license_or_rights": "CC BY-SA 3.0",
+      "credit": "Interestedpartynz",
+      "source_landing_url": "https://commons.wikimedia.org/wiki/File:JanHellriegel.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/JanHellriegel.jpg",
+      "commons_file": "File:JanHellriegel.jpg",
+      "local_path": "/workspace/amm-widened-pool/images/tier_a_commons/jan-hellriegel.jpg",
+      "dimensions": [
+        3648,
+        2736
+      ],
+      "format": "JPEG",
+      "visual_check": "Jan Hellriegel singing on stage; face visible."
+    },
+    {
+      "artist": "Sir Howard Morrison",
+      "slug": "sir-howard-morrison",
+      "tier": "tier_a_commons",
+      "risk": "low",
+      "license_or_rights": "CC BY 4.0",
+      "credit": "Rykenberg Photography",
+      "source_landing_url": "https://commons.wikimedia.org/wiki/File:Howard_Morrison_at_the_Station_Hotel,_1971_(cropped).jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Howard_Morrison_at_the_Station_Hotel%2C_1971_%28cropped%29.jpg",
+      "commons_file": "File:Howard Morrison at the Station Hotel, 1971 (cropped).jpg",
+      "local_path": "/workspace/amm-widened-pool/images/tier_a_commons/sir-howard-morrison.jpg",
+      "dimensions": [
+        677,
+        927
+      ],
+      "format": "JPEG",
+      "visual_check": "Strong portrait of Howard Morrison at the Station Hotel, 1971."
+    },
+    {
+      "artist": "Space Waltz",
+      "slug": "space-waltz",
+      "tier": "tier_a_commons",
+      "risk": "low",
+      "license_or_rights": "CC BY-SA 4.0",
+      "credit": "Muzilon",
+      "source_landing_url": "https://commons.wikimedia.org/wiki/File:Alastair_Riddell_(cropped).jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Alastair_Riddell_%28cropped%29.jpg",
+      "commons_file": "File:Alastair Riddell (cropped).jpg",
+      "local_path": "/workspace/amm-widened-pool/images/tier_a_commons/space-waltz.jpg",
+      "dimensions": [
+        1426,
+        1902
+      ],
+      "format": "JPEG",
+      "visual_check": "Crop titled Alastair Riddell (Space Waltz). A second person is partly visible at the left edge."
+    },
+    {
+      "artist": "The Mutton Birds",
+      "slug": "the-mutton-birds",
+      "tier": "tier_a_commons",
+      "risk": "low",
+      "license_or_rights": "CC BY-SA 2.0",
+      "credit": "Wendy Collings  from Wellington, New Zealand",
+      "source_landing_url": "https://commons.wikimedia.org/wiki/File:Mutton_Birds_096_(51480685918).jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Mutton_Birds_096_%2851480685918%29.jpg",
+      "commons_file": "File:Mutton Birds 096 (51480685918).jpg",
+      "local_path": "/workspace/amm-widened-pool/images/tier_a_commons/the-mutton-birds.jpg",
+      "dimensions": [
+        2730,
+        2903
+      ],
+      "format": "JPEG",
+      "visual_check": "Close stage shot of a Mutton Birds guitarist (David Long)."
+    },
+    {
+      "artist": "The Warratahs",
+      "slug": "the-warratahs",
+      "tier": "tier_a_commons",
+      "risk": "low",
+      "license_or_rights": "CC BY-SA 2.0",
+      "credit": "Wendy Collings  from Wellington, New Zealand",
+      "source_landing_url": "https://commons.wikimedia.org/wiki/File:Warratahs_011_(51486770407).jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Warratahs_011_%2851486770407%29.jpg",
+      "commons_file": "File:Warratahs 011 (51486770407).jpg",
+      "local_path": "/workspace/amm-widened-pool/images/tier_a_commons/the-warratahs.jpg",
+      "dimensions": [
+        1407,
+        1440
+      ],
+      "format": "JPEG",
+      "visual_check": "Barry Saunders of The Warratahs singing and playing guitar."
+    },
+    {
+      "artist": "Villainy",
+      "slug": "villainy",
+      "tier": "tier_a_commons",
+      "risk": "low",
+      "license_or_rights": "CC BY-SA 2.0",
+      "credit": "Wendy Collings  from Wellington, New Zealand",
+      "source_landing_url": "https://commons.wikimedia.org/wiki/File:Villainy_332_(51499175658).jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Villainy_332_%2851499175658%29.jpg",
+      "commons_file": "File:Villainy 332 (51499175658).jpg",
+      "local_path": "/workspace/amm-widened-pool/images/tier_a_commons/villainy.jpg",
+      "dimensions": [
+        3142,
+        2248
+      ],
+      "format": "JPEG",
+      "visual_check": "Villainy member on stage, arms raised."
+    },
+    {
+      "artist": "Ardijah",
+      "slug": "ardijah",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC",
+      "rights_statement": "This work is licensed under a Creative Commons Attribution-Noncommercial 4.0 New Zealand License",
+      "credit": "Upper Hutt City Library",
+      "source": "DigitalNZ / Upper Hutt City Library",
+      "source_landing_url": "http://uhcl.recollect.co.nz/nodes/view/24649",
+      "image_url": "http://uhcl.recollect.co.nz/assets/display/53038-600",
+      "digitalnz_id": 36479545,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/ardijah.jpg",
+      "dimensions": [
+        999,
+        718
+      ],
+      "format": "JPEG",
+      "visual_check": "Greyscale portrait of vocalist Betty Ann Monga of Ardijah."
+    },
+    {
+      "artist": "Bunny Walters",
+      "slug": "bunny-walters",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC",
+      "rights_statement": "Restrictions: No cultural/ethical restrictions apply. However, the copyright holder has assigned a Creative Commons license. Copyright: NZME (New Zealand Media and Entertainment). We ask that, in addition to normal copyright and privacy considerations, users of our heritage resources uphold the mana and dignity of the people, communities and places depicted within. https://creativecommons.org/licenses/by-nc/4.0/",
+      "credit": "Bay of Plenty Times",
+      "source": "DigitalNZ / Tauranga City Libraries",
+      "source_landing_url": "https://paekoroki.tauranga.govt.nz/nodes/view/94123",
+      "image_url": "https://paekoroki.tauranga.govt.nz/assets/display/339007-600",
+      "digitalnz_id": 52387186,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/bunny-walters.jpg",
+      "dimensions": [
+        1000,
+        1003
+      ],
+      "format": "JPEG",
+      "visual_check": "Portrait of Bunny Walters outdoors, arms folded."
+    },
+    {
+      "artist": "Craig Scott",
+      "slug": "craig-scott",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC",
+      "rights_statement": "Creative Commons Attribution-NonCommercial 4.0 International License. Please contact us for information about using this material commercially.",
+      "credit": "Hawke's Bay Knowledge Bank",
+      "source": "DigitalNZ / Hawke's Bay Knowledge Bank",
+      "source_landing_url": "https://www.knowledgebank.org.nz/still_image/craig-scott-at-mayfair-hotel/",
+      "image_url": "https://cdn.knowledgebank.org.nz/node/699102/images/knightje2048_photos_010-011-001.jpg",
+      "digitalnz_id": 57284713,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/craig-scott.jpg",
+      "dimensions": [
+        1400,
+        927
+      ],
+      "format": "JPEG",
+      "visual_check": "Craig Scott performing at the Mayfair Hotel."
+    },
+    {
+      "artist": "Hogsnort Rupert",
+      "slug": "hogsnort-rupert",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC",
+      "rights_statement": "Creative Commons Attribution-NonCommercial 4.0 International License. Please contact us for information about using this material commercially.",
+      "credit": "Hawke's Bay Knowledge Bank",
+      "source": "DigitalNZ / Hawke's Bay Knowledge Bank",
+      "source_landing_url": "https://www.knowledgebank.org.nz/still_image/hogsnort-rupert-at-mayfair-hotel/",
+      "image_url": "https://cdn.knowledgebank.org.nz/node/699108/images/knightje2048_photos_012.jpg",
+      "digitalnz_id": 57284710,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/hogsnort-rupert.jpg",
+      "dimensions": [
+        1400,
+        941
+      ],
+      "format": "JPEG",
+      "visual_check": "Hogsnort Rupert band on stage."
+    },
+    {
+      "artist": "Maria Dallas",
+      "slug": "maria-dallas",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC",
+      "rights_statement": "Creative Commons Attribution-NonCommercial 4.0 International License. Please contact us for information about using this material commercially.",
+      "credit": "Hawke's Bay Knowledge Bank",
+      "source": "DigitalNZ / Hawke's Bay Knowledge Bank",
+      "source_landing_url": "https://www.knowledgebank.org.nz/still_image/maria-dallas-at-mayfair-hotel/",
+      "image_url": "https://cdn.knowledgebank.org.nz/node/699076/images/knightje2048_photos_005.jpg",
+      "digitalnz_id": 57284722,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/maria-dallas.jpg",
+      "dimensions": [
+        918,
+        1400
+      ],
+      "format": "JPEG",
+      "visual_check": "Maria Dallas performing on stage."
+    },
+    {
+      "artist": "Midge Marsden",
+      "slug": "midge-marsden",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC-ND",
+      "rights_statement": "Content licensed under Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported License",
+      "credit": "South Canterbury Museum",
+      "source": "DigitalNZ / South Canterbury Museum",
+      "source_landing_url": "https://timdc.pastperfectonline.com/photo/2E3436BD-2C0B-4D74-8EBE-633520370690",
+      "image_url": "https://s3.amazonaws.com/pastperfectonline/images/museum_58/139/20121866105.jpg",
+      "digitalnz_id": 42273286,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/midge-marsden.jpg",
+      "dimensions": [
+        595,
+        950
+      ],
+      "format": "JPEG",
+      "visual_check": "Framed portrait of Midge Marsden."
+    },
+    {
+      "artist": "The Fourmyula",
+      "slug": "the-fourmyula",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC",
+      "rights_statement": "This work is licensed under a Creative Commons Attribution-Noncommercial 4.0 New Zealand License",
+      "credit": "Ian Wallis",
+      "source": "DigitalNZ / Upper Hutt City Library",
+      "source_landing_url": "http://uhcl.recollect.co.nz/nodes/view/21551",
+      "image_url": "http://uhcl.recollect.co.nz/assets/display/45603-600",
+      "digitalnz_id": 33060300,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/the-fourmyula.jpg",
+      "dimensions": [
+        999,
+        613
+      ],
+      "format": "JPEG",
+      "visual_check": "Fourmyula promotional group shot."
+    },
+    {
+      "artist": "The Front Lawn",
+      "slug": "the-front-lawn",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC-ND",
+      "rights_statement": "Content licensed under Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported License",
+      "credit": "South Canterbury Museum",
+      "source": "DigitalNZ / South Canterbury Museum",
+      "source_landing_url": "https://timdc.pastperfectonline.com/photo/B5F1D963-F9F6-44B0-8C75-279519493146",
+      "image_url": "https://s3.amazonaws.com/pastperfectonline/images/museum_58/141/20121866833.jpg",
+      "digitalnz_id": 42274628,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/the-front-lawn.jpg",
+      "dimensions": [
+        950,
+        701
+      ],
+      "format": "JPEG",
+      "visual_check": "The Front Lawn group portrait."
+    },
+    {
+      "artist": "The La De Da's",
+      "slug": "the-la-de-das",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC",
+      "rights_statement": "This work is licensed under a Creative Commons Attribution-Noncommercial 4.0 New Zealand License",
+      "credit": "Revelle Jackson",
+      "source": "DigitalNZ / Upper Hutt City Library",
+      "source_landing_url": "http://uhcl.recollect.co.nz/nodes/view/4756",
+      "image_url": "http://uhcl.recollect.co.nz/assets/display/4758-600",
+      "digitalnz_id": 30681050,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/the-la-de-das.jpg",
+      "dimensions": [
+        1000,
+        974
+      ],
+      "format": "JPEG",
+      "visual_check": "The La De Das group portrait."
+    },
+    {
+      "artist": "The Verlaines",
+      "slug": "the-verlaines",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC-ND",
+      "rights_statement": "This work is licensed under a Creative Commons Attribution-Noncommercial-No Derivative Works 3.0 New Zealand License",
+      "credit": "Dunedin Public Libraries",
+      "source": "DigitalNZ / Dunedin Public Libraries",
+      "source_landing_url": "http://dunedin.recollect.co.nz/nodes/view/206021",
+      "image_url": "http://dunedin.recollect.co.nz/assets/display/213372-600",
+      "digitalnz_id": 43474855,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/the-verlaines.jpg",
+      "dimensions": [
+        424,
+        640
+      ],
+      "format": "JPEG",
+      "visual_check": "Portrait of Graeme Downes of The Verlaines."
+    },
+    {
+      "artist": "Tiny Ruins",
+      "slug": "tiny-ruins",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC-ND",
+      "rights_statement": "Attribution-NonCommercial-NoDerivs License",
+      "credit": "Christchurch City Libraries",
+      "source": "DigitalNZ / Christchurch City Libraries",
+      "source_landing_url": "https://www.flickr.com/photos/christchurchcitylibraries/28628797524",
+      "image_url": "https://live.staticflickr.com/8561/28628797524_6e8b24f9ec_z.jpg",
+      "digitalnz_id": 37286820,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/tiny-ruins.jpg",
+      "dimensions": [
+        640,
+        426
+      ],
+      "format": "JPEG",
+      "visual_check": "Hollie Fullbrook (Tiny Ruins) performing with guitar."
+    },
+    {
+      "artist": "Upper Hutt Posse",
+      "slug": "upper-hutt-posse",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC",
+      "rights_statement": "This work is licensed under a Creative Commons Attribution-Noncommercial 4.0 New Zealand License",
+      "credit": "Upper Hutt City Library",
+      "source": "DigitalNZ / Upper Hutt City Library",
+      "source_landing_url": "http://uhcl.recollect.co.nz/nodes/view/18028",
+      "image_url": "http://uhcl.recollect.co.nz/assets/display/33562-600",
+      "digitalnz_id": 35302877,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/upper-hutt-posse.jpg",
+      "dimensions": [
+        999,
+        735
+      ],
+      "format": "JPEG",
+      "visual_check": "Dean Hapeta of Upper Hutt Posse at a studio desk; face visible."
+    },
+    {
+      "artist": "Aaradhna",
+      "slug": "aaradhna",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC-SA 2.0",
+      "rights_statement": null,
+      "credit": "Next2Shine",
+      "source": "Openverse / Flickr",
+      "source_landing_url": "https://www.flickr.com/photos/30769273@N02/8751366106",
+      "image_url": "https://live.staticflickr.com/2888/8751366106_a54290a88e_b.jpg",
+      "digitalnz_id": null,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/aaradhna.jpg",
+      "dimensions": [
+        1024,
+        682
+      ],
+      "format": "JPEG",
+      "visual_check": "Aaradhna singing into a microphone."
+    },
+    {
+      "artist": "Antagonist A.D.",
+      "slug": "antagonist-ad",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC 2.0",
+      "rights_statement": null,
+      "credit": "Marms RTT",
+      "source": "Openverse / Flickr",
+      "source_landing_url": "https://www.flickr.com/photos/28942716@N08/3259297877",
+      "image_url": "https://live.staticflickr.com/3101/3259297877_bcf611525e.jpg",
+      "digitalnz_id": null,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/antagonist-ad.jpg",
+      "dimensions": [
+        372,
+        500
+      ],
+      "format": "JPEG",
+      "visual_check": "Antagonist A.D. performer on stage, face visible."
+    },
+    {
+      "artist": "Bird Nest Roys",
+      "slug": "bird-nest-roys",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC-ND 2.0",
+      "rights_statement": null,
+      "credit": "peteraagaard",
+      "source": "Openverse / Flickr",
+      "source_landing_url": "https://www.flickr.com/photos/145650172@N06/31935966986",
+      "image_url": "https://live.staticflickr.com/420/31935966986_7935579c7a_b.jpg",
+      "digitalnz_id": null,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/bird-nest-roys.jpg",
+      "dimensions": [
+        1023,
+        684
+      ],
+      "format": "JPEG",
+      "visual_check": "Bird Nest Roys on stage; band members visible."
+    },
+    {
+      "artist": "Bressa Creeting Cake",
+      "slug": "bressa-creeting-cake",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC 2.0",
+      "rights_statement": null,
+      "credit": "petra jane live archive",
+      "source": "Openverse / Flickr",
+      "source_landing_url": "https://www.flickr.com/photos/144689582@N06/52228873304",
+      "image_url": "https://live.staticflickr.com/65535/52228873304_91bc36b670_b.jpg",
+      "digitalnz_id": null,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/bressa-creeting-cake.jpg",
+      "dimensions": [
+        1024,
+        681
+      ],
+      "format": "JPEG",
+      "visual_check": "Bressa Creeting Cake performing."
+    },
+    {
+      "artist": "George D. Henderson",
+      "slug": "george-d-henderson",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC 2.0",
+      "rights_statement": null,
+      "credit": "petra jane live archive",
+      "source": "Openverse / Flickr",
+      "source_landing_url": "https://www.flickr.com/photos/144689582@N06/52217853295",
+      "image_url": "https://live.staticflickr.com/65535/52217853295_2637202e60_b.jpg",
+      "digitalnz_id": null,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/george-d-henderson.jpg",
+      "dimensions": [
+        1024,
+        681
+      ],
+      "format": "JPEG",
+      "visual_check": "George D. Henderson singing and playing guitar."
+    },
+    {
+      "artist": "Goodshirt",
+      "slug": "goodshirt",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC 2.0",
+      "rights_statement": null,
+      "credit": "petra jane live archive",
+      "source": "Openverse / Flickr",
+      "source_landing_url": "https://www.flickr.com/photos/144689582@N06/52403798644",
+      "image_url": "https://live.staticflickr.com/65535/52403798644_769f7667ed_b.jpg",
+      "digitalnz_id": null,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/goodshirt.jpg",
+      "dimensions": [
+        1023,
+        681
+      ],
+      "format": "JPEG",
+      "visual_check": "Goodshirt musician playing guitar on stage."
+    },
+    {
+      "artist": "Herriot Row",
+      "slug": "herriot-row",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC 2.0",
+      "rights_statement": null,
+      "credit": "petra jane live archive",
+      "source": "Openverse / Flickr",
+      "source_landing_url": "https://www.flickr.com/photos/144689582@N06/52258358300",
+      "image_url": "https://live.staticflickr.com/65535/52258358300_dc762c11b7_b.jpg",
+      "digitalnz_id": null,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/herriot-row.jpg",
+      "dimensions": [
+        1024,
+        682
+      ],
+      "format": "JPEG",
+      "visual_check": "Herriot Row musician with guitar."
+    },
+    {
+      "artist": "In Dread Response",
+      "slug": "in-dread-response",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC 2.0",
+      "rights_statement": null,
+      "credit": "Marms RTT",
+      "source": "Openverse / Flickr",
+      "source_landing_url": "https://www.flickr.com/photos/28942716@N08/3047131562",
+      "image_url": "https://live.staticflickr.com/3222/3047131562_860b0a9908.jpg",
+      "digitalnz_id": null,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/in-dread-response.jpg",
+      "dimensions": [
+        500,
+        490
+      ],
+      "format": "JPEG",
+      "visual_check": "In Dread Response performers on stage; faces visible."
+    },
+    {
+      "artist": "Kevin Borich",
+      "slug": "kevin-borich",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC-ND 2.0",
+      "rights_statement": null,
+      "credit": "jazzuality.com",
+      "source": "Openverse / Flickr",
+      "source_landing_url": "https://www.flickr.com/photos/36941633@N02/5083987081",
+      "image_url": "https://live.staticflickr.com/4086/5083987081_c107238253.jpg",
+      "digitalnz_id": null,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/kevin-borich.jpg",
+      "dimensions": [
+        333,
+        500
+      ],
+      "format": "JPEG",
+      "visual_check": "Kevin Borich playing guitar and singing."
+    },
+    {
+      "artist": "Massad",
+      "slug": "massad",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC 2.0",
+      "rights_statement": null,
+      "credit": "the pulse te auaha",
+      "source": "Openverse / Flickr",
+      "source_landing_url": "https://www.flickr.com/photos/20208599@N02/5015929517",
+      "image_url": "https://live.staticflickr.com/4087/5015929517_437ca4c464_b.jpg",
+      "digitalnz_id": null,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/massad.jpg",
+      "dimensions": [
+        679,
+        1024
+      ],
+      "format": "JPEG",
+      "visual_check": "Massad with guitar."
+    },
+    {
+      "artist": "Miho Wada",
+      "slug": "miho-wada",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC-ND 2.0",
+      "rights_statement": null,
+      "credit": "jmtimages",
+      "source": "Openverse / Flickr",
+      "source_landing_url": "https://www.flickr.com/photos/84992687@N00/4465621957",
+      "image_url": "https://live.staticflickr.com/2732/4465621957_988981fa36_b.jpg",
+      "digitalnz_id": null,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/miho-wada.jpg",
+      "dimensions": [
+        620,
+        1024
+      ],
+      "format": "JPEG",
+      "visual_check": "Miho Wada singing into a microphone."
+    },
+    {
+      "artist": "MOKOTRON",
+      "slug": "mokotron",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC 2.0",
+      "rights_statement": null,
+      "credit": "petra jane live archive",
+      "source": "Openverse / Flickr",
+      "source_landing_url": "https://www.flickr.com/photos/144689582@N06/53763589943",
+      "image_url": "https://live.staticflickr.com/65535/53763589943_2ca652a404_b.jpg",
+      "digitalnz_id": null,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/mokotron.jpg",
+      "dimensions": [
+        1024,
+        682
+      ],
+      "format": "JPEG",
+      "visual_check": "Mokotron at a microphone."
+    },
+    {
+      "artist": "Nesian Mystik",
+      "slug": "nesian-mystik",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC-SA 2.0",
+      "rights_statement": null,
+      "credit": "livvy",
+      "source": "Openverse / Flickr",
+      "source_landing_url": "https://www.flickr.com/photos/81212876@N00/2068741094",
+      "image_url": "https://live.staticflickr.com/2335/2068741094_dcf7c1acb2_b.jpg",
+      "digitalnz_id": null,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/nesian-mystik.jpg",
+      "dimensions": [
+        768,
+        1024
+      ],
+      "format": "JPEG",
+      "visual_check": "Nesian Mystik member portrait."
+    },
+    {
+      "artist": "P-Money",
+      "slug": "p-money",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC-SA 2.0",
+      "rights_statement": null,
+      "credit": "Simon Oosterman",
+      "source": "Openverse / Flickr",
+      "source_landing_url": "https://www.flickr.com/photos/16937103@N02/2171742930",
+      "image_url": "https://live.staticflickr.com/2002/2171742930_d80dd2511f_b.jpg",
+      "digitalnz_id": null,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/p-money.jpg",
+      "dimensions": [
+        683,
+        1024
+      ],
+      "format": "JPEG",
+      "visual_check": "P-Money at decks/keyboard, face visible."
+    },
+    {
+      "artist": "Rapture Ruckus",
+      "slug": "rapture-ruckus",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC-ND 2.0",
+      "rights_statement": null,
+      "credit": "Azzaroni",
+      "source": "Openverse / Flickr",
+      "source_landing_url": "https://www.flickr.com/photos/86274485@N00/534737151",
+      "image_url": "https://live.staticflickr.com/1049/534737151_e2020597fc_b.jpg",
+      "digitalnz_id": null,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/rapture-ruckus.jpg",
+      "dimensions": [
+        1024,
+        683
+      ],
+      "format": "JPEG",
+      "visual_check": "Rapture Ruckus performer at microphone."
+    },
+    {
+      "artist": "Shapeshifter",
+      "slug": "shapeshifter",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC-SA 2.0",
+      "rights_statement": null,
+      "credit": "Exit Festival",
+      "source": "Openverse / Flickr",
+      "source_landing_url": "https://www.flickr.com/photos/48584875@N05/14461030817",
+      "image_url": "https://live.staticflickr.com/2935/14461030817_9c535dc31b_b.jpg",
+      "digitalnz_id": null,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/shapeshifter.jpg",
+      "dimensions": [
+        1024,
+        683
+      ],
+      "format": "JPEG",
+      "visual_check": "NZ Shapeshifter performer singing; title identifies NZ Shapeshifter."
+    },
+    {
+      "artist": "Skallander",
+      "slug": "skallander",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC 2.0",
+      "rights_statement": null,
+      "credit": "Aeioux",
+      "source": "Openverse / Flickr",
+      "source_landing_url": "https://www.flickr.com/photos/54258032@N00/1418811254",
+      "image_url": "https://live.staticflickr.com/1376/1418811254_3497e1be05_b.jpg",
+      "digitalnz_id": null,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/skallander.jpg",
+      "dimensions": [
+        1024,
+        681
+      ],
+      "format": "JPEG",
+      "visual_check": "Skallander member Mitch singing."
+    },
+    {
+      "artist": "Tahuna Breaks",
+      "slug": "tahuna-breaks",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC-ND 2.0",
+      "rights_statement": null,
+      "credit": "Ariel Ophelia",
+      "source": "Openverse / Flickr",
+      "source_landing_url": "https://www.flickr.com/photos/96453774@N00/2332398132",
+      "image_url": "https://live.staticflickr.com/2157/2332398132_729793b7f5_b.jpg",
+      "digitalnz_id": null,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/tahuna-breaks.jpg",
+      "dimensions": [
+        1024,
+        768
+      ],
+      "format": "JPEG",
+      "visual_check": "Tahuna Breaks on stage."
+    },
+    {
+      "artist": "The Enright House",
+      "slug": "the-enright-house",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC 2.0",
+      "rights_statement": null,
+      "credit": "fraew",
+      "source": "Openverse / Flickr",
+      "source_landing_url": "https://www.flickr.com/photos/98215957@N00/2865332150",
+      "image_url": "https://live.staticflickr.com/3287/2865332150_992b4ebb5b_b.jpg",
+      "digitalnz_id": null,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/the-enright-house.jpg",
+      "dimensions": [
+        1024,
+        681
+      ],
+      "format": "JPEG",
+      "visual_check": "Enright House member Mark with guitar."
+    },
+    {
+      "artist": "Roy Montgomery",
+      "slug": "roy-montgomery",
+      "tier": "tier_b_cc_nc",
+      "risk": "moderate",
+      "license_or_rights": "CC BY-NC-SA 2.0",
+      "rights_statement": null,
+      "credit": "Ned Raggett",
+      "source": "Openverse / Flickr",
+      "source_landing_url": "https://www.flickr.com/photos/15409581@N00/15828007620",
+      "image_url": "https://live.staticflickr.com/7487/15828007620_50b9f90cbd_b.jpg",
+      "digitalnz_id": null,
+      "local_path": "/workspace/amm-widened-pool/images/tier_b_cc_nc/roy-montgomery.jpg",
+      "dimensions": [
+        670,
+        1024
+      ],
+      "format": "JPEG",
+      "visual_check": "Roy Montgomery with guitar."
+    },
+    {
+      "artist": "Andrew Fagan",
+      "slug": "andrew-fagan",
+      "tier": "tier_c_turnbull_unknown",
+      "risk": "higher",
+      "license_or_rights": "Unknown (copyright status unknown)",
+      "rights_statement": null,
+      "copyright": [
+        "Unknown"
+      ],
+      "usage": [
+        "Unknown"
+      ],
+      "credit": "Alexander Turnbull Library",
+      "source_landing_url": "http://natlib.govt.nz/records/22305593",
+      "image_url": "https://ndhadeliver.natlib.govt.nz/NLNZStreamGate/get?dps_pid=IE237502",
+      "digitalnz_id": 22305593,
+      "title": "Andrew Fagan",
+      "local_path": "/workspace/amm-widened-pool/images/tier_c_turnbull_unknown/andrew-fagan.jpg",
+      "dimensions": [
+        473,
+        700
+      ],
+      "format": "JPEG",
+      "visual_check": "Clear stage portrait of Andrew Fagan in costume at the 1985 NZ Music Awards."
+    },
+    {
+      "artist": "Blerta",
+      "slug": "blerta",
+      "tier": "tier_c_turnbull_unknown",
+      "risk": "higher",
+      "license_or_rights": "Unknown (copyright status unknown)",
+      "rights_statement": null,
+      "copyright": [
+        "Unknown"
+      ],
+      "usage": [
+        "Unknown"
+      ],
+      "credit": "Alexander Turnbull Library",
+      "source_landing_url": "http://natlib.govt.nz/records/22860817",
+      "image_url": "https://ndhadeliver.natlib.govt.nz/NLNZStreamGate/get?dps_pid=IE236989",
+      "digitalnz_id": 22860817,
+      "title": "Blerta",
+      "local_path": "/workspace/amm-widened-pool/images/tier_c_turnbull_unknown/blerta.jpg",
+      "dimensions": [
+        700,
+        451
+      ],
+      "format": "JPEG",
+      "visual_check": "Blerta group portrait; faces clear."
+    },
+    {
+      "artist": "Don Richardson",
+      "slug": "don-richardson",
+      "tier": "tier_c_turnbull_unknown",
+      "risk": "higher",
+      "license_or_rights": "Unknown (copyright status unknown)",
+      "rights_statement": null,
+      "copyright": [
+        "Unknown"
+      ],
+      "usage": [
+        "Unknown"
+      ],
+      "credit": "Alexander Turnbull Library",
+      "source_landing_url": "http://natlib.govt.nz/records/22842907",
+      "image_url": "https://ndhadeliver.natlib.govt.nz/NLNZStreamGate/get?dps_pid=IE3717297",
+      "digitalnz_id": 22842907,
+      "title": "Don Richardson rehearsing his arrangements for a Wellington jazz festival",
+      "local_path": "/workspace/amm-widened-pool/images/tier_c_turnbull_unknown/don-richardson.jpg",
+      "dimensions": [
+        539,
+        700
+      ],
+      "format": "JPEG",
+      "visual_check": "Don Richardson rehearsing at a music stand; face visible."
+    },
+    {
+      "artist": "Frankie Stevens",
+      "slug": "frankie-stevens",
+      "tier": "tier_c_turnbull_unknown",
+      "risk": "higher",
+      "license_or_rights": "Unknown (copyright status unknown)",
+      "rights_statement": null,
+      "copyright": [
+        "Unknown"
+      ],
+      "usage": [
+        "Unknown"
+      ],
+      "credit": "Alexander Turnbull Library",
+      "source_landing_url": "http://natlib.govt.nz/records/23123086",
+      "image_url": "https://ndhadeliver.natlib.govt.nz/NLNZStreamGate/get?dps_pid=IE309858",
+      "digitalnz_id": 23123086,
+      "title": "New Zealand pop singer Frankie Stevens",
+      "local_path": "/workspace/amm-widened-pool/images/tier_c_turnbull_unknown/frankie-stevens.jpg",
+      "dimensions": [
+        609,
+        700
+      ],
+      "format": "JPEG",
+      "visual_check": "Studio portrait of Frankie Stevens standing."
+    },
+    {
+      "artist": "House of Downtown",
+      "slug": "house-of-downtown",
+      "tier": "tier_c_turnbull_unknown",
+      "risk": "higher",
+      "license_or_rights": "Unknown (copyright status unknown)",
+      "rights_statement": "Copyright: Copyright Czeslaw Ian Jones.",
+      "copyright": [
+        "Unknown"
+      ],
+      "usage": [
+        "Unknown"
+      ],
+      "credit": "Alexander Turnbull Library",
+      "source_landing_url": "http://natlib.govt.nz/records/45806071",
+      "image_url": "https://ndhadeliver.natlib.govt.nz/NLNZStreamGate/get?dps_pid=IE76435702",
+      "digitalnz_id": 45806071,
+      "title": "Digital photographs of a live performance by 50Hz and House of Downtown",
+      "local_path": "/workspace/amm-widened-pool/images/tier_c_turnbull_unknown/house-of-downtown.jpg",
+      "dimensions": [
+        700,
+        525
+      ],
+      "format": "JPEG",
+      "visual_check": "Live performance, singer at microphone. Rights say Unknown but name copyright holder Czeslaw Ian Jones; no explicit permission sentence."
+    },
+    {
+      "artist": "John Christopher Bradshaw",
+      "slug": "john-christopher-bradshaw",
+      "tier": "tier_c_turnbull_unknown",
+      "risk": "higher",
+      "license_or_rights": "Unknown (copyright status unknown)",
+      "rights_statement": null,
+      "copyright": [
+        "Unknown"
+      ],
+      "usage": [
+        "Unknown"
+      ],
+      "credit": "Alexander Turnbull Library",
+      "source_landing_url": "http://natlib.govt.nz/records/23008603",
+      "image_url": "https://ndhadeliver.natlib.govt.nz/NLNZStreamGate/get?dps_pid=IE189690",
+      "digitalnz_id": 23008603,
+      "title": "Dr John Christopher Bradshaw",
+      "local_path": "/workspace/amm-widened-pool/images/tier_c_turnbull_unknown/john-christopher-bradshaw.jpg",
+      "dimensions": [
+        501,
+        700
+      ],
+      "format": "JPEG",
+      "visual_check": "Portrait of Dr John Christopher Bradshaw in academic dress."
+    },
+    {
+      "artist": "Oscar Natzka",
+      "slug": "oscar-natzka",
+      "tier": "tier_c_turnbull_unknown",
+      "risk": "higher",
+      "license_or_rights": "Unknown (copyright status unknown)",
+      "rights_statement": null,
+      "copyright": [
+        "Unknown"
+      ],
+      "usage": [
+        "Unknown"
+      ],
+      "credit": "Alexander Turnbull Library",
+      "source_landing_url": "http://natlib.govt.nz/records/23074454",
+      "image_url": "https://ndhadeliver.natlib.govt.nz/NLNZStreamGate/get?dps_pid=IE233276",
+      "digitalnz_id": 23074454,
+      "title": "Oscar Natzka singing",
+      "local_path": "/workspace/amm-widened-pool/images/tier_c_turnbull_unknown/oscar-natzka.jpg",
+      "dimensions": [
+        513,
+        700
+      ],
+      "format": "JPEG",
+      "visual_check": "Oscar Natzka standing beside a piano."
+    },
+    {
+      "artist": "Prince Tui Teka",
+      "slug": "prince-tui-teka",
+      "tier": "tier_c_turnbull_unknown",
+      "risk": "higher",
+      "license_or_rights": "Unknown (copyright status unknown)",
+      "rights_statement": null,
+      "copyright": [
+        "Unknown"
+      ],
+      "usage": [
+        "Unknown"
+      ],
+      "credit": "Alexander Turnbull Library",
+      "source_landing_url": "http://natlib.govt.nz/records/22781288",
+      "image_url": "https://ndhadeliver.natlib.govt.nz/NLNZStreamGate/get?dps_pid=IE273290",
+      "digitalnz_id": 22781288,
+      "title": "Portrait of Prince Tui Teka",
+      "local_path": "/workspace/amm-widened-pool/images/tier_c_turnbull_unknown/prince-tui-teka.jpg",
+      "dimensions": [
+        545,
+        700
+      ],
+      "format": "JPEG",
+      "visual_check": "Head-and-shoulders portrait of Prince Tui Teka."
+    },
+    {
+      "artist": "Suburban Reptiles",
+      "slug": "suburban-reptiles",
+      "tier": "tier_c_turnbull_unknown",
+      "risk": "higher",
+      "license_or_rights": "Unknown (copyright status unknown)",
+      "rights_statement": null,
+      "copyright": [
+        "Unknown"
+      ],
+      "usage": [
+        "Unknown"
+      ],
+      "credit": "Alexander Turnbull Library",
+      "source_landing_url": "http://natlib.govt.nz/records/22366767",
+      "image_url": "https://ndhadeliver.natlib.govt.nz/NLNZStreamGate/get?dps_pid=IE220668",
+      "digitalnz_id": 22366767,
+      "title": "Suburban Reptiles",
+      "local_path": "/workspace/amm-widened-pool/images/tier_c_turnbull_unknown/suburban-reptiles.jpg",
+      "dimensions": [
+        700,
+        473
+      ],
+      "format": "JPEG",
+      "visual_check": "Suburban Reptiles group photo; members visible."
+    },
+    {
+      "artist": "The Chicks",
+      "slug": "the-chicks",
+      "tier": "tier_c_turnbull_unknown",
+      "risk": "higher",
+      "license_or_rights": "Unknown (copyright status unknown)",
+      "rights_statement": null,
+      "copyright": [
+        "Unknown"
+      ],
+      "usage": [
+        "Unknown"
+      ],
+      "credit": "Alexander Turnbull Library",
+      "source_landing_url": "http://natlib.govt.nz/records/22688574",
+      "image_url": "https://ndhadeliver.natlib.govt.nz/NLNZStreamGate/get?dps_pid=IE1418848",
+      "digitalnz_id": 22688574,
+      "title": "Photograph of the popular singing duo, \"The Chicks\"",
+      "local_path": "/workspace/amm-widened-pool/images/tier_c_turnbull_unknown/the-chicks.jpg",
+      "dimensions": [
+        469,
+        700
+      ],
+      "format": "JPEG",
+      "visual_check": "Autographed portrait of the singing duo The Chicks."
+    }
+  ],
+  "rejected_after_visual_or_rights_check": [
+    {
+      "slug": "blerta",
+      "artist": "Blerta",
+      "reviewed_as": "tier_b_cc_nc",
+      "reason": "Distant outdoor group under a tent; faces too small. Better Turnbull group portrait moved to Tier C."
+    },
+    {
+      "slug": "david-farquhar",
+      "artist": "David Farquhar",
+      "reviewed_as": "tier_b_cc_nc",
+      "reason": "Not a CC-NC image: Te Ara text licence is CC BY-NC, but the photograph requires Alexander Turnbull Library permission before re-use."
+    },
+    {
+      "slug": "john-christopher-bradshaw",
+      "artist": "John Christopher Bradshaw",
+      "reviewed_as": "tier_b_cc_nc",
+      "reason": "Not a CC-NC image: Turnbull permission required before re-use. Turnbull Unknown portrait used in Tier C."
+    },
+    {
+      "slug": "mitch-james",
+      "artist": "Mitch James",
+      "reviewed_as": "tier_b_cc_nc",
+      "reason": "Canterbury Stories file could not be downloaded (HTTP 403 challenge page). Not staged."
+    },
+    {
+      "slug": "the-exponents",
+      "artist": "The Exponents",
+      "reviewed_as": "tier_b_cc_nc",
+      "reason": "Download failed (403). Cached Canterbury Stories copy is a distant crowd/stage-screen shot, not a portrait."
+    },
+    {
+      "slug": "omc",
+      "artist": "OMC",
+      "reviewed_as": "tier_b_cc_nc",
+      "reason": "Te Ara video still; the CC BY-NC wording applies to Te Ara text, not clearly to the image."
+    },
+    {
+      "slug": "prince-tui-teka",
+      "artist": "Prince Tui Teka",
+      "reviewed_as": "tier_b_cc_nc",
+      "reason": "Not CC-NC: private-study / clearance-required wording. Turnbull Unknown portrait used in Tier C."
+    },
+    {
+      "slug": "the-yandall-sisters",
+      "artist": "The Yandall Sisters",
+      "reviewed_as": "tier_b_cc_nc",
+      "reason": "Not CC-NC: private-study / clearance-required wording. No clean Unknown portrait available (Auckland Libraries set is copyright-restricted)."
+    },
+    {
+      "slug": "andrew-fagan",
+      "artist": "Andrew Fagan",
+      "reviewed_as": "tier_b_cc_nc",
+      "reason": "Hooded stage shot, face hidden in blue light. Clear Turnbull Unknown portrait used in Tier C."
+    },
+    {
+      "slug": "breaks-co-op",
+      "artist": "Breaks Co-Op",
+      "reviewed_as": "tier_b_cc_nc",
+      "reason": "Festival crowd seen from behind; band not identifiable."
+    },
+    {
+      "slug": "cut-off-your-hands",
+      "artist": "Cut Off Your Hands",
+      "reviewed_as": "tier_b_cc_nc",
+      "reason": "Band photographed from behind; faces not visible."
+    },
+    {
+      "slug": "die-die-die",
+      "artist": "Die! Die! Die!",
+      "reviewed_as": "tier_b_cc_nc",
+      "reason": "Performer lying down, face not shown."
+    },
+    {
+      "slug": "goodnight-nurse",
+      "artist": "Goodnight Nurse",
+      "reviewed_as": "tier_b_cc_nc",
+      "reason": "Audience in foreground; performers not the subject."
+    },
+    {
+      "slug": "kerretta",
+      "artist": "Kerretta",
+      "reviewed_as": "tier_b_cc_nc",
+      "reason": "Motion-blurred drummer with face hidden by hair."
+    },
+    {
+      "slug": "luke-hurley",
+      "artist": "Luke Hurley",
+      "reviewed_as": "tier_b_cc_nc",
+      "reason": "Distant stage with video screens; performer not identifiable."
+    },
+    {
+      "slug": "parachute-band",
+      "artist": "Parachute Band",
+      "reviewed_as": "tier_b_cc_nc",
+      "reason": "Crowd and stage lights; no performer portrait."
+    },
+    {
+      "slug": "rhian-sheehan",
+      "artist": "Rhian Sheehan",
+      "reviewed_as": "tier_b_cc_nc",
+      "reason": "Distant stage lighting; no identifiable person."
+    },
+    {
+      "slug": "sneaky-feelings",
+      "artist": "Sneaky Feelings",
+      "reviewed_as": "tier_b_cc_nc",
+      "reason": "Album sleeve, not a portrait."
+    },
+    {
+      "slug": "spacifix",
+      "artist": "Spacifix",
+      "reviewed_as": "tier_b_cc_nc",
+      "reason": "Children receiving a hip-hop dance prize; not an artist portrait."
+    },
+    {
+      "slug": "supergroove",
+      "artist": "Supergroove",
+      "reviewed_as": "tier_b_cc_nc",
+      "reason": "Wide distant stage; band members too small."
+    }
+  ],
+  "excluded_restricted_sets": {
+    "auckland_libraries_copyright_restrictions": [
+      "hello-sailor",
+      "dave-mcartney",
+      "graham-brazier",
+      "th-dudes",
+      "dd-smash",
+      "the-yandall-sisters",
+      "waves"
+    ],
+    "note": "These Auckland Libraries records say \"Copyright restrictions apply\" and image downloads returned HTTP 403. They are not Tier C Unknown.",
+    "permission_or_clearance_required": [
+      "dei-hamo",
+      "fast-crew",
+      "jakob",
+      "minuit",
+      "pitch-black",
+      "kraus",
+      "the-midnights",
+      "the-mutton-birds Turnbull copy",
+      "the-warratahs Turnbull copy",
+      "villainy Turnbull copy"
+    ]
+  },
+  "blockers": [
+    "Commons extra search (stage3) hit cirrussearch-too-busy errors and did not finish; article-file scan added no usable portraits.",
+    "Openverse rejected a browser User-Agent with a Cloudflare challenge; plain requests succeeded for all 253.",
+    "Canterbury Stories (Christchurch City Libraries) image URLs returned HTTP 403, so mitch-james could not be staged.",
+    "Auckland Libraries restricted image URLs returned HTTP 403."
+  ],
+  "sql": {
+    "applied": false,
+    "files": [
+      "tier_a_commons.sql",
+      "tier_b_cc_nc.sql",
+      "tier_c_turnbull_unknown.sql"
+    ],
+    "note": "SQL is staged only. image_url points at the remote source file/thumbnail because staged files are outside the site repo. Copy files into the site before switching to local paths. Updates only fill empty image_url."
+  }
+}
