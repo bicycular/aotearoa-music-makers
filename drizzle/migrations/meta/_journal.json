@@ -29,6 +29,13 @@
       "when": 1797674640004,
       "tag": "0003_apply_enrichment_updates",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1797757367775,
+      "tag": "0004_restrict_musician_writes_to_admins",
+      "breakpoints": true
     }
   ]
 }
