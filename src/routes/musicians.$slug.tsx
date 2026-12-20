@@ -40,9 +40,15 @@ export const Route = createFileRoute("/musicians/$slug")({
   notFoundComponent: ListingNotFound,
 });
 
-/** Only http(s) links are shown, so a mistyped entry can never become a script link. */
-function safeUrl(value: string | null | undefined): string | null {
+/**
+ * Only http(s) links are shown, so a mistyped entry can never become a script link.
+ * Site-relative paths such as "/images/digitalnz/example.jpg" (self-hosted portraits)
+ * are allowed for images only.
+ */
+function safeUrl(value: string | null | undefined, allowSiteRelative = false): string | null {
   if (!value) return null;
+  const trimmed = value.trim();
+  if (allowSiteRelative && /^\/(?!\/)[^\\]*$/.test(trimmed)) return trimmed;
   try {
     const url = new URL(value.trim());
     return url.protocol === "https:" || url.protocol === "http:" ? url.href : null;
@@ -69,7 +75,7 @@ function MusicianPage() {
   const musician: MusicianWithOptionalImage = data;
   const links = linksOf(musician);
   const place = placeOf(musician);
-  const portraitUrl = safeUrl(musician.image_url);
+  const portraitUrl = safeUrl(musician.image_url, true);
   const portraitSourceUrl = safeUrl(musician.image_source_url);
   const facts = [
     { label: "Genre", value: musician.genre?.trim() || null },

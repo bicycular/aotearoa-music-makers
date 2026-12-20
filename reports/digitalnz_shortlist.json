@@ -1,0 +1,126 @@
+{
+  "generated_at": "2026-12-20T23:59:19+1300",
+  "source": "DigitalNZ (api.digitalnz.org/v3) via scripts/enrich_from_digitalnz.py",
+  "rights_rule": "usage includes \"Use commercially\" AND an explicit Public Domain / No known copyright restrictions / CC0 / CC BY / CC BY-SA statement; no Unknown, all rights reserved, NC/ND, contact/permission wording, ephemera or album covers; artist name must match; every approval visually checked.",
+  "targets_scanned": 255,
+  "survivor_artists": 29,
+  "survivor_records": 176,
+  "approved_count": 2,
+  "approved": [
+    {
+      "artist": "Max Merritt",
+      "slug": "max-merritt",
+      "digitalnz_id": 40184618,
+      "title": "Max Merritt and the Meteors at the Oriental Ballroom, Symonds Street, 1964",
+      "date": "1964-05-14",
+      "content_partner": "Auckland Libraries",
+      "creator": "Rykenberg Photography",
+      "licence": "CC BY",
+      "rights_statement": "Creative Commons Licence: Attribution CC BY",
+      "usage": [
+        "Share",
+        "Modify",
+        "Use commercially"
+      ],
+      "width": 1162,
+      "height": 770,
+      "public_path": "/images/digitalnz/max-merritt.jpg",
+      "supabase_storage_path": "musician-portraits/digitalnz/max-merritt.jpg",
+      "landing_url": "https://kura.aucklandlibraries.govt.nz/digital/collection/photos/id/71434",
+      "digitalnz_url": "https://digitalnz.org/records/40184618",
+      "credit_text": "Photo: Rykenberg Photography, Auckland Libraries · CC BY",
+      "visual_review": "verified: the artist is named in the record description and clearly shown performing"
+    },
+    {
+      "artist": "Peter Posa",
+      "slug": "peter-posa",
+      "digitalnz_id": 57505245,
+      "title": "The Shiralee Nightclub, Customs Street West, 1962",
+      "date": "1960-1969",
+      "content_partner": "Auckland Libraries",
+      "creator": "Rykenberg Photography",
+      "licence": "CC BY",
+      "rights_statement": "Creative Commons Licence: Attribution CC BY",
+      "usage": [
+        "Share",
+        "Modify",
+        "Use commercially"
+      ],
+      "width": 668,
+      "height": 1000,
+      "public_path": "/images/digitalnz/peter-posa.jpg",
+      "supabase_storage_path": "musician-portraits/digitalnz/peter-posa.jpg",
+      "landing_url": "https://kura.aucklandlibraries.govt.nz/digital/collection/photos/id/356967",
+      "digitalnz_url": "https://digitalnz.org/records/57505245",
+      "credit_text": "Photo: Rykenberg Photography, Auckland Libraries · CC BY",
+      "visual_review": "verified: the artist is named in the record description and clearly shown performing"
+    }
+  ],
+  "needs_review": [
+    {
+      "slug": "luger-boa",
+      "artist": "Luger Boa",
+      "note": "Big Day Out 2009 stage shot (Matt Elliott, Auckland Libraries, CC BY, 1027x770): the band is small and distant behind the crowd, so it is not a usable portrait.",
+      "digitalnz_id": 43501881,
+      "title": "Big Day Out at Mount Smart Stadium, 2009",
+      "content_partner": "Auckland Libraries",
+      "landing_url": "https://kura.aucklandlibraries.govt.nz/digital/collection/photos/id/64381"
+    },
+    {
+      "slug": "dinah-lee",
+      "artist": "Dinah Lee",
+      "note": "1966 Vietnam group photo (Australian War Memorial via Trove, public domain, 753x770): carries an \"AUSTRALIAN WAR MEMORIAL\" watermark and shows a group in a weapon pit, not a portrait.",
+      "digitalnz_id": 38754710,
+      "title": "Vietnam. 1966-06. Trooper Paul Fottrill of Coorparoo, Qld (second from left), took singer Dinah Lee and New Zealand Gunners Peter Botica (left), William Subrizsky and George Pahau into a weapon pit ..",
+      "content_partner": "Trove",
+      "landing_url": "https://trove.nla.gov.au/work/229267619"
+    },
+    {
+      "slug": "when-the-cats-away",
+      "artist": "When the Cat's Away",
+      "note": "34 Wellington City Council Archives CC-BY transparencies captioned only \"UB40 concert / When the Cats Away\" (1991-1993); which frames show the NZ band cannot be confirmed, and the landing pages returned HTTP 403.",
+      "digitalnz_ids": [
+        51055402,
+        51055408,
+        51055414,
+        51055417,
+        51055420,
+        51055423,
+        51055426,
+        51055429,
+        51055432,
+        51055435,
+        51049780,
+        51049789,
+        51049798,
+        51049807,
+        51049816,
+        51049825,
+        51049834,
+        51049843,
+        51049852,
+        51049858,
+        51049870,
+        51049882,
+        51049891,
+        51049900,
+        51049909,
+        51049918,
+        51049927,
+        51049948,
+        51049975,
+        51049999,
+        51050020,
+        51050056,
+        51050086,
+        51050098
+      ],
+      "content_partner": "Wellington City Council Archives"
+    }
+  ],
+  "hosting": {
+    "option_a_public": "Files in public/images/digitalnz/, referenced as /images/digitalnz/<slug>.jpg",
+    "option_b_supabase": "scripts/upload_digitalnz_to_supabase.mjs uploads to bucket musician-portraits at digitalnz/<slug>.jpg; public URL <SUPABASE_URL>/storage/v1/object/public/musician-portraits/digitalnz/<slug>.jpg"
+  },
+  "clearance_list": "reports/digitalnz_turnbull_clearance.json (Unknown-rights photos; not cleared for reuse)"
+}

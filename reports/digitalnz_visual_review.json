@@ -1,0 +1,178 @@
+{
+  "generated_at": "2026-12-20T23:59:19+1300",
+  "survivor_artists": 29,
+  "survivor_records": 176,
+  "approved": [
+    {
+      "slug": "max-merritt",
+      "digitalnz_id": 40184618
+    },
+    {
+      "slug": "peter-posa",
+      "digitalnz_id": 57505245
+    }
+  ],
+  "needs_review": [
+    {
+      "slug": "luger-boa",
+      "artist": "Luger Boa",
+      "note": "Big Day Out 2009 stage shot (Matt Elliott, Auckland Libraries, CC BY, 1027x770): the band is small and distant behind the crowd, so it is not a usable portrait.",
+      "digitalnz_id": 43501881,
+      "title": "Big Day Out at Mount Smart Stadium, 2009",
+      "content_partner": "Auckland Libraries",
+      "landing_url": "https://kura.aucklandlibraries.govt.nz/digital/collection/photos/id/64381"
+    },
+    {
+      "slug": "dinah-lee",
+      "artist": "Dinah Lee",
+      "note": "1966 Vietnam group photo (Australian War Memorial via Trove, public domain, 753x770): carries an \"AUSTRALIAN WAR MEMORIAL\" watermark and shows a group in a weapon pit, not a portrait.",
+      "digitalnz_id": 38754710,
+      "title": "Vietnam. 1966-06. Trooper Paul Fottrill of Coorparoo, Qld (second from left), took singer Dinah Lee and New Zealand Gunners Peter Botica (left), William Subrizsky and George Pahau into a weapon pit ..",
+      "content_partner": "Trove",
+      "landing_url": "https://trove.nla.gov.au/work/229267619"
+    },
+    {
+      "slug": "when-the-cats-away",
+      "artist": "When the Cat's Away",
+      "note": "34 Wellington City Council Archives CC-BY transparencies captioned only \"UB40 concert / When the Cats Away\" (1991-1993); which frames show the NZ band cannot be confirmed, and the landing pages returned HTTP 403.",
+      "digitalnz_ids": [
+        51055402,
+        51055408,
+        51055414,
+        51055417,
+        51055420,
+        51055423,
+        51055426,
+        51055429,
+        51055432,
+        51055435,
+        51049780,
+        51049789,
+        51049798,
+        51049807,
+        51049816,
+        51049825,
+        51049834,
+        51049843,
+        51049852,
+        51049858,
+        51049870,
+        51049882,
+        51049891,
+        51049900,
+        51049909,
+        51049918,
+        51049927,
+        51049948,
+        51049975,
+        51049999,
+        51050020,
+        51050056,
+        51050086,
+        51050098
+      ],
+      "content_partner": "Wellington City Council Archives"
+    }
+  ],
+  "false_positive_artists": {
+    "ashley-cooper": "records depict unrelated people, places, objects, animals or specimens",
+    "breathe": "records depict unrelated people, places, objects, animals or specimens",
+    "don-richardson": "records depict unrelated people, places, objects, animals or specimens",
+    "headband": "records depict unrelated people, places, objects, animals or specimens",
+    "human": "records depict unrelated people, places, objects, animals or specimens",
+    "jennie": "records depict unrelated people, places, objects, animals or specimens",
+    "keri": "records depict unrelated people, places, objects, animals or specimens",
+    "leisure": "records depict unrelated people, places, objects, animals or specimens",
+    "low-profile": "records depict unrelated people, places, objects, animals or specimens",
+    "marc-hunter": "records depict unrelated people, places, objects, animals or specimens",
+    "mother-goose": "records depict unrelated people, places, objects, animals or specimens",
+    "ngaire": "records depict unrelated people, places, objects, animals or specimens",
+    "parmentier": "records depict unrelated people, places, objects, animals or specimens",
+    "roy-montgomery": "records depict unrelated people, places, objects, animals or specimens",
+    "rubicon": "records depict unrelated people, places, objects, animals or specimens",
+    "snapper": "records depict unrelated people, places, objects, animals or specimens",
+    "strike": "records depict unrelated people, places, objects, animals or specimens",
+    "superette": "records depict unrelated people, places, objects, animals or specimens",
+    "tadpole": "records depict unrelated people, places, objects, animals or specimens",
+    "the-chicks": "records depict unrelated people, places, objects, animals or specimens",
+    "the-enemy": "records depict unrelated people, places, objects, animals or specimens",
+    "the-front-lawn": "records depict unrelated people, places, objects, animals or specimens",
+    "the-rumour": "all 8 records are \"Graham Parker and the Rumour\" (UK band)",
+    "waves": "records depict unrelated people, places, objects, animals or specimens"
+  },
+  "later_viewed_and_rejected": {
+    "ids": [
+      61754161,
+      49811260,
+      42914016,
+      41692156,
+      40856548,
+      40298136,
+      40298144
+    ],
+    "note": "Jennie, Keri, Leisure, Low Profile: unrelated. Max Merritt 40298136/40298144: Shiralee group shots that are weaker than the approved stage photo."
+  },
+  "not_viewable_records": {
+    "reason": "Image not retrievable from the box: partner hosts returned HTTP 403 and digitalnz.org record pages returned an AWS WAF challenge (HTTP 202).",
+    "by_artist": {
+      "leisure": [
+        41692954
+      ],
+      "low-profile": [
+        40856544
+      ],
+      "max-merritt": [
+        40299454,
+        40299452,
+        40299456,
+        40299448,
+        40299444,
+        40299450
+      ],
+      "ngaire": [
+        64367006,
+        64671626
+      ],
+      "peter-posa": [
+        57505249,
+        57505238,
+        57505240,
+        57505246
+      ],
+      "rubicon": [
+        38366147,
+        38366124,
+        38366128
+      ],
+      "superette": [
+        49258996,
+        49259104
+      ],
+      "the-front-lawn": [
+        43502636,
+        39650182,
+        40037880,
+        40037885,
+        41698878,
+        41700855
+      ],
+      "the-rumour": [
+        44671325,
+        44671239,
+        44671293,
+        44671281,
+        44671241
+      ],
+      "waves": [
+        53297473,
+        54296866
+      ],
+      "when-the-cats-away": [
+        51049834,
+        51049900,
+        51049927
+      ]
+    },
+    "note": "Max Merritt and Peter Posa entries are other frames from the same shoots as the approved photos."
+  }
+}

@@ -6,6 +6,10 @@ export interface MagazinePortraitProps {
   license?: string | null | undefined;
   sourceUrl?: string | null | undefined;
   caption?: string | null | undefined;
+  /** Optional photographer / rights holder, e.g. "Rykenberg Photography". */
+  credit?: string | null | undefined;
+  /** Optional holding institution or host, e.g. "Auckland Libraries". */
+  sourceName?: string | null | undefined;
 }
 
 type LicenseKind = "pd" | "cc" | "other";
@@ -24,11 +28,51 @@ function shortBadgeLabel(license: string | null | undefined): string {
   return "PD";
 }
 
+/** Known image hosts -> the name readers should see in the credit line. */
+const SOURCE_NAMES: Array<[RegExp, string]> = [
+  [/(^|\.)wikimedia\.org$|(^|\.)wikipedia\.org$/, "Wikimedia Commons"],
+  [/(^|\.)aucklandlibraries\.govt\.nz$/, "Auckland Libraries"],
+  [/(^|\.)digitalnz\.org$/, "DigitalNZ"],
+  [/(^|\.)natlib\.govt\.nz$/, "National Library of New Zealand"],
+  [/(^|\.)aucklandmuseum\.com$/, "Auckland Museum"],
+  [/(^|\.)tepapa\.govt\.nz$/, "Te Papa"],
+  [/(^|\.)canterburystories\.nz$/, "Christchurch City Libraries"],
+  [/(^|\.)recollect\.co\.nz$/, "Recollect"],
+  [/(^|\.)trove\.nla\.gov\.au$|(^|\.)nla\.gov\.au$/, "Trove"],
+];
+
+/**
+ * Work out the source label for a credit line.
+ * Priority: explicit sourceName > known host of sourceUrl > Wikimedia Commons when there is
+ * no source URL (keeps legacy rows unchanged) > the source URL's hostname.
+ */
+export function sourceLabel(
+  sourceUrl: string | null | undefined,
+  sourceName?: string | null | undefined,
+): string {
+  const explicit = sourceName?.trim();
+  if (explicit) return explicit;
+  const raw = sourceUrl?.trim();
+  if (!raw) return "Wikimedia Commons";
+  let host = "";
+  try {
+    host = new URL(raw).hostname.toLowerCase();
+  } catch {
+    return "Wikimedia Commons";
+  }
+  for (const [pattern, label] of SOURCE_NAMES) {
+    if (pattern.test(host)) return label;
+  }
+  return host.replace(/^www\./, "") || "Wikimedia Commons";
+}
+
 /**
  * Editorial magazine-style portrait with scroll-reveal pop-out and hover rotate.
  * Public Domain / CC0 images keep the spinning PD/CC0 stamp badge.
- * CC BY / CC BY-SA images show a small attribution credit (licence + link to the
- * Wikimedia Commons file page) instead of the stamp. Respects prefers-reduced-motion.
+ * CC BY / CC BY-SA images show a small attribution credit (photographer and/or source +
+ * licence, linked to the source page) instead of the stamp. The source defaults to
+ * Wikimedia Commons and is inferred from the source URL for other hosts such as
+ * DigitalNZ partners. Respects prefers-reduced-motion.
  */
 export function MagazinePortrait({
   imageUrl,
@@ -36,6 +80,8 @@ export function MagazinePortrait({
   license,
   sourceUrl,
   caption,
+  credit,
+  sourceName,
 }: MagazinePortraitProps) {
   const containerRef = useRef<HTMLElement | null>(null);
   const [visible, setVisible] = useState(false);
@@ -65,6 +111,14 @@ export function MagazinePortrait({
   const showStamp = kind === "pd";
   const badge = shortBadgeLabel(license);
   const licenseLabel = license?.trim() || "Licence not listed";
+  const source = sourceLabel(sourceUrl, sourceName);
+  const creditName = credit?.trim();
+  const attribution = creditName
+    ? creditName === source
+      ? creditName
+      : `${creditName}, ${source}`
+    : source;
+  const externalSource = Boolean(sourceUrl && /^https?:\/\//i.test(sourceUrl));
 
   return (
     <figure
@@ -102,7 +156,7 @@ export function MagazinePortrait({
                 rel="noreferrer"
                 className="magazine-popout__credit shrink-0"
               >
-                Commons ({license ?? "Public domain"})
+                {source === "Wikimedia Commons" ? "Commons" : source} ({license ?? "Public domain"})
               </a>
             ) : (
               <span className="shrink-0">{license ?? "Public domain"}</span>
@@ -116,14 +170,14 @@ export function MagazinePortrait({
             {sourceUrl ? (
               <a
                 href={sourceUrl}
-                target="_blank"
+                target={externalSource ? "_blank" : undefined}
                 rel="noreferrer license"
                 className="magazine-popout__credit"
               >
-                Wikimedia Commons
+                {attribution}
               </a>
             ) : (
-              <span>Wikimedia Commons</span>
+              <span>{attribution}</span>
             )}
             <span> · {licenseLabel}</span>
           </p>
