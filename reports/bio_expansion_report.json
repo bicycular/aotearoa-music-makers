@@ -1,0 +1,3989 @@
+{
+  "generated_for": "Aotearoa Music Makers (musicians.co.nz)",
+  "seeded_acts": 437,
+  "acts_with_expanded_bio": 435,
+  "acts_left_unchanged": [
+    {
+      "slug": "keri",
+      "name": "KERI",
+      "reason": "Linked Wikipedia page is KERI, a Bakersfield, California radio station; no reliable public information identifying an NZ musician called KERI was found."
+    },
+    {
+      "slug": "metal-fusion",
+      "name": "Metal Fusion",
+      "reason": "Redirects to Beyblade: Metal Fusion (manga). No reliable public information identifying an NZ musician called Metal Fusion was found, so the existing bio is left unchanged."
+    }
+  ],
+  "word_counts": {
+    "before_all": {
+      "count": 435,
+      "min": 12,
+      "median": 30,
+      "mean": 29.6,
+      "max": 74
+    },
+    "after_all": {
+      "count": 435,
+      "min": 40,
+      "median": 78,
+      "mean": 86.2,
+      "max": 188
+    },
+    "by_fame_tier": {
+      "iconic": {
+        "target_words": [
+          130,
+          180
+        ],
+        "before": {
+          "count": 19,
+          "min": 43,
+          "median": 60,
+          "mean": 58.9,
+          "max": 74
+        },
+        "after": {
+          "count": 19,
+          "min": 87,
+          "median": 153,
+          "mean": 153.9,
+          "max": 188
+        },
+        "below_target": [
+          "chanel-cole"
+        ],
+        "within_target": 16,
+        "above_target": 2
+      },
+      "well_known": {
+        "target_words": [
+          90,
+          130
+        ],
+        "before": {
+          "count": 86,
+          "min": 15,
+          "median": 43.0,
+          "mean": 42.0,
+          "max": 59
+        },
+        "after": {
+          "count": 86,
+          "min": 85,
+          "median": 118.0,
+          "mean": 118.5,
+          "max": 159
+        },
+        "below_target": [
+          "rhian-sheehan",
+          "ulcerate"
+        ],
+        "within_target": 58,
+        "above_target": 26
+      },
+      "moderate": {
+        "target_words": [
+          65,
+          95
+        ],
+        "before": {
+          "count": 190,
+          "min": 14,
+          "median": 31.0,
+          "mean": 30.9,
+          "max": 41
+        },
+        "after": {
+          "count": 190,
+          "min": 65,
+          "median": 79.0,
+          "mean": 81.4,
+          "max": 120
+        },
+        "below_target": [],
+        "within_target": 162,
+        "above_target": 28
+      },
+      "lesser_known": {
+        "target_words": [
+          40,
+          65
+        ],
+        "before": {
+          "count": 140,
+          "min": 12,
+          "median": 16.0,
+          "mean": 16.3,
+          "max": 23
+        },
+        "after": {
+          "count": 140,
+          "min": 40,
+          "median": 62.0,
+          "mean": 63.7,
+          "max": 125
+        },
+        "below_target": [],
+        "within_target": 95,
+        "above_target": 45
+      }
+    },
+    "tier_note": "Length targets are guides. Some well-known and lesser-known bios run above their band where the source had plenty of substance; trimming them raised overlap ratios, so the fuller versions were kept. Chanel Cole (87) is the only iconic bio below 130 because her source is thin."
+  },
+  "overlap_6gram": {
+    "method": "6-gram overlap: lowercase word tokens; shared bio 6-grams divided by total bio 6-grams, compared against the act's Wikipedia extract plus any extra NZ source text gathered (AudioCulture etc.)",
+    "mean_ratio": 0.03,
+    "pooled_ratio": 0.0302,
+    "bios_zero_overlap": 98,
+    "bios_at_or_above_5pct": 94,
+    "max_ratio": 0.0847,
+    "max_ratio_slug": "monte-video-and-the-cassettes",
+    "copied_sentences": 0,
+    "note": "Average is well under the 5% target and no bio sentence is copied verbatim. The 94 bios at or above 5% are driven mainly by unavoidable shared proper-noun runs (song/album titles of 5+ words, band-name lists, award names); the highest is Monte Video and the Cassettes at 8.47% because its hit title \"Shoop Shoop Diddy Wop Cumma Cumma Wang Dang\" is eight words long."
+  },
+  "wrong_subject_redirects": {
+    "total": 12,
+    "rescued": 11,
+    "skipped": 1,
+    "acts": [
+      {
+        "slug": "gst",
+        "name": "GST",
+        "issue": "redirects to Opshop",
+        "resolution": "rescued",
+        "detail": "Wikipedia link points to Opshop; GST was Opshop's original name (Goldfish Shopping Trolley). Bio written from the Opshop article and NZ sources.",
+        "previous_words": 31,
+        "new_words": 69
+      },
+      {
+        "slug": "ken-kincaid",
+        "name": "Ken Kincaid",
+        "issue": "redirects to The Mauri Hikitia (compilation album)",
+        "resolution": "rescued",
+        "detail": "Redirects to the 1981 compilation album The Mauri Hikitia. Bio written from that album's details and his CBS singles.",
+        "previous_words": 33,
+        "new_words": 69
+      },
+      {
+        "slug": "graeme-downes",
+        "name": "Graeme Downes",
+        "issue": "redirects to The Verlaines (his band, not a solo article)",
+        "resolution": "rescued",
+        "detail": "Redirects to his band The Verlaines. Bio written from The Verlaines article plus AudioCulture.",
+        "previous_words": 30,
+        "new_words": 92
+      },
+      {
+        "slug": "abe-phillips",
+        "name": "Abe Phillips",
+        "issue": "redirects to Tony McCarthy Recordings (record label)",
+        "resolution": "rescued",
+        "detail": "Redirects to the Tony McCarthy Recordings label page. Bio written from that label's history of The Shadracks and Phillips.",
+        "previous_words": 16,
+        "new_words": 102
+      },
+      {
+        "slug": "the-shadracks",
+        "name": "The Shadracks",
+        "issue": "redirects to Tony McCarthy Recordings (record label)",
+        "resolution": "rescued",
+        "detail": "Redirects to the Tony McCarthy Recordings label page. Bio written from that label's history.",
+        "previous_words": 16,
+        "new_words": 81
+      },
+      {
+        "slug": "cassandras-ears",
+        "name": "Cassandra's Ears",
+        "issue": "redirects to Jan Hellriegel (different artist)",
+        "resolution": "rescued",
+        "detail": "Redirects to Jan Hellriegel. Bio written from AudioCulture and related pages about the all-woman Dunedin band.",
+        "previous_words": 34,
+        "new_words": 117
+      },
+      {
+        "slug": "the-rising-stars",
+        "name": "The Rising Stars",
+        "issue": "redirects to The Radars (different group)",
+        "resolution": "rescued",
+        "detail": "Redirects to The Radars. Bio written from The Radars article, which describes the related group.",
+        "previous_words": 26,
+        "new_words": 82
+      },
+      {
+        "slug": "hammond-gamble",
+        "name": "Hammond Gamble",
+        "issue": "redirects to Blues in New Zealand (topic article)",
+        "resolution": "rescued",
+        "detail": "Redirects to the Blues in New Zealand topic article. Bio written from that article and AudioCulture.",
+        "previous_words": 28,
+        "new_words": 119
+      },
+      {
+        "slug": "metal-fusion",
+        "name": "Metal Fusion",
+        "issue": "redirects to Beyblade: Metal Fusion (manga)",
+        "resolution": "skipped",
+        "detail": "Redirects to Beyblade: Metal Fusion (manga). No reliable public information identifying an NZ musician called Metal Fusion was found, so the existing bio is left unchanged.",
+        "previous_words": 45,
+        "new_words": null
+      },
+      {
+        "slug": "rose",
+        "name": "Rosé",
+        "issue": "seed URL is BLACKPINK member Rosé",
+        "resolution": "rescued",
+        "detail": "Seed link is the BLACKPINK member Roseanne Park, born in Auckland; her own article was used.",
+        "previous_words": 57,
+        "new_words": 187
+      },
+      {
+        "slug": "chanel-cole",
+        "name": "Chanel Cole",
+        "issue": "redirects to Australian Idol (TV series)",
+        "resolution": "rescued (limited)",
+        "detail": "Redirects to the Australian Idol TV series. Bio written from an earlier revision of her own article; the source is thin, so at 87 words the bio sits below the iconic 130-word band.",
+        "previous_words": 43,
+        "new_words": 87
+      },
+      {
+        "slug": "jennie",
+        "name": "Jennie",
+        "issue": "seed URL is BLACKPINK member Jennie Kim",
+        "resolution": "rescued",
+        "detail": "Seed link is the BLACKPINK member Jennie Kim, who grew up partly in Auckland; her own article was used.",
+        "previous_words": 53,
+        "new_words": 166
+      }
+    ]
+  },
+  "thin_articles": {
+    "total": 33,
+    "expanded": 33,
+    "still_short_under_50_words": [
+      "parmentier",
+      "clap-clap-riot",
+      "kimo"
+    ],
+    "acts": [
+      {
+        "slug": "snapper",
+        "name": "Snapper",
+        "previous_words": 16,
+        "new_words": 61,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "parmentier",
+        "name": "Parmentier",
+        "previous_words": 16,
+        "new_words": 48,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "peking-man",
+        "name": "Peking Man",
+        "previous_words": 16,
+        "new_words": 84,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "kidz-in-space",
+        "name": "Kidz in Space",
+        "previous_words": 15,
+        "new_words": 56,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "monte-video-and-the-cassettes",
+        "name": "Monte Video and the Cassettes",
+        "previous_words": 19,
+        "new_words": 64,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "working-with-walt",
+        "name": "Working With Walt",
+        "previous_words": 15,
+        "new_words": 55,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "john-christopher-bradshaw",
+        "name": "John Christopher Bradshaw",
+        "previous_words": 17,
+        "new_words": 75,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "the-renderers",
+        "name": "The Renderers",
+        "previous_words": 16,
+        "new_words": 72,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "clap-clap-riot",
+        "name": "Clap Clap Riot",
+        "previous_words": 18,
+        "new_words": 44,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "dion-workman",
+        "name": "Dion Workman",
+        "previous_words": 16,
+        "new_words": 58,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "the-tigers",
+        "name": "The Tigers",
+        "previous_words": 18,
+        "new_words": 52,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "kimo",
+        "name": "Kimo",
+        "previous_words": 14,
+        "new_words": 49,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "golden-harvest",
+        "name": "Golden Harvest",
+        "previous_words": 15,
+        "new_words": 68,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "surf-city",
+        "name": "Surf City",
+        "previous_words": 19,
+        "new_words": 62,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "nigel-stanford",
+        "name": "Nigel Stanford",
+        "previous_words": 14,
+        "new_words": 55,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "high-dependency-unit",
+        "name": "High Dependency Unit",
+        "previous_words": 20,
+        "new_words": 60,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "wreck-small-speakers-on-expensive-stereos",
+        "name": "Wreck Small Speakers On Expensive Stereos",
+        "previous_words": 19,
+        "new_words": 66,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "the-tutts",
+        "name": "The Tutts",
+        "previous_words": 18,
+        "new_words": 76,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "foamy-ed",
+        "name": "Foamy Ed",
+        "previous_words": 17,
+        "new_words": 52,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "autozamm",
+        "name": "Autozamm",
+        "previous_words": 16,
+        "new_words": 63,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "southside-of-bombay",
+        "name": "Southside of Bombay",
+        "previous_words": 14,
+        "new_words": 73,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "luger-boa",
+        "name": "Luger Boa",
+        "previous_words": 15,
+        "new_words": 78,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "opshop",
+        "name": "Opshop",
+        "previous_words": 31,
+        "new_words": 69,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "dribbling-darts",
+        "name": "Dribbling Darts",
+        "previous_words": 13,
+        "new_words": 65,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "emma-paki",
+        "name": "Emma Paki",
+        "previous_words": 17,
+        "new_words": 57,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "satellite-spies",
+        "name": "Satellite Spies",
+        "previous_words": 15,
+        "new_words": 79,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "low-profile",
+        "name": "Low Profile",
+        "previous_words": 16,
+        "new_words": 64,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "the-midnights",
+        "name": "The Midnights",
+        "previous_words": 18,
+        "new_words": 53,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "ngaire",
+        "name": "Ngaire",
+        "previous_words": 15,
+        "new_words": 53,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "opensouls",
+        "name": "Opensouls",
+        "previous_words": 14,
+        "new_words": 64,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "this-kind-of-punishment",
+        "name": "This Kind of Punishment",
+        "previous_words": 16,
+        "new_words": 76,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "slim",
+        "name": "Slim",
+        "previous_words": 13,
+        "new_words": 67,
+        "resolution": "expanded"
+      },
+      {
+        "slug": "the-simple-image",
+        "name": "The Simple Image",
+        "previous_words": 17,
+        "new_words": 76,
+        "resolution": "expanded"
+      }
+    ]
+  },
+  "sql": {
+    "recommended": "db/bio_expansion_updates.sql",
+    "force_alternative": "db/bio_expansion_force_updates.sql",
+    "guard": "WHERE slug = '<slug>' AND (bio_short IS NULL OR btrim(bio_short) = '' OR bio_short = '<previous automatic bio>')",
+    "previous_bio_source": "reports/enrichment_report.json bio_short, verified identical to the 437 values applied by drizzle/migrations/0003_apply_enrichment_updates.sql"
+  },
+  "per_act": [
+    {
+      "slug": "1814",
+      "name": "1814",
+      "fame_tier": "lesser_known",
+      "before_words": 14,
+      "after_words": 62,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "3-the-hard-way",
+      "name": "3 The Hard Way",
+      "fame_tier": "lesser_known",
+      "before_words": 23,
+      "after_words": 57,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "48may",
+      "name": "48May",
+      "fame_tier": "lesser_known",
+      "before_words": 19,
+      "after_words": 53,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "8-foot-sativa",
+      "name": "8 Foot Sativa",
+      "fame_tier": "moderate",
+      "before_words": 34,
+      "after_words": 92,
+      "overlap_6gram": 0.0674
+    },
+    {
+      "slug": "aaradhna",
+      "name": "Aaradhna",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 81,
+      "overlap_6gram": 0.0132
+    },
+    {
+      "slug": "aaron-tokona",
+      "name": "Aaron Tokona",
+      "fame_tier": "lesser_known",
+      "before_words": 23,
+      "after_words": 45,
+      "overlap_6gram": 0.0244
+    },
+    {
+      "slug": "abe-phillips",
+      "name": "Abe Phillips",
+      "fame_tier": "moderate",
+      "before_words": 16,
+      "after_words": 102,
+      "overlap_6gram": 0.0306
+    },
+    {
+      "slug": "able-tasmans",
+      "name": "Able Tasmans",
+      "fame_tier": "moderate",
+      "before_words": 35,
+      "after_words": 92,
+      "overlap_6gram": 0.0795
+    },
+    {
+      "slug": "adeaze",
+      "name": "Adeaze",
+      "fame_tier": "lesser_known",
+      "before_words": 17,
+      "after_words": 54,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "age-pryor",
+      "name": "Age Pryor",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 62,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "al-hunter",
+      "name": "Al Hunter",
+      "fame_tier": "lesser_known",
+      "before_words": 13,
+      "after_words": 74,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "aldous-harding",
+      "name": "Aldous Harding",
+      "fame_tier": "well_known",
+      "before_words": 41,
+      "after_words": 137,
+      "overlap_6gram": 0.0149
+    },
+    {
+      "slug": "alien-weaponry",
+      "name": "Alien Weaponry",
+      "fame_tier": "well_known",
+      "before_words": 49,
+      "after_words": 157,
+      "overlap_6gram": 0.0325
+    },
+    {
+      "slug": "alphonso-keil",
+      "name": "Alphonso Keil",
+      "fame_tier": "lesser_known",
+      "before_words": 18,
+      "after_words": 83,
+      "overlap_6gram": 0.0127
+    },
+    {
+      "slug": "anderson-and-wise",
+      "name": "Anderson and Wise",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 79,
+      "overlap_6gram": 0.0405
+    },
+    {
+      "slug": "andrew-fagan",
+      "name": "Andrew Fagan",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 73,
+      "overlap_6gram": 0.0145
+    },
+    {
+      "slug": "anika-moa",
+      "name": "Anika Moa",
+      "fame_tier": "well_known",
+      "before_words": 35,
+      "after_words": 93,
+      "overlap_6gram": 0.0111
+    },
+    {
+      "slug": "anita-prime",
+      "name": "Anita Prime",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 75,
+      "overlap_6gram": 0.0845
+    },
+    {
+      "slug": "annabel-fay",
+      "name": "Annabel Fay",
+      "fame_tier": "moderate",
+      "before_words": 37,
+      "after_words": 101,
+      "overlap_6gram": 0.0515
+    },
+    {
+      "slug": "annah-mac",
+      "name": "Annah Mac",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 72,
+      "overlap_6gram": 0.0147
+    },
+    {
+      "slug": "annie-crummer",
+      "name": "Annie Crummer",
+      "fame_tier": "moderate",
+      "before_words": 32,
+      "after_words": 85,
+      "overlap_6gram": 0.0375
+    },
+    {
+      "slug": "annie-whittle",
+      "name": "Annie Whittle",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 50,
+      "overlap_6gram": 0.0222
+    },
+    {
+      "slug": "antagonist-ad",
+      "name": "Antagonist A.D.",
+      "fame_tier": "moderate",
+      "before_words": 32,
+      "after_words": 76,
+      "overlap_6gram": 0.0141
+    },
+    {
+      "slug": "ardijah",
+      "name": "Ardijah",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 71,
+      "overlap_6gram": 0.0147
+    },
+    {
+      "slug": "ashley-cooper",
+      "name": "Ashley Cooper",
+      "fame_tier": "lesser_known",
+      "before_words": 14,
+      "after_words": 59,
+      "overlap_6gram": 0.0741
+    },
+    {
+      "slug": "atlas",
+      "name": "Atlas",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 60,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "autozamm",
+      "name": "Autozamm",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 63,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "avalanche-city",
+      "name": "Avalanche City",
+      "fame_tier": "moderate",
+      "before_words": 26,
+      "after_words": 78,
+      "overlap_6gram": 0.027
+    },
+    {
+      "slug": "bailter-space",
+      "name": "Bailter Space",
+      "fame_tier": "moderate",
+      "before_words": 36,
+      "after_words": 77,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "balu-brigada",
+      "name": "Balu Brigada",
+      "fame_tier": "moderate",
+      "before_words": 37,
+      "after_words": 100,
+      "overlap_6gram": 0.0421
+    },
+    {
+      "slug": "bang-bang-eche",
+      "name": "Bang Bang Eche",
+      "fame_tier": "moderate",
+      "before_words": 35,
+      "after_words": 80,
+      "overlap_6gram": 0.013
+    },
+    {
+      "slug": "beastwars",
+      "name": "Beastwars",
+      "fame_tier": "moderate",
+      "before_words": 32,
+      "after_words": 84,
+      "overlap_6gram": 0.0247
+    },
+    {
+      "slug": "beat-rhythm-fashion",
+      "name": "Beat Rhythm Fashion",
+      "fame_tier": "lesser_known",
+      "before_words": 14,
+      "after_words": 61,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "ben-lummis",
+      "name": "Ben Lummis",
+      "fame_tier": "moderate",
+      "before_words": 33,
+      "after_words": 97,
+      "overlap_6gram": 0.0526
+    },
+    {
+      "slug": "benee",
+      "name": "Benee",
+      "fame_tier": "iconic",
+      "before_words": 55,
+      "after_words": 148,
+      "overlap_6gram": 0.0139
+    },
+    {
+      "slug": "benny-tipene",
+      "name": "Benny Tipene",
+      "fame_tier": "moderate",
+      "before_words": 32,
+      "after_words": 90,
+      "overlap_6gram": 0.0349
+    },
+    {
+      "slug": "betchadupa",
+      "name": "Betchadupa",
+      "fame_tier": "lesser_known",
+      "before_words": 17,
+      "after_words": 72,
+      "overlap_6gram": 0.0441
+    },
+    {
+      "slug": "bic-runga",
+      "name": "Bic Runga",
+      "fame_tier": "well_known",
+      "before_words": 32,
+      "after_words": 92,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "bill-direen-bilderine",
+      "name": "Bill Direen (Bilderine)",
+      "fame_tier": "moderate",
+      "before_words": 36,
+      "after_words": 75,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "billy-t-james",
+      "name": "Billy T. James",
+      "fame_tier": "well_known",
+      "before_words": 16,
+      "after_words": 119,
+      "overlap_6gram": 0.0256
+    },
+    {
+      "slug": "birchville-cat-motel",
+      "name": "Birchville Cat Motel",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 54,
+      "overlap_6gram": 0.0816
+    },
+    {
+      "slug": "bird-nest-roys",
+      "name": "Bird Nest Roys",
+      "fame_tier": "lesser_known",
+      "before_words": 15,
+      "after_words": 68,
+      "overlap_6gram": 0.0606
+    },
+    {
+      "slug": "black-river-drive",
+      "name": "Black River Drive",
+      "fame_tier": "lesser_known",
+      "before_words": 19,
+      "after_words": 59,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "blacklistt",
+      "name": "Blacklistt",
+      "fame_tier": "moderate",
+      "before_words": 29,
+      "after_words": 77,
+      "overlap_6gram": 0.0278
+    },
+    {
+      "slug": "blam-blam-blam",
+      "name": "Blam Blam Blam",
+      "fame_tier": "lesser_known",
+      "before_words": 21,
+      "after_words": 119,
+      "overlap_6gram": 0.0684
+    },
+    {
+      "slug": "bleeders",
+      "name": "Bleeders",
+      "fame_tier": "lesser_known",
+      "before_words": 18,
+      "after_words": 74,
+      "overlap_6gram": 0.029
+    },
+    {
+      "slug": "blerta",
+      "name": "Blerta",
+      "fame_tier": "lesser_known",
+      "before_words": 14,
+      "after_words": 74,
+      "overlap_6gram": 0.0286
+    },
+    {
+      "slug": "blindspott",
+      "name": "Blindspott",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 72,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "boyband",
+      "name": "Boyband",
+      "fame_tier": "lesser_known",
+      "before_words": 12,
+      "after_words": 62,
+      "overlap_6gram": 0.0172
+    },
+    {
+      "slug": "breaks-co-op",
+      "name": "Breaks Co-Op",
+      "fame_tier": "moderate",
+      "before_words": 29,
+      "after_words": 109,
+      "overlap_6gram": 0.0566
+    },
+    {
+      "slug": "breathe",
+      "name": "Breathe",
+      "fame_tier": "lesser_known",
+      "before_words": 17,
+      "after_words": 77,
+      "overlap_6gram": 0.0676
+    },
+    {
+      "slug": "bressa-creeting-cake",
+      "name": "Bressa Creeting Cake",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 63,
+      "overlap_6gram": 0.0508
+    },
+    {
+      "slug": "bret-mckenzie",
+      "name": "Bret McKenzie",
+      "fame_tier": "iconic",
+      "before_words": 65,
+      "after_words": 173,
+      "overlap_6gram": 0.0118
+    },
+    {
+      "slug": "bridgette-allen",
+      "name": "Bridgette Allen",
+      "fame_tier": "moderate",
+      "before_words": 26,
+      "after_words": 94,
+      "overlap_6gram": 0.0333
+    },
+    {
+      "slug": "broods",
+      "name": "Broods",
+      "fame_tier": "iconic",
+      "before_words": 53,
+      "after_words": 137,
+      "overlap_6gram": 0.0149
+    },
+    {
+      "slug": "brooke-duff",
+      "name": "Brooke Duff",
+      "fame_tier": "moderate",
+      "before_words": 30,
+      "after_words": 73,
+      "overlap_6gram": 0.0147
+    },
+    {
+      "slug": "brooke-fraser",
+      "name": "Brooke Fraser",
+      "fame_tier": "iconic",
+      "before_words": 67,
+      "after_words": 150,
+      "overlap_6gram": 0.0274
+    },
+    {
+      "slug": "bruce-lynch",
+      "name": "Bruce Lynch",
+      "fame_tier": "moderate",
+      "before_words": 29,
+      "after_words": 66,
+      "overlap_6gram": 0.0159
+    },
+    {
+      "slug": "bruce-russell",
+      "name": "Bruce Russell",
+      "fame_tier": "moderate",
+      "before_words": 25,
+      "after_words": 82,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "bruno-merz",
+      "name": "Bruno Merz",
+      "fame_tier": "lesser_known",
+      "before_words": 18,
+      "after_words": 71,
+      "overlap_6gram": 0.0448
+    },
+    {
+      "slug": "bulldogs-allstar-goodtime-band",
+      "name": "Bulldogs Allstar Goodtime Band",
+      "fame_tier": "lesser_known",
+      "before_words": 15,
+      "after_words": 65,
+      "overlap_6gram": 0.0333
+    },
+    {
+      "slug": "bunny-walters",
+      "name": "Bunny Walters",
+      "fame_tier": "well_known",
+      "before_words": 37,
+      "after_words": 99,
+      "overlap_6gram": 0.0208
+    },
+    {
+      "slug": "calum-hood",
+      "name": "Calum Hood",
+      "fame_tier": "well_known",
+      "before_words": 39,
+      "after_words": 94,
+      "overlap_6gram": 0.0337
+    },
+    {
+      "slug": "carly-binding",
+      "name": "Carly Binding",
+      "fame_tier": "moderate",
+      "before_words": 27,
+      "after_words": 70,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "cassandras-ears",
+      "name": "Cassandra's Ears",
+      "fame_tier": "moderate",
+      "before_words": 34,
+      "after_words": 117,
+      "overlap_6gram": 0.0263
+    },
+    {
+      "slug": "chanel-cole",
+      "name": "Chanel Cole",
+      "fame_tier": "iconic",
+      "before_words": 43,
+      "after_words": 87,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "che-fu",
+      "name": "Che Fu",
+      "fame_tier": "well_known",
+      "before_words": 42,
+      "after_words": 121,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "chris-abrahams",
+      "name": "Chris Abrahams",
+      "fame_tier": "well_known",
+      "before_words": 34,
+      "after_words": 147,
+      "overlap_6gram": 0.007
+    },
+    {
+      "slug": "chris-knox",
+      "name": "Chris Knox",
+      "fame_tier": "moderate",
+      "before_words": 33,
+      "after_words": 86,
+      "overlap_6gram": 0.0244
+    },
+    {
+      "slug": "christopher-banks",
+      "name": "Christopher Banks",
+      "fame_tier": "moderate",
+      "before_words": 18,
+      "after_words": 86,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "clap-clap-riot",
+      "name": "Clap Clap Riot",
+      "fame_tier": "lesser_known",
+      "before_words": 18,
+      "after_words": 44,
+      "overlap_6gram": 0.0244
+    },
+    {
+      "slug": "coconut-rough",
+      "name": "Coconut Rough",
+      "fame_tier": "lesser_known",
+      "before_words": 20,
+      "after_words": 95,
+      "overlap_6gram": 0.0543
+    },
+    {
+      "slug": "concord-dawn",
+      "name": "Concord Dawn",
+      "fame_tier": "moderate",
+      "before_words": 29,
+      "after_words": 73,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "connan-mockasin",
+      "name": "Connan Mockasin",
+      "fame_tier": "well_known",
+      "before_words": 45,
+      "after_words": 106,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "craig-scott",
+      "name": "Craig Scott",
+      "fame_tier": "lesser_known",
+      "before_words": 15,
+      "after_words": 60,
+      "overlap_6gram": 0.0727
+    },
+    {
+      "slug": "crowded-house",
+      "name": "Crowded House",
+      "fame_tier": "iconic",
+      "before_words": 74,
+      "after_words": 170,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "cut-off-your-hands",
+      "name": "Cut Off Your Hands",
+      "fame_tier": "moderate",
+      "before_words": 35,
+      "after_words": 97,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "dalvanius-prime",
+      "name": "Dalvanius Prime",
+      "fame_tier": "moderate",
+      "before_words": 30,
+      "after_words": 120,
+      "overlap_6gram": 0.0259
+    },
+    {
+      "slug": "dam-native",
+      "name": "Dam Native",
+      "fame_tier": "lesser_known",
+      "before_words": 21,
+      "after_words": 68,
+      "overlap_6gram": 0.0635
+    },
+    {
+      "slug": "dame-kiri-te-kanawa",
+      "name": "Dame Kiri Te Kanawa",
+      "fame_tier": "iconic",
+      "before_words": 49,
+      "after_words": 150,
+      "overlap_6gram": 0.0205
+    },
+    {
+      "slug": "dance-exponents",
+      "name": "Dance Exponents",
+      "fame_tier": "well_known",
+      "before_words": 40,
+      "after_words": 132,
+      "overlap_6gram": 0.0156
+    },
+    {
+      "slug": "dane-rumble",
+      "name": "Dane Rumble",
+      "fame_tier": "moderate",
+      "before_words": 32,
+      "after_words": 106,
+      "overlap_6gram": 0.0294
+    },
+    {
+      "slug": "daniel-bedingfield",
+      "name": "Daniel Bedingfield",
+      "fame_tier": "iconic",
+      "before_words": 63,
+      "after_words": 158,
+      "overlap_6gram": 0.0323
+    },
+    {
+      "slug": "darcy-clay",
+      "name": "Darcy Clay",
+      "fame_tier": "lesser_known",
+      "before_words": 17,
+      "after_words": 53,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "darren-watson",
+      "name": "Darren Watson",
+      "fame_tier": "well_known",
+      "before_words": 38,
+      "after_words": 102,
+      "overlap_6gram": 0.0306
+    },
+    {
+      "slug": "dartz",
+      "name": "Dartz",
+      "fame_tier": "moderate",
+      "before_words": 35,
+      "after_words": 104,
+      "overlap_6gram": 0.04
+    },
+    {
+      "slug": "dave-dobbyn",
+      "name": "Dave Dobbyn",
+      "fame_tier": "well_known",
+      "before_words": 47,
+      "after_words": 141,
+      "overlap_6gram": 0.0357
+    },
+    {
+      "slug": "dave-mcartney",
+      "name": "Dave McArtney",
+      "fame_tier": "moderate",
+      "before_words": 17,
+      "after_words": 66,
+      "overlap_6gram": 0.0164
+    },
+    {
+      "slug": "david-and-dale-garratt",
+      "name": "David and Dale Garratt",
+      "fame_tier": "moderate",
+      "before_words": 33,
+      "after_words": 75,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "david-dallas",
+      "name": "David Dallas",
+      "fame_tier": "well_known",
+      "before_words": 45,
+      "after_words": 140,
+      "overlap_6gram": 0.0145
+    },
+    {
+      "slug": "david-farquhar",
+      "name": "David Farquhar",
+      "fame_tier": "moderate",
+      "before_words": 15,
+      "after_words": 70,
+      "overlap_6gram": 0.0606
+    },
+    {
+      "slug": "david-kilgour",
+      "name": "David Kilgour",
+      "fame_tier": "moderate",
+      "before_words": 40,
+      "after_words": 67,
+      "overlap_6gram": 0.0469
+    },
+    {
+      "slug": "dawn-of-azazel",
+      "name": "Dawn of Azazel",
+      "fame_tier": "moderate",
+      "before_words": 32,
+      "after_words": 76,
+      "overlap_6gram": 0.0423
+    },
+    {
+      "slug": "dd-smash",
+      "name": "DD Smash",
+      "fame_tier": "moderate",
+      "before_words": 30,
+      "after_words": 90,
+      "overlap_6gram": 0.023
+    },
+    {
+      "slug": "dead-famous-people",
+      "name": "Dead Famous People",
+      "fame_tier": "lesser_known",
+      "before_words": 15,
+      "after_words": 61,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "dean-roberts",
+      "name": "Dean Roberts",
+      "fame_tier": "moderate",
+      "before_words": 29,
+      "after_words": 83,
+      "overlap_6gram": 0.0125
+    },
+    {
+      "slug": "dean-wareham",
+      "name": "Dean Wareham",
+      "fame_tier": "moderate",
+      "before_words": 34,
+      "after_words": 74,
+      "overlap_6gram": 0.0435
+    },
+    {
+      "slug": "deep-obsession",
+      "name": "Deep Obsession",
+      "fame_tier": "moderate",
+      "before_words": 34,
+      "after_words": 79,
+      "overlap_6gram": 0.0685
+    },
+    {
+      "slug": "dei-hamo",
+      "name": "Dei Hamo",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 72,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "deja-voodoo",
+      "name": "Deja Voodoo",
+      "fame_tier": "lesser_known",
+      "before_words": 13,
+      "after_words": 57,
+      "overlap_6gram": 0.0385
+    },
+    {
+      "slug": "delaney-davidson",
+      "name": "Delaney Davidson",
+      "fame_tier": "well_known",
+      "before_words": 38,
+      "after_words": 121,
+      "overlap_6gram": 0.0169
+    },
+    {
+      "slug": "demoniac",
+      "name": "Demoniac",
+      "fame_tier": "well_known",
+      "before_words": 42,
+      "after_words": 142,
+      "overlap_6gram": 0.0438
+    },
+    {
+      "slug": "dennis-marsh",
+      "name": "Dennis Marsh",
+      "fame_tier": "moderate",
+      "before_words": 26,
+      "after_words": 70,
+      "overlap_6gram": 0.0299
+    },
+    {
+      "slug": "devilskin",
+      "name": "Devilskin",
+      "fame_tier": "well_known",
+      "before_words": 42,
+      "after_words": 122,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "die-die-die",
+      "name": "Die! Die! Die!",
+      "fame_tier": "well_known",
+      "before_words": 55,
+      "after_words": 93,
+      "overlap_6gram": 0.0225
+    },
+    {
+      "slug": "dimmer",
+      "name": "Dimmer",
+      "fame_tier": "well_known",
+      "before_words": 47,
+      "after_words": 132,
+      "overlap_6gram": 0.0465
+    },
+    {
+      "slug": "dinah-lee",
+      "name": "Dinah Lee",
+      "fame_tier": "well_known",
+      "before_words": 46,
+      "after_words": 117,
+      "overlap_6gram": 0.0179
+    },
+    {
+      "slug": "dion-workman",
+      "name": "Dion Workman",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 58,
+      "overlap_6gram": 0.0185
+    },
+    {
+      "slug": "disasteradio",
+      "name": "Disasteradio",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 68,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "dlt-darryl-thomson",
+      "name": "DLT (Darryl Thomson)",
+      "fame_tier": "lesser_known",
+      "before_words": 20,
+      "after_words": 70,
+      "overlap_6gram": 0.0758
+    },
+    {
+      "slug": "don-richardson",
+      "name": "Don Richardson",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 60,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "douglas-lilburn",
+      "name": "Douglas Lilburn",
+      "fame_tier": "well_known",
+      "before_words": 15,
+      "after_words": 128,
+      "overlap_6gram": 0.0079
+    },
+    {
+      "slug": "dr-kevorkian-and-the-suicide-machine",
+      "name": "Dr Kevorkian & the Suicide Machine",
+      "fame_tier": "moderate",
+      "before_words": 40,
+      "after_words": 84,
+      "overlap_6gram": 0.0127
+    },
+    {
+      "slug": "dragon",
+      "name": "Dragon",
+      "fame_tier": "well_known",
+      "before_words": 39,
+      "after_words": 143,
+      "overlap_6gram": 0.0429
+    },
+    {
+      "slug": "drax-project",
+      "name": "Drax Project",
+      "fame_tier": "well_known",
+      "before_words": 43,
+      "after_words": 109,
+      "overlap_6gram": 0.0187
+    },
+    {
+      "slug": "dribbling-darts",
+      "name": "Dribbling Darts",
+      "fame_tier": "lesser_known",
+      "before_words": 13,
+      "after_words": 65,
+      "overlap_6gram": 0.0833
+    },
+    {
+      "slug": "eddie-low",
+      "name": "Eddie Low",
+      "fame_tier": "well_known",
+      "before_words": 43,
+      "after_words": 132,
+      "overlap_6gram": 0.0543
+    },
+    {
+      "slug": "edwin-carr",
+      "name": "Edwin Carr",
+      "fame_tier": "well_known",
+      "before_words": 27,
+      "after_words": 137,
+      "overlap_6gram": 0.037
+    },
+    {
+      "slug": "electric-confectionaires",
+      "name": "Electric Confectionaires",
+      "fame_tier": "lesser_known",
+      "before_words": 13,
+      "after_words": 41,
+      "overlap_6gram": 0.0278
+    },
+    {
+      "slug": "elemeno-p",
+      "name": "Elemeno P",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 65,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "eliza-keil",
+      "name": "Eliza Keil",
+      "fame_tier": "lesser_known",
+      "before_words": 17,
+      "after_words": 65,
+      "overlap_6gram": 0.0667
+    },
+    {
+      "slug": "elizabeth-marvelly",
+      "name": "Elizabeth Marvelly",
+      "fame_tier": "well_known",
+      "before_words": 33,
+      "after_words": 100,
+      "overlap_6gram": 0.0421
+    },
+    {
+      "slug": "emma-paki",
+      "name": "Emma Paki",
+      "fame_tier": "lesser_known",
+      "before_words": 17,
+      "after_words": 57,
+      "overlap_6gram": 0.0566
+    },
+    {
+      "slug": "evermore",
+      "name": "Evermore",
+      "fame_tier": "well_known",
+      "before_words": 46,
+      "after_words": 118,
+      "overlap_6gram": 0.0442
+    },
+    {
+      "slug": "eye-tv",
+      "name": "Eye TV",
+      "fame_tier": "moderate",
+      "before_words": 32,
+      "after_words": 91,
+      "overlap_6gram": 0.0233
+    },
+    {
+      "slug": "fanny-howie",
+      "name": "Fanny Howie",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 94,
+      "overlap_6gram": 0.0753
+    },
+    {
+      "slug": "fast-crew",
+      "name": "Fast Crew",
+      "fame_tier": "moderate",
+      "before_words": 33,
+      "after_words": 89,
+      "overlap_6gram": 0.0714
+    },
+    {
+      "slug": "fat-freddys-drop",
+      "name": "Fat Freddy's Drop",
+      "fame_tier": "well_known",
+      "before_words": 46,
+      "after_words": 128,
+      "overlap_6gram": 0.0484
+    },
+    {
+      "slug": "fazerdaze",
+      "name": "Fazerdaze",
+      "fame_tier": "well_known",
+      "before_words": 43,
+      "after_words": 122,
+      "overlap_6gram": 0.0333
+    },
+    {
+      "slug": "flight-of-the-conchords",
+      "name": "Flight of the Conchords",
+      "fame_tier": "iconic",
+      "before_words": 69,
+      "after_words": 147,
+      "overlap_6gram": 0.0276
+    },
+    {
+      "slug": "fly-my-pretties",
+      "name": "Fly My Pretties",
+      "fame_tier": "moderate",
+      "before_words": 29,
+      "after_words": 67,
+      "overlap_6gram": 0.0806
+    },
+    {
+      "slug": "foamy-ed",
+      "name": "Foamy Ed",
+      "fame_tier": "lesser_known",
+      "before_words": 17,
+      "after_words": 52,
+      "overlap_6gram": 0.0417
+    },
+    {
+      "slug": "frankie-stevens",
+      "name": "Frankie Stevens",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 61,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "fred-dagg-john-clarke",
+      "name": "Fred Dagg (John Clarke)",
+      "fame_tier": "moderate",
+      "before_words": 17,
+      "after_words": 83,
+      "overlap_6gram": 0.0247
+    },
+    {
+      "slug": "freddie-keil",
+      "name": "Freddie Keil",
+      "fame_tier": "lesser_known",
+      "before_words": 20,
+      "after_words": 61,
+      "overlap_6gram": 0.0702
+    },
+    {
+      "slug": "from-scratch",
+      "name": "From Scratch",
+      "fame_tier": "well_known",
+      "before_words": 53,
+      "after_words": 95,
+      "overlap_6gram": 0.0215
+    },
+    {
+      "slug": "frontline",
+      "name": "Frontline",
+      "fame_tier": "lesser_known",
+      "before_words": 13,
+      "after_words": 65,
+      "overlap_6gram": 0.082
+    },
+    {
+      "slug": "fur-patrol",
+      "name": "Fur Patrol",
+      "fame_tier": "moderate",
+      "before_words": 26,
+      "after_words": 72,
+      "overlap_6gram": 0.0299
+    },
+    {
+      "slug": "futurians",
+      "name": "Futurians",
+      "fame_tier": "well_known",
+      "before_words": 42,
+      "after_words": 106,
+      "overlap_6gram": 0.0472
+    },
+    {
+      "slug": "garageland",
+      "name": "Garageland",
+      "fame_tier": "lesser_known",
+      "before_words": 18,
+      "after_words": 63,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "george-d-henderson",
+      "name": "George D. Henderson",
+      "fame_tier": "moderate",
+      "before_words": 36,
+      "after_words": 65,
+      "overlap_6gram": 0.0333
+    },
+    {
+      "slug": "gin-wigmore",
+      "name": "Gin Wigmore",
+      "fame_tier": "iconic",
+      "before_words": 64,
+      "after_words": 153,
+      "overlap_6gram": 0.0136
+    },
+    {
+      "slug": "ginny-blackmore",
+      "name": "Ginny Blackmore",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 79,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "golden-harvest",
+      "name": "Golden Harvest",
+      "fame_tier": "lesser_known",
+      "before_words": 15,
+      "after_words": 68,
+      "overlap_6gram": 0.0312
+    },
+    {
+      "slug": "goldenhorse",
+      "name": "Goldenhorse",
+      "fame_tier": "moderate",
+      "before_words": 33,
+      "after_words": 103,
+      "overlap_6gram": 0.0505
+    },
+    {
+      "slug": "goodnight-nurse",
+      "name": "Goodnight Nurse",
+      "fame_tier": "moderate",
+      "before_words": 32,
+      "after_words": 74,
+      "overlap_6gram": 0.0435
+    },
+    {
+      "slug": "goodshirt",
+      "name": "Goodshirt",
+      "fame_tier": "moderate",
+      "before_words": 34,
+      "after_words": 81,
+      "overlap_6gram": 0.0263
+    },
+    {
+      "slug": "graeme-downes",
+      "name": "Graeme Downes",
+      "fame_tier": "moderate",
+      "before_words": 30,
+      "after_words": 92,
+      "overlap_6gram": 0.0115
+    },
+    {
+      "slug": "graham-brazier",
+      "name": "Graham Brazier",
+      "fame_tier": "moderate",
+      "before_words": 29,
+      "after_words": 71,
+      "overlap_6gram": 0.0149
+    },
+    {
+      "slug": "greg-johnson",
+      "name": "Greg Johnson",
+      "fame_tier": "moderate",
+      "before_words": 28,
+      "after_words": 100,
+      "overlap_6gram": 0.0417
+    },
+    {
+      "slug": "gst",
+      "name": "GST",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 69,
+      "overlap_6gram": 0.0312
+    },
+    {
+      "slug": "hallelujah-picassos",
+      "name": "Hallelujah Picassos",
+      "fame_tier": "moderate",
+      "before_words": 28,
+      "after_words": 69,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "hammond-gamble",
+      "name": "Hammond Gamble",
+      "fame_tier": "moderate",
+      "before_words": 28,
+      "after_words": 119,
+      "overlap_6gram": 0.0702
+    },
+    {
+      "slug": "hayley-westenra",
+      "name": "Hayley Westenra",
+      "fame_tier": "iconic",
+      "before_words": 52,
+      "after_words": 137,
+      "overlap_6gram": 0.0075
+    },
+    {
+      "slug": "head-like-a-hole",
+      "name": "Head Like A Hole",
+      "fame_tier": "moderate",
+      "before_words": 37,
+      "after_words": 68,
+      "overlap_6gram": 0.0781
+    },
+    {
+      "slug": "headband",
+      "name": "Headband",
+      "fame_tier": "moderate",
+      "before_words": 33,
+      "after_words": 71,
+      "overlap_6gram": 0.0303
+    },
+    {
+      "slug": "headless-chickens",
+      "name": "Headless Chickens",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 89,
+      "overlap_6gram": 0.0235
+    },
+    {
+      "slug": "hello-sailor",
+      "name": "Hello Sailor",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 73,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "herbs",
+      "name": "Herbs",
+      "fame_tier": "well_known",
+      "before_words": 38,
+      "after_words": 137,
+      "overlap_6gram": 0.0294
+    },
+    {
+      "slug": "herma-keil",
+      "name": "Herma Keil",
+      "fame_tier": "lesser_known",
+      "before_words": 20,
+      "after_words": 64,
+      "overlap_6gram": 0.0833
+    },
+    {
+      "slug": "herriot-row",
+      "name": "Herriot Row",
+      "fame_tier": "moderate",
+      "before_words": 28,
+      "after_words": 71,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "high-dependency-unit",
+      "name": "High Dependency Unit",
+      "fame_tier": "lesser_known",
+      "before_words": 20,
+      "after_words": 60,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "hogsnort-rupert",
+      "name": "Hogsnort Rupert",
+      "fame_tier": "moderate",
+      "before_words": 30,
+      "after_words": 76,
+      "overlap_6gram": 0.0811
+    },
+    {
+      "slug": "home-brew",
+      "name": "Home Brew",
+      "fame_tier": "moderate",
+      "before_words": 28,
+      "after_words": 76,
+      "overlap_6gram": 0.0685
+    },
+    {
+      "slug": "horomona-horo",
+      "name": "Horomona Horo",
+      "fame_tier": "lesser_known",
+      "before_words": 20,
+      "after_words": 68,
+      "overlap_6gram": 0.0476
+    },
+    {
+      "slug": "house-of-downtown",
+      "name": "House of Downtown",
+      "fame_tier": "lesser_known",
+      "before_words": 17,
+      "after_words": 77,
+      "overlap_6gram": 0.0833
+    },
+    {
+      "slug": "house-of-shem",
+      "name": "House of Shem",
+      "fame_tier": "lesser_known",
+      "before_words": 20,
+      "after_words": 62,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "howard-morrison-quartet",
+      "name": "Howard Morrison Quartet",
+      "fame_tier": "moderate",
+      "before_words": 41,
+      "after_words": 93,
+      "overlap_6gram": 0.0568
+    },
+    {
+      "slug": "human",
+      "name": "Human",
+      "fame_tier": "lesser_known",
+      "before_words": 17,
+      "after_words": 61,
+      "overlap_6gram": 0.069
+    },
+    {
+      "slug": "human-instinct",
+      "name": "Human Instinct",
+      "fame_tier": "moderate",
+      "before_words": 34,
+      "after_words": 80,
+      "overlap_6gram": 0.013
+    },
+    {
+      "slug": "i-am-giant",
+      "name": "I Am Giant",
+      "fame_tier": "moderate",
+      "before_words": 37,
+      "after_words": 91,
+      "overlap_6gram": 0.0115
+    },
+    {
+      "slug": "in-dread-response",
+      "name": "In Dread Response",
+      "fame_tier": "lesser_known",
+      "before_words": 21,
+      "after_words": 63,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "inia-te-wiata",
+      "name": "Inia Te Wiata",
+      "fame_tier": "moderate",
+      "before_words": 29,
+      "after_words": 66,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "ivy-lies",
+      "name": "Ivy Lies",
+      "fame_tier": "lesser_known",
+      "before_words": 18,
+      "after_words": 64,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "jack-body",
+      "name": "Jack Body",
+      "fame_tier": "well_known",
+      "before_words": 31,
+      "after_words": 146,
+      "overlap_6gram": 0.0347
+    },
+    {
+      "slug": "jakob",
+      "name": "Jakob",
+      "fame_tier": "moderate",
+      "before_words": 29,
+      "after_words": 95,
+      "overlap_6gram": 0.0761
+    },
+    {
+      "slug": "jamie-mcdell",
+      "name": "Jamie McDell",
+      "fame_tier": "well_known",
+      "before_words": 34,
+      "after_words": 102,
+      "overlap_6gram": 0.0408
+    },
+    {
+      "slug": "jan-hellriegel",
+      "name": "Jan Hellriegel",
+      "fame_tier": "moderate",
+      "before_words": 34,
+      "after_words": 80,
+      "overlap_6gram": 0.0519
+    },
+    {
+      "slug": "jean-paul-sartre-experience",
+      "name": "Jean-Paul Sartre Experience",
+      "fame_tier": "moderate",
+      "before_words": 36,
+      "after_words": 67,
+      "overlap_6gram": 0.0317
+    },
+    {
+      "slug": "jemaine-clement",
+      "name": "Jemaine Clement",
+      "fame_tier": "iconic",
+      "before_words": 43,
+      "after_words": 155,
+      "overlap_6gram": 0.0387
+    },
+    {
+      "slug": "jennie",
+      "name": "Jennie",
+      "fame_tier": "iconic",
+      "before_words": 53,
+      "after_words": 166,
+      "overlap_6gram": 0.0123
+    },
+    {
+      "slug": "jenny-morris",
+      "name": "Jenny Morris",
+      "fame_tier": "well_known",
+      "before_words": 49,
+      "after_words": 133,
+      "overlap_6gram": 0.0462
+    },
+    {
+      "slug": "joan-hammond",
+      "name": "Joan Hammond",
+      "fame_tier": "moderate",
+      "before_words": 30,
+      "after_words": 95,
+      "overlap_6gram": 0.0326
+    },
+    {
+      "slug": "jody-lloyd",
+      "name": "Jody Lloyd",
+      "fame_tier": "lesser_known",
+      "before_words": 17,
+      "after_words": 50,
+      "overlap_6gram": 0.0222
+    },
+    {
+      "slug": "john-christopher-bradshaw",
+      "name": "John Christopher Bradshaw",
+      "fame_tier": "lesser_known",
+      "before_words": 17,
+      "after_words": 75,
+      "overlap_6gram": 0.0282
+    },
+    {
+      "slug": "john-hanlon",
+      "name": "John Hanlon",
+      "fame_tier": "lesser_known",
+      "before_words": 18,
+      "after_words": 78,
+      "overlap_6gram": 0.0811
+    },
+    {
+      "slug": "john-mcgough",
+      "name": "John McGough",
+      "fame_tier": "moderate",
+      "before_words": 16,
+      "after_words": 67,
+      "overlap_6gram": 0.0323
+    },
+    {
+      "slug": "john-rae",
+      "name": "John Rae",
+      "fame_tier": "moderate",
+      "before_words": 34,
+      "after_words": 66,
+      "overlap_6gram": 0.0312
+    },
+    {
+      "slug": "john-rowles",
+      "name": "John Rowles",
+      "fame_tier": "moderate",
+      "before_words": 35,
+      "after_words": 105,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "johnny-devlin",
+      "name": "Johnny Devlin",
+      "fame_tier": "well_known",
+      "before_words": 40,
+      "after_words": 134,
+      "overlap_6gram": 0.0308
+    },
+    {
+      "slug": "jon-stevens",
+      "name": "Jon Stevens",
+      "fame_tier": "moderate",
+      "before_words": 26,
+      "after_words": 69,
+      "overlap_6gram": 0.0781
+    },
+    {
+      "slug": "jon-toogood",
+      "name": "Jon Toogood",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 85,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "jonathan-bree",
+      "name": "Jonathan Bree",
+      "fame_tier": "well_known",
+      "before_words": 33,
+      "after_words": 159,
+      "overlap_6gram": 0.0256
+    },
+    {
+      "slug": "jordan-luck",
+      "name": "Jordan Luck",
+      "fame_tier": "lesser_known",
+      "before_words": 18,
+      "after_words": 65,
+      "overlap_6gram": 0.0667
+    },
+    {
+      "slug": "jordan-reyne",
+      "name": "Jordan Reyne",
+      "fame_tier": "moderate",
+      "before_words": 32,
+      "after_words": 89,
+      "overlap_6gram": 0.0118
+    },
+    {
+      "slug": "julia-deans",
+      "name": "Julia Deans",
+      "fame_tier": "moderate",
+      "before_words": 33,
+      "after_words": 97,
+      "overlap_6gram": 0.0323
+    },
+    {
+      "slug": "jwilliams",
+      "name": "J.Williams",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 105,
+      "overlap_6gram": 0.0291
+    },
+    {
+      "slug": "katchafire",
+      "name": "Katchafire",
+      "fame_tier": "moderate",
+      "before_words": 35,
+      "after_words": 71,
+      "overlap_6gram": 0.0147
+    },
+    {
+      "slug": "ken-kincaid",
+      "name": "Ken Kincaid",
+      "fame_tier": "moderate",
+      "before_words": 33,
+      "after_words": 69,
+      "overlap_6gram": 0.0462
+    },
+    {
+      "slug": "kerretta",
+      "name": "Kerretta",
+      "fame_tier": "lesser_known",
+      "before_words": 13,
+      "after_words": 62,
+      "overlap_6gram": 0.0678
+    },
+    {
+      "slug": "kevin-borich",
+      "name": "Kevin Borich",
+      "fame_tier": "well_known",
+      "before_words": 53,
+      "after_words": 129,
+      "overlap_6gram": 0.0079
+    },
+    {
+      "slug": "kids-of-88",
+      "name": "Kids of 88",
+      "fame_tier": "moderate",
+      "before_words": 38,
+      "after_words": 72,
+      "overlap_6gram": 0.0735
+    },
+    {
+      "slug": "kidz-in-space",
+      "name": "Kidz in Space",
+      "fame_tier": "lesser_known",
+      "before_words": 15,
+      "after_words": 56,
+      "overlap_6gram": 0.0741
+    },
+    {
+      "slug": "kimbra",
+      "name": "Kimbra",
+      "fame_tier": "iconic",
+      "before_words": 60,
+      "after_words": 165,
+      "overlap_6gram": 0.0123
+    },
+    {
+      "slug": "kimo",
+      "name": "Kimo",
+      "fame_tier": "lesser_known",
+      "before_words": 14,
+      "after_words": 49,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "king-kapisi",
+      "name": "King Kapisi",
+      "fame_tier": "moderate",
+      "before_words": 34,
+      "after_words": 72,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "klee",
+      "name": "K'Lee",
+      "fame_tier": "lesser_known",
+      "before_words": 12,
+      "after_words": 53,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "knightshade",
+      "name": "Knightshade",
+      "fame_tier": "lesser_known",
+      "before_words": 13,
+      "after_words": 57,
+      "overlap_6gram": 0.0566
+    },
+    {
+      "slug": "kone",
+      "name": "K.One",
+      "fame_tier": "lesser_known",
+      "before_words": 14,
+      "after_words": 49,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "kora",
+      "name": "Kora",
+      "fame_tier": "lesser_known",
+      "before_words": 15,
+      "after_words": 62,
+      "overlap_6gram": 0.0345
+    },
+    {
+      "slug": "kraus",
+      "name": "Kraus",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 66,
+      "overlap_6gram": 0.0159
+    },
+    {
+      "slug": "lab",
+      "name": "L.A.B.",
+      "fame_tier": "well_known",
+      "before_words": 40,
+      "after_words": 115,
+      "overlap_6gram": 0.0087
+    },
+    {
+      "slug": "ladi6",
+      "name": "Ladi6",
+      "fame_tier": "well_known",
+      "before_words": 45,
+      "after_words": 125,
+      "overlap_6gram": 0.0574
+    },
+    {
+      "slug": "ladyhawke",
+      "name": "Ladyhawke",
+      "fame_tier": "iconic",
+      "before_words": 64,
+      "after_words": 140,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "larrys-rebels",
+      "name": "Larry's Rebels",
+      "fame_tier": "moderate",
+      "before_words": 36,
+      "after_words": 79,
+      "overlap_6gram": 0.0267
+    },
+    {
+      "slug": "leisure",
+      "name": "Leisure",
+      "fame_tier": "moderate",
+      "before_words": 27,
+      "after_words": 75,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "leo-de-castro",
+      "name": "Leo De Castro",
+      "fame_tier": "well_known",
+      "before_words": 46,
+      "after_words": 113,
+      "overlap_6gram": 0.0183
+    },
+    {
+      "slug": "liam-finn",
+      "name": "Liam Finn",
+      "fame_tier": "well_known",
+      "before_words": 38,
+      "after_words": 122,
+      "overlap_6gram": 0.0248
+    },
+    {
+      "slug": "like-a-storm",
+      "name": "Like A Storm",
+      "fame_tier": "well_known",
+      "before_words": 54,
+      "after_words": 119,
+      "overlap_6gram": 0.0696
+    },
+    {
+      "slug": "look-blue-go-purple",
+      "name": "Look Blue Go Purple",
+      "fame_tier": "moderate",
+      "before_words": 37,
+      "after_words": 76,
+      "overlap_6gram": 0.0417
+    },
+    {
+      "slug": "lorde",
+      "name": "Lorde",
+      "fame_tier": "iconic",
+      "before_words": 60,
+      "after_words": 148,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "low-profile",
+      "name": "Low Profile",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 64,
+      "overlap_6gram": 0.0339
+    },
+    {
+      "slug": "luger-boa",
+      "name": "Luger Boa",
+      "fame_tier": "lesser_known",
+      "before_words": 15,
+      "after_words": 78,
+      "overlap_6gram": 0.0685
+    },
+    {
+      "slug": "luke-hurley",
+      "name": "Luke Hurley",
+      "fame_tier": "lesser_known",
+      "before_words": 14,
+      "after_words": 62,
+      "overlap_6gram": 0.0517
+    },
+    {
+      "slug": "lynette-diaz",
+      "name": "Lynette Diaz",
+      "fame_tier": "moderate",
+      "before_words": 34,
+      "after_words": 66,
+      "overlap_6gram": 0.0476
+    },
+    {
+      "slug": "ma-v-elle",
+      "name": "Ma-V-Elle",
+      "fame_tier": "moderate",
+      "before_words": 27,
+      "after_words": 71,
+      "overlap_6gram": 0.0286
+    },
+    {
+      "slug": "malvina-major",
+      "name": "Malvina Major",
+      "fame_tier": "well_known",
+      "before_words": 15,
+      "after_words": 133,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "marc-hunter",
+      "name": "Marc Hunter",
+      "fame_tier": "well_known",
+      "before_words": 44,
+      "after_words": 138,
+      "overlap_6gram": 0.0597
+    },
+    {
+      "slug": "margaret-urlich",
+      "name": "Margaret Urlich",
+      "fame_tier": "well_known",
+      "before_words": 42,
+      "after_words": 102,
+      "overlap_6gram": 0.0303
+    },
+    {
+      "slug": "maria-dallas",
+      "name": "Maria Dallas",
+      "fame_tier": "lesser_known",
+      "before_words": 17,
+      "after_words": 69,
+      "overlap_6gram": 0.0469
+    },
+    {
+      "slug": "mark-de-clive-lowe",
+      "name": "Mark de Clive-Lowe",
+      "fame_tier": "moderate",
+      "before_words": 33,
+      "after_words": 68,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "marlon-williams",
+      "name": "Marlon Williams",
+      "fame_tier": "well_known",
+      "before_words": 51,
+      "after_words": 118,
+      "overlap_6gram": 0.0088
+    },
+    {
+      "slug": "martin-winch",
+      "name": "Martin Winch",
+      "fame_tier": "moderate",
+      "before_words": 16,
+      "after_words": 101,
+      "overlap_6gram": 0.06
+    },
+    {
+      "slug": "massad",
+      "name": "Massad",
+      "fame_tier": "moderate",
+      "before_words": 28,
+      "after_words": 90,
+      "overlap_6gram": 0.0337
+    },
+    {
+      "slug": "max-merritt",
+      "name": "Max Merritt",
+      "fame_tier": "well_known",
+      "before_words": 50,
+      "after_words": 118,
+      "overlap_6gram": 0.0348
+    },
+    {
+      "slug": "merekotia-amohau",
+      "name": "Merekotia Amohau",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 55,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "mi-sex",
+      "name": "Mi-Sex",
+      "fame_tier": "well_known",
+      "before_words": 40,
+      "after_words": 111,
+      "overlap_6gram": 0.0467
+    },
+    {
+      "slug": "michael-murphy",
+      "name": "Michael Murphy",
+      "fame_tier": "moderate",
+      "before_words": 36,
+      "after_words": 70,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "midge-marsden",
+      "name": "Midge Marsden",
+      "fame_tier": "lesser_known",
+      "before_words": 18,
+      "after_words": 125,
+      "overlap_6gram": 0.0496
+    },
+    {
+      "slug": "midnight-youth",
+      "name": "Midnight Youth",
+      "fame_tier": "moderate",
+      "before_words": 28,
+      "after_words": 70,
+      "overlap_6gram": 0.0303
+    },
+    {
+      "slug": "miho-wada",
+      "name": "Miho Wada",
+      "fame_tier": "moderate",
+      "before_words": 26,
+      "after_words": 77,
+      "overlap_6gram": 0.0541
+    },
+    {
+      "slug": "mika-haka",
+      "name": "Mika Haka",
+      "fame_tier": "well_known",
+      "before_words": 31,
+      "after_words": 108,
+      "overlap_6gram": 0.0577
+    },
+    {
+      "slug": "mike-nock",
+      "name": "Mike Nock",
+      "fame_tier": "moderate",
+      "before_words": 28,
+      "after_words": 70,
+      "overlap_6gram": 0.0308
+    },
+    {
+      "slug": "mike-rudd",
+      "name": "Mike Rudd",
+      "fame_tier": "moderate",
+      "before_words": 34,
+      "after_words": 99,
+      "overlap_6gram": 0.0104
+    },
+    {
+      "slug": "mild-orange",
+      "name": "Mild Orange",
+      "fame_tier": "moderate",
+      "before_words": 38,
+      "after_words": 90,
+      "overlap_6gram": 0.046
+    },
+    {
+      "slug": "minuit",
+      "name": "Minuit",
+      "fame_tier": "moderate",
+      "before_words": 27,
+      "after_words": 95,
+      "overlap_6gram": 0.0111
+    },
+    {
+      "slug": "misfits-of-science",
+      "name": "Misfits of Science",
+      "fame_tier": "lesser_known",
+      "before_words": 21,
+      "after_words": 55,
+      "overlap_6gram": 0.0192
+    },
+    {
+      "slug": "mitch-james",
+      "name": "Mitch James",
+      "fame_tier": "moderate",
+      "before_words": 37,
+      "after_words": 69,
+      "overlap_6gram": 0.0152
+    },
+    {
+      "slug": "moana-and-the-moahunters",
+      "name": "Moana and the Moahunters",
+      "fame_tier": "well_known",
+      "before_words": 49,
+      "after_words": 90,
+      "overlap_6gram": 0.0471
+    },
+    {
+      "slug": "moana-maree-maniapoto",
+      "name": "Moana Maree Maniapoto",
+      "fame_tier": "well_known",
+      "before_words": 45,
+      "after_words": 93,
+      "overlap_6gram": 0.0795
+    },
+    {
+      "slug": "mokotron",
+      "name": "MOKOTRON",
+      "fame_tier": "lesser_known",
+      "before_words": 14,
+      "after_words": 80,
+      "overlap_6gram": 0.039
+    },
+    {
+      "slug": "monte-video-and-the-cassettes",
+      "name": "Monte Video and the Cassettes",
+      "fame_tier": "lesser_known",
+      "before_words": 19,
+      "after_words": 64,
+      "overlap_6gram": 0.0847
+    },
+    {
+      "slug": "moorhouse",
+      "name": "Moorhouse",
+      "fame_tier": "moderate",
+      "before_words": 33,
+      "after_words": 81,
+      "overlap_6gram": 0.0633
+    },
+    {
+      "slug": "mother-goose",
+      "name": "Mother Goose",
+      "fame_tier": "moderate",
+      "before_words": 27,
+      "after_words": 87,
+      "overlap_6gram": 0.0732
+    },
+    {
+      "slug": "motocade",
+      "name": "Motocade",
+      "fame_tier": "lesser_known",
+      "before_words": 12,
+      "after_words": 64,
+      "overlap_6gram": 0.0345
+    },
+    {
+      "slug": "mt-eden",
+      "name": "Mt Eden",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 82,
+      "overlap_6gram": 0.0779
+    },
+    {
+      "slug": "mumsdollar",
+      "name": "Mumsdollar",
+      "fame_tier": "lesser_known",
+      "before_words": 17,
+      "after_words": 76,
+      "overlap_6gram": 0.0563
+    },
+    {
+      "slug": "muroki",
+      "name": "Muroki",
+      "fame_tier": "moderate",
+      "before_words": 35,
+      "after_words": 74,
+      "overlap_6gram": 0.0143
+    },
+    {
+      "slug": "nadia-reid",
+      "name": "Nadia Reid",
+      "fame_tier": "moderate",
+      "before_words": 35,
+      "after_words": 108,
+      "overlap_6gram": 0.0481
+    },
+    {
+      "slug": "nash-chase",
+      "name": "Nash Chase",
+      "fame_tier": "moderate",
+      "before_words": 33,
+      "after_words": 79,
+      "overlap_6gram": 0.0405
+    },
+    {
+      "slug": "nathan-haines",
+      "name": "Nathan Haines",
+      "fame_tier": "lesser_known",
+      "before_words": 13,
+      "after_words": 72,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "neil-finn",
+      "name": "Neil Finn",
+      "fame_tier": "iconic",
+      "before_words": 66,
+      "after_words": 188,
+      "overlap_6gram": 0.0054
+    },
+    {
+      "slug": "nesian-mystik",
+      "name": "Nesian Mystik",
+      "fame_tier": "moderate",
+      "before_words": 38,
+      "after_words": 85,
+      "overlap_6gram": 0.0123
+    },
+    {
+      "slug": "netherworld-dancing-toys",
+      "name": "Netherworld Dancing Toys",
+      "fame_tier": "lesser_known",
+      "before_words": 15,
+      "after_words": 45,
+      "overlap_6gram": 0.025
+    },
+    {
+      "slug": "ngaire",
+      "name": "Ngaire",
+      "fame_tier": "lesser_known",
+      "before_words": 15,
+      "after_words": 53,
+      "overlap_6gram": 0.0204
+    },
+    {
+      "slug": "nigel-stanford",
+      "name": "Nigel Stanford",
+      "fame_tier": "lesser_known",
+      "before_words": 14,
+      "after_words": 55,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "nocturnal-projections",
+      "name": "Nocturnal Projections",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 56,
+      "overlap_6gram": 0.0755
+    },
+    {
+      "slug": "olaf-keil",
+      "name": "Olaf Keil",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 61,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "omc",
+      "name": "OMC",
+      "fame_tier": "well_known",
+      "before_words": 45,
+      "after_words": 137,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "openside",
+      "name": "Openside",
+      "fame_tier": "well_known",
+      "before_words": 35,
+      "after_words": 105,
+      "overlap_6gram": 0.05
+    },
+    {
+      "slug": "opensouls",
+      "name": "Opensouls",
+      "fame_tier": "lesser_known",
+      "before_words": 14,
+      "after_words": 64,
+      "overlap_6gram": 0.082
+    },
+    {
+      "slug": "opshop",
+      "name": "Opshop",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 69,
+      "overlap_6gram": 0.0312
+    },
+    {
+      "slug": "oscar-natzka",
+      "name": "Oscar Natzka",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 44,
+      "overlap_6gram": 0.025
+    },
+    {
+      "slug": "p-money",
+      "name": "P-Money",
+      "fame_tier": "well_known",
+      "before_words": 42,
+      "after_words": 111,
+      "overlap_6gram": 0.0463
+    },
+    {
+      "slug": "parachute-band",
+      "name": "Parachute Band",
+      "fame_tier": "moderate",
+      "before_words": 29,
+      "after_words": 100,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "parmentier",
+      "name": "Parmentier",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 48,
+      "overlap_6gram": 0.0227
+    },
+    {
+      "slug": "patea-maori-club",
+      "name": "Pātea Māori Club",
+      "fame_tier": "well_known",
+      "before_words": 41,
+      "after_words": 141,
+      "overlap_6gram": 0.0662
+    },
+    {
+      "slug": "payola",
+      "name": "Payola",
+      "fame_tier": "lesser_known",
+      "before_words": 12,
+      "after_words": 60,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "peking-man",
+      "name": "Peking Man",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 84,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "pere-wihongi",
+      "name": "Pere Wihongi",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 79,
+      "overlap_6gram": 0.08
+    },
+    {
+      "slug": "peter-jefferies",
+      "name": "Peter Jefferies",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 61,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "peter-posa",
+      "name": "Peter Posa",
+      "fame_tier": "moderate",
+      "before_words": 25,
+      "after_words": 70,
+      "overlap_6gram": 0.0746
+    },
+    {
+      "slug": "peter-van-der-fluit",
+      "name": "Peter van der Fluit",
+      "fame_tier": "moderate",
+      "before_words": 33,
+      "after_words": 95,
+      "overlap_6gram": 0.0543
+    },
+    {
+      "slug": "phil-joel",
+      "name": "Phil Joel",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 69,
+      "overlap_6gram": 0.0469
+    },
+    {
+      "slug": "pitch-black",
+      "name": "Pitch Black",
+      "fame_tier": "moderate",
+      "before_words": 35,
+      "after_words": 65,
+      "overlap_6gram": 0.0164
+    },
+    {
+      "slug": "pixie-williams",
+      "name": "Pixie Williams",
+      "fame_tier": "moderate",
+      "before_words": 27,
+      "after_words": 67,
+      "overlap_6gram": 0.0159
+    },
+    {
+      "slug": "pluto",
+      "name": "Pluto",
+      "fame_tier": "lesser_known",
+      "before_words": 13,
+      "after_words": 55,
+      "overlap_6gram": 0.02
+    },
+    {
+      "slug": "pop-mechanix",
+      "name": "Pop Mechanix",
+      "fame_tier": "lesser_known",
+      "before_words": 18,
+      "after_words": 76,
+      "overlap_6gram": 0.0556
+    },
+    {
+      "slug": "prince-tui-teka",
+      "name": "Prince Tui Teka",
+      "fame_tier": "moderate",
+      "before_words": 30,
+      "after_words": 84,
+      "overlap_6gram": 0.0375
+    },
+    {
+      "slug": "princess-chelsea",
+      "name": "Princess Chelsea",
+      "fame_tier": "well_known",
+      "before_words": 35,
+      "after_words": 115,
+      "overlap_6gram": 0.018
+    },
+    {
+      "slug": "push-push",
+      "name": "Push Push",
+      "fame_tier": "moderate",
+      "before_words": 28,
+      "after_words": 96,
+      "overlap_6gram": 0.0421
+    },
+    {
+      "slug": "randa",
+      "name": "Randa",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 65,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "rapture-ruckus",
+      "name": "Rapture Ruckus",
+      "fame_tier": "moderate",
+      "before_words": 35,
+      "after_words": 76,
+      "overlap_6gram": 0.0139
+    },
+    {
+      "slug": "ray-columbus",
+      "name": "Ray Columbus",
+      "fame_tier": "moderate",
+      "before_words": 36,
+      "after_words": 69,
+      "overlap_6gram": 0.0308
+    },
+    {
+      "slug": "rhian-sheehan",
+      "name": "Rhian Sheehan",
+      "fame_tier": "well_known",
+      "before_words": 27,
+      "after_words": 88,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "ria-hall",
+      "name": "Ria Hall",
+      "fame_tier": "well_known",
+      "before_words": 59,
+      "after_words": 136,
+      "overlap_6gram": 0.0758
+    },
+    {
+      "slug": "richard-adams",
+      "name": "Richard Adams",
+      "fame_tier": "moderate",
+      "before_words": 27,
+      "after_words": 65,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "richard-james-burgess",
+      "name": "Richard James Burgess",
+      "fame_tier": "well_known",
+      "before_words": 58,
+      "after_words": 136,
+      "overlap_6gram": 0.0221
+    },
+    {
+      "slug": "ricky-may",
+      "name": "Ricky May",
+      "fame_tier": "moderate",
+      "before_words": 30,
+      "after_words": 88,
+      "overlap_6gram": 0.0119
+    },
+    {
+      "slug": "rose",
+      "name": "Rosé",
+      "fame_tier": "iconic",
+      "before_words": 57,
+      "after_words": 187,
+      "overlap_6gram": 0.0162
+    },
+    {
+      "slug": "rosina-buckman",
+      "name": "Rosina Buckman",
+      "fame_tier": "well_known",
+      "before_words": 29,
+      "after_words": 157,
+      "overlap_6gram": 0.0588
+    },
+    {
+      "slug": "rosita-vai",
+      "name": "Rosita Vai",
+      "fame_tier": "moderate",
+      "before_words": 26,
+      "after_words": 92,
+      "overlap_6gram": 0.0345
+    },
+    {
+      "slug": "rosy-parlane",
+      "name": "Rosy Parlane",
+      "fame_tier": "moderate",
+      "before_words": 29,
+      "after_words": 81,
+      "overlap_6gram": 0.0256
+    },
+    {
+      "slug": "roy-montgomery",
+      "name": "Roy Montgomery",
+      "fame_tier": "moderate",
+      "before_words": 36,
+      "after_words": 81,
+      "overlap_6gram": 0.0128
+    },
+    {
+      "slug": "rubicon",
+      "name": "Rubicon",
+      "fame_tier": "lesser_known",
+      "before_words": 15,
+      "after_words": 63,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "ruby-frost",
+      "name": "Ruby Frost",
+      "fame_tier": "moderate",
+      "before_words": 34,
+      "after_words": 68,
+      "overlap_6gram": 0.0156
+    },
+    {
+      "slug": "rudy-adrian",
+      "name": "Rudy Adrian",
+      "fame_tier": "lesser_known",
+      "before_words": 14,
+      "after_words": 61,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "ryan-mcphun-and-the-ruby-suns",
+      "name": "Ryan McPhun and the Ruby Suns",
+      "fame_tier": "lesser_known",
+      "before_words": 18,
+      "after_words": 65,
+      "overlap_6gram": 0.05
+    },
+    {
+      "slug": "salmonella-dub",
+      "name": "Salmonella Dub",
+      "fame_tier": "moderate",
+      "before_words": 32,
+      "after_words": 66,
+      "overlap_6gram": 0.0323
+    },
+    {
+      "slug": "satellite-spies",
+      "name": "Satellite Spies",
+      "fame_tier": "lesser_known",
+      "before_words": 15,
+      "after_words": 79,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "savage",
+      "name": "Savage",
+      "fame_tier": "well_known",
+      "before_words": 29,
+      "after_words": 111,
+      "overlap_6gram": 0.0467
+    },
+    {
+      "slug": "screaming-meemees",
+      "name": "Screaming Meemees",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 68,
+      "overlap_6gram": 0.0308
+    },
+    {
+      "slug": "scribe",
+      "name": "Scribe",
+      "fame_tier": "well_known",
+      "before_words": 44,
+      "after_words": 94,
+      "overlap_6gram": 0.022
+    },
+    {
+      "slug": "shapeshifter",
+      "name": "Shapeshifter",
+      "fame_tier": "well_known",
+      "before_words": 51,
+      "after_words": 103,
+      "overlap_6gram": 0.02
+    },
+    {
+      "slug": "sharon-oneill",
+      "name": "Sharon O'Neill",
+      "fame_tier": "moderate",
+      "before_words": 30,
+      "after_words": 88,
+      "overlap_6gram": 0.0714
+    },
+    {
+      "slug": "shayne-carter",
+      "name": "Shayne Carter",
+      "fame_tier": "moderate",
+      "before_words": 14,
+      "after_words": 106,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "shepherds-reign",
+      "name": "Shepherds Reign",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 64,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "shihad",
+      "name": "Shihad",
+      "fame_tier": "well_known",
+      "before_words": 43,
+      "after_words": 100,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "shocking-pinks",
+      "name": "Shocking Pinks",
+      "fame_tier": "moderate",
+      "before_words": 32,
+      "after_words": 95,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "shoes-this-high",
+      "name": "Shoes This High",
+      "fame_tier": "lesser_known",
+      "before_words": 19,
+      "after_words": 83,
+      "overlap_6gram": 0.038
+    },
+    {
+      "slug": "shona-laing",
+      "name": "Shona Laing",
+      "fame_tier": "moderate",
+      "before_words": 33,
+      "after_words": 81,
+      "overlap_6gram": 0.0633
+    },
+    {
+      "slug": "simon-oneill",
+      "name": "Simon O'Neill",
+      "fame_tier": "well_known",
+      "before_words": 29,
+      "after_words": 115,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "sinate",
+      "name": "Sinate",
+      "fame_tier": "lesser_known",
+      "before_words": 18,
+      "after_words": 57,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "sir-howard-morrison",
+      "name": "Sir Howard Morrison",
+      "fame_tier": "well_known",
+      "before_words": 18,
+      "after_words": 143,
+      "overlap_6gram": 0.0143
+    },
+    {
+      "slug": "sisters-underground",
+      "name": "Sisters Underground",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 52,
+      "overlap_6gram": 0.0417
+    },
+    {
+      "slug": "six60",
+      "name": "Six60",
+      "fame_tier": "well_known",
+      "before_words": 47,
+      "after_words": 131,
+      "overlap_6gram": 0.0465
+    },
+    {
+      "slug": "sjd",
+      "name": "SJD",
+      "fame_tier": "lesser_known",
+      "before_words": 17,
+      "after_words": 48,
+      "overlap_6gram": 0.0217
+    },
+    {
+      "slug": "skallander",
+      "name": "Skallander",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 52,
+      "overlap_6gram": 0.0213
+    },
+    {
+      "slug": "slim",
+      "name": "Slim",
+      "fame_tier": "lesser_known",
+      "before_words": 13,
+      "after_words": 67,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "smashproof",
+      "name": "Smashproof",
+      "fame_tier": "lesser_known",
+      "before_words": 20,
+      "after_words": 52,
+      "overlap_6gram": 0.0213
+    },
+    {
+      "slug": "snapper",
+      "name": "Snapper",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 61,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "sneaky-feelings",
+      "name": "Sneaky Feelings",
+      "fame_tier": "moderate",
+      "before_words": 29,
+      "after_words": 100,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "southside-of-bombay",
+      "name": "Southside of Bombay",
+      "fame_tier": "lesser_known",
+      "before_words": 14,
+      "after_words": 73,
+      "overlap_6gram": 0.0441
+    },
+    {
+      "slug": "space-waltz",
+      "name": "Space Waltz",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 62,
+      "overlap_6gram": 0.0345
+    },
+    {
+      "slug": "spacifix",
+      "name": "Spacifix",
+      "fame_tier": "lesser_known",
+      "before_words": 12,
+      "after_words": 52,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "split-enz",
+      "name": "Split Enz",
+      "fame_tier": "well_known",
+      "before_words": 53,
+      "after_words": 128,
+      "overlap_6gram": 0.0484
+    },
+    {
+      "slug": "stan-walker",
+      "name": "Stan Walker",
+      "fame_tier": "iconic",
+      "before_words": 63,
+      "after_words": 166,
+      "overlap_6gram": 0.0247
+    },
+    {
+      "slug": "stellar",
+      "name": "Stellar*",
+      "fame_tier": "moderate",
+      "before_words": 30,
+      "after_words": 77,
+      "overlap_6gram": 0.0417
+    },
+    {
+      "slug": "steriogram",
+      "name": "Steriogram",
+      "fame_tier": "well_known",
+      "before_words": 50,
+      "after_words": 112,
+      "overlap_6gram": 0.0278
+    },
+    {
+      "slug": "steve-allen",
+      "name": "Steve Allen",
+      "fame_tier": "lesser_known",
+      "before_words": 18,
+      "after_words": 80,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "steve-gilpin",
+      "name": "Steve Gilpin",
+      "fame_tier": "moderate",
+      "before_words": 37,
+      "after_words": 84,
+      "overlap_6gram": 0.0732
+    },
+    {
+      "slug": "straitjacket-fits",
+      "name": "Straitjacket Fits",
+      "fame_tier": "moderate",
+      "before_words": 33,
+      "after_words": 88,
+      "overlap_6gram": 0.0357
+    },
+    {
+      "slug": "strawpeople",
+      "name": "Strawpeople",
+      "fame_tier": "moderate",
+      "before_words": 28,
+      "after_words": 79,
+      "overlap_6gram": 0.0811
+    },
+    {
+      "slug": "strike",
+      "name": "Strike",
+      "fame_tier": "lesser_known",
+      "before_words": 13,
+      "after_words": 64,
+      "overlap_6gram": 0.0169
+    },
+    {
+      "slug": "suburban-reptiles",
+      "name": "Suburban Reptiles",
+      "fame_tier": "moderate",
+      "before_words": 30,
+      "after_words": 95,
+      "overlap_6gram": 0.043
+    },
+    {
+      "slug": "superette",
+      "name": "Superette",
+      "fame_tier": "lesser_known",
+      "before_words": 15,
+      "after_words": 64,
+      "overlap_6gram": 0.05
+    },
+    {
+      "slug": "supergroove",
+      "name": "Supergroove",
+      "fame_tier": "moderate",
+      "before_words": 30,
+      "after_words": 65,
+      "overlap_6gram": 0.082
+    },
+    {
+      "slug": "surf-city",
+      "name": "Surf City",
+      "fame_tier": "lesser_known",
+      "before_words": 19,
+      "after_words": 62,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "suzanne-lynch",
+      "name": "Suzanne Lynch",
+      "fame_tier": "moderate",
+      "before_words": 26,
+      "after_words": 66,
+      "overlap_6gram": 0.0328
+    },
+    {
+      "slug": "suzanne-prentice",
+      "name": "Suzanne Prentice",
+      "fame_tier": "moderate",
+      "before_words": 32,
+      "after_words": 74,
+      "overlap_6gram": 0.0435
+    },
+    {
+      "slug": "tadpole",
+      "name": "Tadpole",
+      "fame_tier": "moderate",
+      "before_words": 27,
+      "after_words": 80,
+      "overlap_6gram": 0.0263
+    },
+    {
+      "slug": "tahuna-breaks",
+      "name": "Tahuna Breaks",
+      "fame_tier": "lesser_known",
+      "before_words": 13,
+      "after_words": 46,
+      "overlap_6gram": 0.0244
+    },
+    {
+      "slug": "tall-dwarfs",
+      "name": "Tall Dwarfs",
+      "fame_tier": "moderate",
+      "before_words": 36,
+      "after_words": 80,
+      "overlap_6gram": 0.013
+    },
+    {
+      "slug": "tami-neilson",
+      "name": "Tami Neilson",
+      "fame_tier": "well_known",
+      "before_words": 49,
+      "after_words": 127,
+      "overlap_6gram": 0.0325
+    },
+    {
+      "slug": "th-dudes",
+      "name": "Th' Dudes",
+      "fame_tier": "moderate",
+      "before_words": 27,
+      "after_words": 89,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "the-3ds",
+      "name": "The 3Ds",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 90,
+      "overlap_6gram": 0.0116
+    },
+    {
+      "slug": "the-bats",
+      "name": "The Bats",
+      "fame_tier": "moderate",
+      "before_words": 37,
+      "after_words": 79,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "the-beths",
+      "name": "The Beths",
+      "fame_tier": "well_known",
+      "before_words": 51,
+      "after_words": 103,
+      "overlap_6gram": 0.0101
+    },
+    {
+      "slug": "the-black-seeds",
+      "name": "The Black Seeds",
+      "fame_tier": "moderate",
+      "before_words": 34,
+      "after_words": 89,
+      "overlap_6gram": 0.0349
+    },
+    {
+      "slug": "the-brunettes",
+      "name": "The Brunettes",
+      "fame_tier": "moderate",
+      "before_words": 35,
+      "after_words": 86,
+      "overlap_6gram": 0.061
+    },
+    {
+      "slug": "the-cakekitchen",
+      "name": "The Cakekitchen",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 68,
+      "overlap_6gram": 0.0794
+    },
+    {
+      "slug": "the-checks",
+      "name": "The Checks",
+      "fame_tier": "moderate",
+      "before_words": 28,
+      "after_words": 108,
+      "overlap_6gram": 0.0762
+    },
+    {
+      "slug": "the-chicks",
+      "name": "The Chicks",
+      "fame_tier": "lesser_known",
+      "before_words": 18,
+      "after_words": 77,
+      "overlap_6gram": 0.0694
+    },
+    {
+      "slug": "the-chills",
+      "name": "The Chills",
+      "fame_tier": "well_known",
+      "before_words": 54,
+      "after_words": 122,
+      "overlap_6gram": 0.025
+    },
+    {
+      "slug": "the-clean",
+      "name": "The Clean",
+      "fame_tier": "moderate",
+      "before_words": 34,
+      "after_words": 68,
+      "overlap_6gram": 0.0159
+    },
+    {
+      "slug": "the-d4",
+      "name": "The D4",
+      "fame_tier": "moderate",
+      "before_words": 36,
+      "after_words": 76,
+      "overlap_6gram": 0.0141
+    },
+    {
+      "slug": "the-datsuns",
+      "name": "The Datsuns",
+      "fame_tier": "well_known",
+      "before_words": 46,
+      "after_words": 113,
+      "overlap_6gram": 0.0364
+    },
+    {
+      "slug": "the-dead-c",
+      "name": "The Dead C",
+      "fame_tier": "moderate",
+      "before_words": 31,
+      "after_words": 71,
+      "overlap_6gram": 0.0299
+    },
+    {
+      "slug": "the-doublehappys",
+      "name": "The DoubleHappys",
+      "fame_tier": "lesser_known",
+      "before_words": 14,
+      "after_words": 65,
+      "overlap_6gram": 0.082
+    },
+    {
+      "slug": "the-dukes",
+      "name": "The Dukes",
+      "fame_tier": "moderate",
+      "before_words": 30,
+      "after_words": 72,
+      "overlap_6gram": 0.0149
+    },
+    {
+      "slug": "the-enemy",
+      "name": "The Enemy",
+      "fame_tier": "lesser_known",
+      "before_words": 15,
+      "after_words": 72,
+      "overlap_6gram": 0.0448
+    },
+    {
+      "slug": "the-enright-house",
+      "name": "The Enright House",
+      "fame_tier": "lesser_known",
+      "before_words": 17,
+      "after_words": 58,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "the-exponents",
+      "name": "The Exponents",
+      "fame_tier": "well_known",
+      "before_words": 40,
+      "after_words": 102,
+      "overlap_6gram": 0.0612
+    },
+    {
+      "slug": "the-fan-club",
+      "name": "The Fan Club",
+      "fame_tier": "moderate",
+      "before_words": 32,
+      "after_words": 85,
+      "overlap_6gram": 0.025
+    },
+    {
+      "slug": "the-feelers",
+      "name": "The Feelers",
+      "fame_tier": "moderate",
+      "before_words": 36,
+      "after_words": 82,
+      "overlap_6gram": 0.0759
+    },
+    {
+      "slug": "the-fourmyula",
+      "name": "The Fourmyula",
+      "fame_tier": "moderate",
+      "before_words": 34,
+      "after_words": 77,
+      "overlap_6gram": 0.0137
+    },
+    {
+      "slug": "the-front-lawn",
+      "name": "The Front Lawn",
+      "fame_tier": "moderate",
+      "before_words": 34,
+      "after_words": 79,
+      "overlap_6gram": 0.08
+    },
+    {
+      "slug": "the-knobz",
+      "name": "The Knobz",
+      "fame_tier": "lesser_known",
+      "before_words": 14,
+      "after_words": 66,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "the-la-de-das",
+      "name": "The La De Da's",
+      "fame_tier": "well_known",
+      "before_words": 58,
+      "after_words": 115,
+      "overlap_6gram": 0.0351
+    },
+    {
+      "slug": "the-midnights",
+      "name": "The Midnights",
+      "fame_tier": "lesser_known",
+      "before_words": 18,
+      "after_words": 53,
+      "overlap_6gram": 0.0208
+    },
+    {
+      "slug": "the-mint-chicks",
+      "name": "The Mint Chicks",
+      "fame_tier": "moderate",
+      "before_words": 41,
+      "after_words": 107,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "the-mockers",
+      "name": "The Mockers",
+      "fame_tier": "moderate",
+      "before_words": 25,
+      "after_words": 83,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "the-mutton-birds",
+      "name": "The Mutton Birds",
+      "fame_tier": "moderate",
+      "before_words": 33,
+      "after_words": 69,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "the-naked-and-famous",
+      "name": "The Naked and Famous",
+      "fame_tier": "well_known",
+      "before_words": 56,
+      "after_words": 92,
+      "overlap_6gram": 0.0345
+    },
+    {
+      "slug": "the-narcs",
+      "name": "The Narcs",
+      "fame_tier": "lesser_known",
+      "before_words": 14,
+      "after_words": 61,
+      "overlap_6gram": 0.0179
+    },
+    {
+      "slug": "the-phoenix-foundation",
+      "name": "The Phoenix Foundation",
+      "fame_tier": "well_known",
+      "before_words": 47,
+      "after_words": 108,
+      "overlap_6gram": 0.0385
+    },
+    {
+      "slug": "the-politicians",
+      "name": "The Politicians",
+      "fame_tier": "lesser_known",
+      "before_words": 19,
+      "after_words": 61,
+      "overlap_6gram": 0.0357
+    },
+    {
+      "slug": "the-puddle",
+      "name": "The Puddle",
+      "fame_tier": "moderate",
+      "before_words": 39,
+      "after_words": 70,
+      "overlap_6gram": 0.0299
+    },
+    {
+      "slug": "the-rabble",
+      "name": "The Rabble",
+      "fame_tier": "moderate",
+      "before_words": 39,
+      "after_words": 66,
+      "overlap_6gram": 0.0164
+    },
+    {
+      "slug": "the-radars",
+      "name": "The Radars",
+      "fame_tier": "moderate",
+      "before_words": 24,
+      "after_words": 87,
+      "overlap_6gram": 0.0843
+    },
+    {
+      "slug": "the-renderers",
+      "name": "The Renderers",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 72,
+      "overlap_6gram": 0.0149
+    },
+    {
+      "slug": "the-rising-stars",
+      "name": "The Rising Stars",
+      "fame_tier": "moderate",
+      "before_words": 26,
+      "after_words": 82,
+      "overlap_6gram": 0.0513
+    },
+    {
+      "slug": "the-ruby-suns",
+      "name": "The Ruby Suns",
+      "fame_tier": "lesser_known",
+      "before_words": 20,
+      "after_words": 63,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "the-rumour",
+      "name": "The Rumour",
+      "fame_tier": "moderate",
+      "before_words": 38,
+      "after_words": 85,
+      "overlap_6gram": 0.0494
+    },
+    {
+      "slug": "the-shadracks",
+      "name": "The Shadracks",
+      "fame_tier": "moderate",
+      "before_words": 16,
+      "after_words": 81,
+      "overlap_6gram": 0.0263
+    },
+    {
+      "slug": "the-simple-image",
+      "name": "The Simple Image",
+      "fame_tier": "lesser_known",
+      "before_words": 17,
+      "after_words": 76,
+      "overlap_6gram": 0.0556
+    },
+    {
+      "slug": "the-skeptics",
+      "name": "The Skeptics",
+      "fame_tier": "lesser_known",
+      "before_words": 18,
+      "after_words": 62,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "the-stereo-bus",
+      "name": "The Stereo Bus",
+      "fame_tier": "lesser_known",
+      "before_words": 15,
+      "after_words": 53,
+      "overlap_6gram": 0.04
+    },
+    {
+      "slug": "the-swingers",
+      "name": "The Swingers",
+      "fame_tier": "lesser_known",
+      "before_words": 15,
+      "after_words": 73,
+      "overlap_6gram": 0.0435
+    },
+    {
+      "slug": "the-tigers",
+      "name": "The Tigers",
+      "fame_tier": "lesser_known",
+      "before_words": 18,
+      "after_words": 52,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "the-tutts",
+      "name": "The Tutts",
+      "fame_tier": "lesser_known",
+      "before_words": 18,
+      "after_words": 76,
+      "overlap_6gram": 0.0833
+    },
+    {
+      "slug": "the-veils",
+      "name": "The Veils",
+      "fame_tier": "moderate",
+      "before_words": 35,
+      "after_words": 66,
+      "overlap_6gram": 0.0328
+    },
+    {
+      "slug": "the-verlaines",
+      "name": "The Verlaines",
+      "fame_tier": "moderate",
+      "before_words": 33,
+      "after_words": 72,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "the-warratahs",
+      "name": "The Warratahs",
+      "fame_tier": "lesser_known",
+      "before_words": 18,
+      "after_words": 70,
+      "overlap_6gram": 0.0152
+    },
+    {
+      "slug": "the-yandall-sisters",
+      "name": "The Yandall Sisters",
+      "fame_tier": "lesser_known",
+      "before_words": 17,
+      "after_words": 62,
+      "overlap_6gram": 0.0172
+    },
+    {
+      "slug": "theia",
+      "name": "Theia",
+      "fame_tier": "moderate",
+      "before_words": 28,
+      "after_words": 67,
+      "overlap_6gram": 0.0152
+    },
+    {
+      "slug": "this-kind-of-punishment",
+      "name": "This Kind of Punishment",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 76,
+      "overlap_6gram": 0.0658
+    },
+    {
+      "slug": "tiki-taane",
+      "name": "Tiki Taane",
+      "fame_tier": "well_known",
+      "before_words": 47,
+      "after_words": 115,
+      "overlap_6gram": 0.018
+    },
+    {
+      "slug": "tim-finn",
+      "name": "Tim Finn",
+      "fame_tier": "well_known",
+      "before_words": 51,
+      "after_words": 151,
+      "overlap_6gram": 0.0203
+    },
+    {
+      "slug": "tim-maddren",
+      "name": "Tim Maddren",
+      "fame_tier": "moderate",
+      "before_words": 32,
+      "after_words": 100,
+      "overlap_6gram": 0.0729
+    },
+    {
+      "slug": "tiny-ruins",
+      "name": "Tiny Ruins",
+      "fame_tier": "moderate",
+      "before_words": 32,
+      "after_words": 90,
+      "overlap_6gram": 0.0575
+    },
+    {
+      "slug": "tomorrow-people",
+      "name": "Tomorrow People",
+      "fame_tier": "well_known",
+      "before_words": 33,
+      "after_words": 94,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "topp-twins",
+      "name": "Topp Twins",
+      "fame_tier": "well_known",
+      "before_words": 34,
+      "after_words": 111,
+      "overlap_6gram": 0.0374
+    },
+    {
+      "slug": "toy-love",
+      "name": "Toy Love",
+      "fame_tier": "moderate",
+      "before_words": 32,
+      "after_words": 68,
+      "overlap_6gram": 0.0625
+    },
+    {
+      "slug": "trinityroots",
+      "name": "TrinityRoots",
+      "fame_tier": "lesser_known",
+      "before_words": 12,
+      "after_words": 62,
+      "overlap_6gram": 0.0339
+    },
+    {
+      "slug": "truebliss",
+      "name": "TrueBliss",
+      "fame_tier": "moderate",
+      "before_words": 28,
+      "after_words": 65,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "truth",
+      "name": "Truth",
+      "fame_tier": "moderate",
+      "before_words": 32,
+      "after_words": 67,
+      "overlap_6gram": 0.0161
+    },
+    {
+      "slug": "two-lane-blacktop",
+      "name": "Two Lane Blacktop",
+      "fame_tier": "lesser_known",
+      "before_words": 20,
+      "after_words": 51,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "ulcerate",
+      "name": "Ulcerate",
+      "fame_tier": "well_known",
+      "before_words": 46,
+      "after_words": 85,
+      "overlap_6gram": 0.0375
+    },
+    {
+      "slug": "unity-pacific",
+      "name": "Unity Pacific",
+      "fame_tier": "lesser_known",
+      "before_words": 16,
+      "after_words": 95,
+      "overlap_6gram": 0.0222
+    },
+    {
+      "slug": "unknown-mortal-orchestra",
+      "name": "Unknown Mortal Orchestra",
+      "fame_tier": "well_known",
+      "before_words": 53,
+      "after_words": 100,
+      "overlap_6gram": 0.0309
+    },
+    {
+      "slug": "upper-hutt-posse",
+      "name": "Upper Hutt Posse",
+      "fame_tier": "moderate",
+      "before_words": 32,
+      "after_words": 100,
+      "overlap_6gram": 0.0421
+    },
+    {
+      "slug": "villainy",
+      "name": "Villainy",
+      "fame_tier": "moderate",
+      "before_words": 27,
+      "after_words": 105,
+      "overlap_6gram": 0.0099
+    },
+    {
+      "slug": "voom",
+      "name": "Voom",
+      "fame_tier": "lesser_known",
+      "before_words": 18,
+      "after_words": 45,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "warwick-murray",
+      "name": "Warwick Murray",
+      "fame_tier": "moderate",
+      "before_words": 16,
+      "after_words": 91,
+      "overlap_6gram": 0.0682
+    },
+    {
+      "slug": "waves",
+      "name": "Waves",
+      "fame_tier": "moderate",
+      "before_words": 22,
+      "after_words": 67,
+      "overlap_6gram": 0.0159
+    },
+    {
+      "slug": "weta",
+      "name": "Weta",
+      "fame_tier": "lesser_known",
+      "before_words": 12,
+      "after_words": 40,
+      "overlap_6gram": 0.0278
+    },
+    {
+      "slug": "when-the-cats-away",
+      "name": "When the Cat's Away",
+      "fame_tier": "moderate",
+      "before_words": 28,
+      "after_words": 79,
+      "overlap_6gram": 0.027
+    },
+    {
+      "slug": "willy-moon",
+      "name": "Willy Moon",
+      "fame_tier": "well_known",
+      "before_words": 49,
+      "after_words": 118,
+      "overlap_6gram": 0.0351
+    },
+    {
+      "slug": "working-with-walt",
+      "name": "Working With Walt",
+      "fame_tier": "lesser_known",
+      "before_words": 15,
+      "after_words": 55,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "wreck-small-speakers-on-expensive-stereos",
+      "name": "Wreck Small Speakers On Expensive Stereos",
+      "fame_tier": "lesser_known",
+      "before_words": 19,
+      "after_words": 66,
+      "overlap_6gram": 0.0645
+    },
+    {
+      "slug": "yulia",
+      "name": "Yulia",
+      "fame_tier": "moderate",
+      "before_words": 36,
+      "after_words": 73,
+      "overlap_6gram": 0.0286
+    },
+    {
+      "slug": "yumi-zouma",
+      "name": "Yumi Zouma",
+      "fame_tier": "well_known",
+      "before_words": 54,
+      "after_words": 100,
+      "overlap_6gram": 0.0
+    },
+    {
+      "slug": "zed",
+      "name": "Zed",
+      "fame_tier": "moderate",
+      "before_words": 26,
+      "after_words": 70,
+      "overlap_6gram": 0.0154
+    },
+    {
+      "slug": "zowie",
+      "name": "Zowie",
+      "fame_tier": "moderate",
+      "before_words": 28,
+      "after_words": 89,
+      "overlap_6gram": 0.0118
+    }
+  ]
+}
