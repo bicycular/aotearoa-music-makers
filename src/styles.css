@@ -151,6 +151,59 @@
   --sidebar-ring: oklch(0.551 0.027 264.364);
 }
 
+.portrait-montage {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  height: clamp(260px, 28vw, 340px);
+  gap: 3px;
+  overflow: hidden;
+  border: 2px solid var(--foreground);
+  border-radius: 1rem;
+  background: var(--muted);
+}
+
+.portrait-montage__tile {
+  position: relative;
+  overflow: hidden;
+  min-width: 0;
+  background: var(--muted);
+}
+
+.portrait-montage__tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+  filter: grayscale(1);
+  transition: filter 250ms ease, transform 250ms ease;
+}
+
+.portrait-montage__tile:hover img,
+.portrait-montage__tile:focus-visible img { filter: grayscale(0); transform: scale(1.05); }
+.portrait-montage__tile:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+
+.portrait-montage__name {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  max-width: 100%;
+  padding: 0.25rem 0.5rem;
+  background: var(--accent);
+  color: var(--accent-foreground);
+  font-size: 0.65rem;
+  font-weight: 600;
+}
+
+@media (max-width: 639px) {
+  .portrait-montage { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(3, minmax(0, 1fr)); height: 300px; }
+  .portrait-montage__name { font-size: 0.55rem; padding: 0.2rem 0.3rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .portrait-montage__tile img { transition: none; }
+  .portrait-montage__tile:hover img, .portrait-montage__tile:focus-visible img { transform: none; }
+}
+
 @layer base {
   * {
     border-color: var(--color-border);

@@ -4,11 +4,13 @@ import { ArrowUpRight, Search, X } from "lucide-react";
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 
 import { ListingNotFound, RouteError } from "@/components/route-states";
+import { PortraitMontage } from "@/components/portrait-montage";
 import {
   groupByLetter,
   INDEX_LETTERS,
   matchesQuery,
   musiciansQuery,
+  portraitsQuery,
   placeOf,
   type MusicianListItem,
 } from "@/lib/musicians";
@@ -22,7 +24,12 @@ export const Route = createFileRoute("/")({
     const q = search["q"];
     return typeof q === "string" && q.trim() ? { q } : {};
   },
-  loader: ({ context }) => context.queryClient.ensureQueryData(musiciansQuery),
+  loader: async ({ context }) => {
+    await Promise.all([
+      context.queryClient.ensureQueryData(musiciansQuery),
+      context.queryClient.ensureQueryData(portraitsQuery),
+    ]);
+  },
   head: () => ({
     meta: [
       { title: TITLE },
@@ -42,6 +49,7 @@ const anchorId = (letter: string) => `index-${letter === INDEX_LETTERS[0] ? "0-9
 
 function Directory() {
   const { data: musicians } = useSuspenseQuery(musiciansQuery);
+  const { data: portraits } = useSuspenseQuery(portraitsQuery);
   const search = Route.useSearch();
   const navigate = Route.useNavigate();
 
@@ -95,6 +103,8 @@ function Directory() {
           A plain, searchable directory of the bands, singers, composers and players who make music
           in Aotearoa.
         </p>
+
+        <PortraitMontage portraits={portraits} />
 
         <div className="relative mt-9 max-w-2xl">
           <Search

@@ -6,6 +6,7 @@ import type { Tables } from "@/integrations/supabase/types";
 
 export type Musician = Tables<"musicians">;
 export type MusicianListItem = Pick<Musician, "name" | "slug" | "genre" | "city" | "region">;
+export type MusicianPortrait = Pick<Musician, "name" | "slug" | "image_url" | "image_license" | "image_source_url">;
 
 const PAGE_SIZE = 1000;
 
@@ -27,6 +28,43 @@ async function fetchAllMusicians(): Promise<MusicianListItem[]> {
 export const musiciansQuery = queryOptions({
   queryKey: ["musicians", "list"],
   queryFn: fetchAllMusicians,
+  staleTime: 5 * 60 * 1000,
+});
+
+/** Only clear, remix-friendly licences belong in the cropped homepage montage. */
+export function canUseInMontage(portrait: MusicianPortrait): boolean {
+  const license = portrait.image_license?.trim() ?? "";
+  return Boolean(portrait.image_url?.trim() && portrait.image_source_url?.trim()) &&
+    !/unknown|unclear|reserved|\bnc\b|\bnd\b|non.?commercial|no.?derivatives/i.test(license) &&
+    /public domain|\bcc0\b|\bcc[- ]?by\b/i.test(license);
+}
+
+/** Fisher–Yates: a fresh selection without duplicate acts or mutation of the index. */
+export function selectMontage(portraits: MusicianPortrait[], count = 12, random = Math.random): MusicianPortrait[] {
+  const pool = [...new Map(portraits.filter(canUseInMontage).map((p) => [p.slug, p])).values()];
+  for (let i = pool.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1));
+    const a = pool[i];
+    const b = pool[j];
+    if (a && b) { pool[i] = b; pool[j] = a; }
+  }
+  return pool.slice(0, Math.max(0, count));
+}
+
+export const portraitsQuery = queryOptions({
+  queryKey: ["musicians", "portraits"],
+  queryFn: async (): Promise<MusicianPortrait[]> => {
+    const rows: MusicianPortrait[] = [];
+    for (;;) {
+      const { data, error } = await supabase.from("musicians")
+        .select("name, slug, image_url, image_license, image_source_url")
+        .not("image_url", "is", null).order("slug", { ascending: true })
+        .range(rows.length, rows.length + PAGE_SIZE - 1);
+      if (error) return []; // Portraits are optional; never block the directory.
+      rows.push(...data);
+      if (data.length === 0 || data.length < PAGE_SIZE) return rows.filter(canUseInMontage);
+    }
+  },
   staleTime: 5 * 60 * 1000,
 });
 
