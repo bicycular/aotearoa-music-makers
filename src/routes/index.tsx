@@ -83,7 +83,7 @@ function Directory() {
 
   return (
     <div className="mx-auto max-w-6xl px-5 sm:px-8">
-      <section className="pb-10 pt-12 sm:pb-16 sm:pt-20">
+      <section className="pb-10 sm:pb-16">
         <PortraitMontage portraits={portraits} />
 
         <div className="mt-9 flex flex-wrap items-center gap-3">

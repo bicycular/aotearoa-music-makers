@@ -22,7 +22,7 @@ export function PortraitMontage({ portraits }: { portraits: MusicianPortrait[] }
 
   if (portraits.length === 0) return null;
   return (
-    <section aria-label="Musician portrait montage" className="mt-9">
+    <section aria-label="Musician portrait montage">
       <div className="portrait-montage" data-testid="portrait-montage" data-ready={selection !== null}>
         {selection?.map((portrait, index) => (
           <Link key={portrait.slug} to="/musicians/$slug" params={{ slug: portrait.slug }}
