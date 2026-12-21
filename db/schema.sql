@@ -153,3 +153,27 @@ CREATE POLICY "Admins can view submission images"
 CREATE POLICY "Admins can remove submission images"
   ON storage.objects FOR DELETE TO authenticated
   USING (bucket_id = 'submission-images' AND (select public.has_role((select auth.uid()), 'admin')));
+
+-- Bootstrap administrator: the site owner's account gains the admin role the
+-- first time it signs in. Managed OAuth verifies the address with the provider.
+CREATE FUNCTION public.grant_admin_to_site_owner()
+RETURNS trigger
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public
+AS $$
+BEGIN
+  IF NEW.email = 'bicycular@gmail.com' THEN
+    INSERT INTO public.user_roles (user_id, role)
+    VALUES (NEW.id, 'admin')
+    ON CONFLICT (user_id, role) DO NOTHING;
+  END IF;
+  RETURN NEW;
+END;
+$$;
+
+REVOKE EXECUTE ON FUNCTION public.grant_admin_to_site_owner() FROM public, anon, authenticated;
+
+CREATE TRIGGER auth_users_grant_admin_to_site_owner
+  AFTER INSERT ON auth.users
+  FOR EACH ROW EXECUTE FUNCTION public.grant_admin_to_site_owner();

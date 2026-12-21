@@ -1,10 +1,56 @@
-import { Link } from "@tanstack/react-router";
+import { useQueryClient } from "@tanstack/react-query";
+import { Link, useNavigate } from "@tanstack/react-router";
 import logo from "../assets/musicians-logo.png.asset.json";
+
+import { supabase } from "@/integrations/supabase/client";
+import { useSession } from "@/lib/session";
 
 import { ThemeToggle } from "./theme-toggle";
 
 const navLink =
   "rounded-full px-3 py-1.5 text-xs font-medium transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:text-sm";
+
+/**
+ * The header's sign-in control, driven by the session so a successful sign-in
+ * never leaves a stale "Sign in" behind.
+ */
+function SessionAffordance() {
+  const { user, ready } = useSession();
+  const navigate = useNavigate();
+  const queryClient = useQueryClient();
+
+  if (!ready) return null;
+
+  if (!user) {
+    return (
+      <Link to="/auth" className={navLink} activeProps={{ className: "bg-accent text-accent-foreground" }}>
+        Sign in
+      </Link>
+    );
+  }
+
+  async function signOut() {
+    await queryClient.cancelQueries();
+    queryClient.clear();
+    await supabase.auth.signOut();
+    await navigate({ to: "/", replace: true });
+  }
+
+  return (
+    <>
+      <Link
+        to="/review"
+        className={navLink}
+        activeProps={{ className: "bg-accent text-accent-foreground" }}
+      >
+        Review
+      </Link>
+      <button type="button" onClick={() => void signOut()} className={navLink}>
+        Sign out
+      </button>
+    </>
+  );
+}
 
 export function SiteHeader() {
   return (
@@ -50,6 +96,7 @@ export function SiteHeader() {
           >
             Submit
           </Link>
+          <SessionAffordance />
           <ThemeToggle />
         </nav>
       </div>
