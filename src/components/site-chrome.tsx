@@ -43,6 +43,13 @@ export function SiteHeader() {
           >
             About
           </Link>
+          <Link
+            to="/submit"
+            className={navLink}
+            activeProps={{ className: "bg-accent text-accent-foreground" }}
+          >
+            Submit
+          </Link>
           <ThemeToggle />
         </nav>
       </div>

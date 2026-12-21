@@ -14,6 +14,40 @@ export type Database = {
   }
   public: {
     Tables: {
+      musician_submissions: {
+        Row: {
+          bio: string
+          created_at: string
+          genre: string | null
+          id: string
+          image_url: string | null
+          location: string | null
+          name: string
+          status: string
+        }
+        ComputedFields: never
+        Insert: {
+          bio: string
+          created_at?: string
+          genre?: string | null
+          id?: string
+          image_url?: string | null
+          location?: string | null
+          name: string
+          status?: string
+        }
+        Update: {
+          bio?: string
+          created_at?: string
+          genre?: string | null
+          id?: string
+          image_url?: string | null
+          location?: string | null
+          name?: string
+          status?: string
+        }
+        Relationships: []
+      }
       musicians: {
         Row: {
           active: boolean
