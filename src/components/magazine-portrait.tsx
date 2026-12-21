@@ -130,8 +130,12 @@ export function MagazinePortrait({
   const kind = licenseKind(license);
   const showStamp = kind === "pd";
   const badge = shortBadgeLabel(license);
-  const licenseLabel = license?.trim() || "Licence not listed";
-  const source = sourceLabel(sourceUrl, sourceName);
+  const submittedPhoto = license?.trim() === "Submitted photo";
+  const licenseLabel = submittedPhoto ? null : license?.trim() || "Licence not listed";
+  const source = sourceLabel(
+    sourceUrl,
+    sourceName ?? (submittedPhoto ? "Submitted by the musician" : undefined),
+  );
   const creditName = credit?.trim();
   const attribution = creditName
     ? creditName === source
@@ -199,7 +203,7 @@ export function MagazinePortrait({
             ) : (
               <span>{attribution}</span>
             )}
-            <span> · {licenseLabel}</span>
+            {licenseLabel ? <span> · {licenseLabel}</span> : null}
           </p>
         ) : null}
       </div>

@@ -17,6 +17,7 @@ import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SubmitRouteImport } from './routes/submit'
 import { Route as AuthenticatedReviewRouteImport } from './routes/_authenticated/review'
 import { Route as MusiciansSlugRouteImport } from './routes/musicians.$slug'
+import { Route as ApiPublicSubmissionImagesIdRouteImport } from './routes/api/public/submission-images.$id'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -57,6 +58,12 @@ const MusiciansSlugRoute = MusiciansSlugRouteImport.update({
   path: '/musicians/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiPublicSubmissionImagesIdRoute =
+  ApiPublicSubmissionImagesIdRouteImport.update({
+    id: '/api/public/submission-images/$id',
+    path: '/api/public/submission-images/$id',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -66,6 +73,7 @@ export interface FileRoutesByFullPath {
   '/submit': typeof SubmitRoute
   '/review': typeof AuthenticatedReviewRoute
   '/musicians/$slug': typeof MusiciansSlugRoute
+  '/api/public/submission-images/$id': typeof ApiPublicSubmissionImagesIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -75,6 +83,7 @@ export interface FileRoutesByTo {
   '/submit': typeof SubmitRoute
   '/review': typeof AuthenticatedReviewRoute
   '/musicians/$slug': typeof MusiciansSlugRoute
+  '/api/public/submission-images/$id': typeof ApiPublicSubmissionImagesIdRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -86,6 +95,7 @@ export interface FileRoutesById {
   '/submit': typeof SubmitRoute
   '/_authenticated/review': typeof AuthenticatedReviewRoute
   '/musicians/$slug': typeof MusiciansSlugRoute
+  '/api/public/submission-images/$id': typeof ApiPublicSubmissionImagesIdRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -97,6 +107,7 @@ export interface FileRouteTypes {
     | '/submit'
     | '/review'
     | '/musicians/$slug'
+    | '/api/public/submission-images/$id'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -106,6 +117,7 @@ export interface FileRouteTypes {
     | '/submit'
     | '/review'
     | '/musicians/$slug'
+    | '/api/public/submission-images/$id'
   id:
     | '__root__'
     | '/'
@@ -116,6 +128,7 @@ export interface FileRouteTypes {
     | '/submit'
     | '/_authenticated/review'
     | '/musicians/$slug'
+    | '/api/public/submission-images/$id'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -126,6 +139,7 @@ export interface RootRouteChildren {
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SubmitRoute: typeof SubmitRoute
   MusiciansSlugRoute: typeof MusiciansSlugRoute
+  ApiPublicSubmissionImagesIdRoute: typeof ApiPublicSubmissionImagesIdRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -186,6 +200,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MusiciansSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/public/submission-images/$id': {
+      id: '/api/public/submission-images/$id'
+      path: '/api/public/submission-images/$id'
+      fullPath: '/api/public/submission-images/$id'
+      preLoaderRoute: typeof ApiPublicSubmissionImagesIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -208,6 +229,7 @@ const rootRouteChildren: RootRouteChildren = {
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SubmitRoute: SubmitRoute,
   MusiciansSlugRoute: MusiciansSlugRoute,
+  ApiPublicSubmissionImagesIdRoute: ApiPublicSubmissionImagesIdRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

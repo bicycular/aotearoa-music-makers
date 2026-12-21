@@ -3,7 +3,13 @@ import { z } from "zod";
 
 import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
 
-import { slugify, splitLocation, uniqueSlug } from "./review";
+import {
+  SUBMITTED_PHOTO_LICENSE,
+  slugify,
+  splitLocation,
+  submittedPhotoUrl,
+  uniqueSlug,
+} from "./review";
 
 const REVIEW_ERROR = "You need reviewer access to do that.";
 
@@ -71,7 +77,7 @@ export const approveSubmission = createServerFn({ method: "POST" })
 
     const { data: row, error: readError } = await context.supabase
       .from("musician_submissions")
-      .select("id, name, genre, location, bio, status")
+      .select("id, name, genre, location, bio, image_url, status")
       .eq("id", data.id)
       .maybeSingle();
     if (readError || !row) throw new Error("That submission is no longer here.");
@@ -83,6 +89,7 @@ export const approveSubmission = createServerFn({ method: "POST" })
     const slug = uniqueSlug(base, new Set((taken ?? []).map((entry) => entry.slug)));
 
     const { city, region } = splitLocation(row.location);
+    const imageUrl = submittedPhotoUrl(row.id, row.image_url);
     const { error: insertError } = await context.supabase.from("musicians").insert({
       name: row.name,
       slug,
@@ -90,6 +97,8 @@ export const approveSubmission = createServerFn({ method: "POST" })
       city,
       region,
       bio_short: row.bio,
+      image_url: imageUrl,
+      image_license: imageUrl ? SUBMITTED_PHOTO_LICENSE : null,
       active: true,
     });
     if (insertError) throw new Error("The listing could not be added. Please try again.");

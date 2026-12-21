@@ -10,24 +10,13 @@ import { ThemeToggle } from "./theme-toggle";
 const navLink =
   "rounded-full px-3 py-1.5 text-xs font-medium transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:text-sm";
 
-/**
- * The header's sign-in control, driven by the session so a successful sign-in
- * never leaves a stale "Sign in" behind.
- */
-function SessionAffordance() {
+/** Review controls stay in the header for the signed-in site owner. */
+function ReviewerSessionControls() {
   const { user, ready } = useSession();
   const navigate = useNavigate();
   const queryClient = useQueryClient();
 
-  if (!ready) return null;
-
-  if (!user) {
-    return (
-      <Link to="/auth" className={navLink} activeProps={{ className: "bg-accent text-accent-foreground" }}>
-        Sign in
-      </Link>
-    );
-  }
+  if (!ready || !user) return null;
 
   async function signOut() {
     await queryClient.cancelQueries();
@@ -96,11 +85,26 @@ export function SiteHeader() {
           >
             Submit
           </Link>
-          <SessionAffordance />
+          <ReviewerSessionControls />
           <ThemeToggle />
         </nav>
       </div>
     </header>
+  );
+}
+
+/** Visitors use Google or Lovable to sign in; there is no public sign-up. */
+function FooterSignIn() {
+  const { user, ready } = useSession();
+  if (!ready || user) return null;
+
+  return (
+    <Link
+      to="/auth"
+      className="inline-flex w-fit items-center justify-center rounded-full border-2 border-foreground px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+    >
+      Sign in
+    </Link>
   );
 }
 
@@ -114,18 +118,21 @@ export function SiteFooter() {
           </span>
           <span className="mt-1 block">A directory of musicians from Aotearoa New Zealand.</span>
         </p>
-        <p className="max-w-xs leading-relaxed sm:text-right">
-          Listings start from{" "}
-          <a
-            href="https://en.wikipedia.org/wiki/List_of_New_Zealand_musicians"
-            target="_blank"
-            rel="noreferrer"
-            className="underline decoration-border underline-offset-4 transition-colors hover:text-foreground hover:decoration-primary"
-          >
-            Wikipedia
-          </a>{" "}
-          (CC BY-SA 4.0).
-        </p>
+        <div className="flex max-w-xs flex-col items-start gap-5 sm:items-end">
+          <p className="leading-relaxed sm:text-right">
+            Listings start from{" "}
+            <a
+              href="https://en.wikipedia.org/wiki/List_of_New_Zealand_musicians"
+              target="_blank"
+              rel="noreferrer"
+              className="underline decoration-border underline-offset-4 transition-colors hover:text-foreground hover:decoration-primary"
+            >
+              Wikipedia
+            </a>{" "}
+            (CC BY-SA 4.0).
+          </p>
+          <FooterSignIn />
+        </div>
       </div>
     </footer>
   );

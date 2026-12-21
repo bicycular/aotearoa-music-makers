@@ -33,3 +33,13 @@ export function splitLocation(location: string | null): {
   const trimmedRegion = rest.join(",").trim();
   return { city: trimmedCity || null, region: trimmedRegion || null };
 }
+
+export const SUBMITTED_PHOTO_LICENSE = "Submitted photo";
+
+/**
+ * A submitted photo becomes visible through this URL only after approval and
+ * publication. The original file stays in the private submission bucket.
+ */
+export function submittedPhotoUrl(submissionId: string, imagePath: string | null): string | null {
+  return imagePath ? `/api/public/submission-images/${submissionId}` : null;
+}
