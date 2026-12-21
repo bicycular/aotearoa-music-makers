@@ -14,6 +14,7 @@ import {
   placeOf,
   type MusicianListItem,
 } from "@/lib/musicians";
+import { canonicalLinks } from "@/lib/seo";
 
 const TITLE = "Musicians NZ — the A–Z directory of New Zealand musicians";
 const DESCRIPTION =
@@ -31,6 +32,7 @@ export const Route = createFileRoute("/")({
     ]);
   },
   head: () => ({
+    links: canonicalLinks("/"),
     meta: [
       { title: TITLE },
       { name: "description", content: DESCRIPTION },

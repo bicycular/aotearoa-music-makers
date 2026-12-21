@@ -13,6 +13,7 @@ import {
   submitListing,
 } from "@/lib/submissions";
 import { notifyOfSubmission } from "@/lib/submissions.functions";
+import { canonicalLinks } from "@/lib/seo";
 
 const TITLE = "Submit a listing | Musicians NZ";
 const DESCRIPTION =
@@ -20,6 +21,7 @@ const DESCRIPTION =
 
 export const Route = createFileRoute("/submit")({
   head: () => ({
+    links: canonicalLinks("/submit"),
     meta: [
       { title: TITLE },
       { name: "description", content: DESCRIPTION },

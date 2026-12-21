@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { MagazinePortrait } from "@/components/magazine-portrait";
 import { ListingNotFound, RouteError } from "@/components/route-states";
 import { musicianQuery, placeOf, type Musician } from "@/lib/musicians";
+import { buildMusicianHead, buildPortraitAlt } from "@/lib/seo";
 
 type MusicianWithOptionalImage = Musician & {
   image_url?: string | null;
@@ -20,19 +21,13 @@ export const Route = createFileRoute("/musicians/$slug")({
         meta: [{ title: "Listing — Musicians NZ" }, { name: "robots", content: "noindex" }],
       };
     }
-    const title = `${loaderData.name} — Musicians NZ`;
-    const description =
-      loaderData.bio_short?.trim() ||
-      `${loaderData.name} in Musicians NZ, the directory of musicians from Aotearoa New Zealand.`;
-    return {
-      meta: [
-        { title },
-        { name: "description", content: description },
-        { property: "og:title", content: title },
-        { property: "og:description", content: description },
-        { property: "og:type", content: "profile" },
-        { name: "twitter:card", content: "summary" },
-      ],
+    // Meta description, Open Graph/Twitter tags, canonical URL and schema.org JSON-LD.
+    const head = buildMusicianHead(loaderData);
+    // The router renders { "script:ld+json": {...} } meta entries as
+    // <script type="application/ld+json">, but its head() type only lists HTML meta attributes.
+    return head as unknown as {
+      meta: Array<{ name: string; content: string }>;
+      links: typeof head.links;
     };
   },
   component: MusicianPage,
@@ -139,7 +134,7 @@ function MusicianPage() {
             <div className="pt-2">
               <MagazinePortrait
                 imageUrl={portraitUrl}
-                alt={`${musician.name} portrait`}
+                alt={buildPortraitAlt(musician)}
                 license={musician.image_license}
                 sourceUrl={portraitSourceUrl}
                 caption={musician.name}

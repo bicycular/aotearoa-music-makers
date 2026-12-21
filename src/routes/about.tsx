@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import portrait from "@/assets/iain-mackay-portrait.png.asset.json";
 import seatedPortrait from "@/assets/iain-mackay-seated.png.asset.json";
+import { canonicalLinks } from "@/lib/seo";
 
 const TITLE = "About | Musicians NZ";
 const DESCRIPTION =
@@ -8,6 +9,7 @@ const DESCRIPTION =
 
 export const Route = createFileRoute("/about")({
   head: () => ({
+    links: canonicalLinks("/about"),
     meta: [
       { title: TITLE },
       { name: "description", content: DESCRIPTION },

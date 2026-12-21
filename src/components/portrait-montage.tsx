@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { selectMontage, type MusicianPortrait } from "@/lib/musicians";
 import { sourceLabel } from "./magazine-portrait";
+import { buildPortraitAlt } from "@/lib/seo";
 
 export function PortraitMontage({ portraits }: { portraits: MusicianPortrait[] }) {
   const [selection, setSelection] = useState<MusicianPortrait[] | null>(null);
@@ -27,7 +28,7 @@ export function PortraitMontage({ portraits }: { portraits: MusicianPortrait[] }
         {selection?.map((portrait, index) => (
           <Link key={portrait.slug} to="/musicians/$slug" params={{ slug: portrait.slug }}
             aria-label={`Explore ${portrait.name}`} className="portrait-montage__tile group">
-            <img src={portrait.image_url ?? ""} alt={portrait.name} width={480} height={480}
+            <img src={portrait.image_url ?? ""} alt={buildPortraitAlt(portrait)} width={480} height={480}
               fetchPriority={index === 0 ? "high" : "auto"} decoding="async" />
             <span className="portrait-montage__name">{portrait.name}</span>
           </Link>
