@@ -84,7 +84,9 @@ function Directory() {
   return (
     <div className="mx-auto max-w-6xl px-5 sm:px-8">
       <section className="pb-10 pt-12 sm:pb-16 sm:pt-20">
-        <div className="flex flex-wrap items-center gap-3">
+        <PortraitMontage portraits={portraits} />
+
+        <div className="mt-9 flex flex-wrap items-center gap-3">
           <p className="inline-flex items-center gap-2 rounded-full bg-accent px-3 py-1.5 font-mono text-[0.65rem] font-medium uppercase tracking-[0.16em] text-accent-foreground">
             <span className="size-1.5 rounded-full bg-accent-foreground" aria-hidden />
             Aotearoa New Zealand
@@ -103,8 +105,6 @@ function Directory() {
           A plain, searchable directory of the bands, singers, composers and players who make music
           in Aotearoa.
         </p>
-
-        <PortraitMontage portraits={portraits} />
 
         <div className="relative mt-9 max-w-2xl">
           <Search
