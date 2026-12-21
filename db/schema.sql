@@ -117,6 +117,7 @@ CREATE TABLE public.musician_submissions (
 CREATE INDEX musician_submissions_status_created_idx
   ON public.musician_submissions (status, created_at DESC);
 
+REVOKE ALL ON public.musician_submissions FROM anon;
 GRANT INSERT ON public.musician_submissions TO anon;
 GRANT SELECT, INSERT, UPDATE, DELETE ON public.musician_submissions TO authenticated;
 GRANT ALL ON public.musician_submissions TO service_role;
