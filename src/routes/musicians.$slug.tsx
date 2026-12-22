@@ -2,9 +2,11 @@ import { useSuspenseQuery } from "@tanstack/react-query";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 
+import { LyricPullQuote } from "@/components/lyric-pull-quote";
 import { MagazinePortrait } from "@/components/magazine-portrait";
 import { ListingNotFound, RouteError } from "@/components/route-states";
 import { musicianQuery, placeOf, type Musician } from "@/lib/musicians";
+import { getFeaturedLyric } from "@/lib/featured-lyrics";
 import { buildMusicianHead, buildPortraitAlt } from "@/lib/seo";
 
 type MusicianWithOptionalImage = Musician & {
@@ -71,6 +73,7 @@ function MusicianPage() {
   const links = linksOf(musician);
   const place = placeOf(musician);
   const portraitUrl = safeUrl(musician.image_url, true);
+  const featuredLyric = getFeaturedLyric(musician.slug);
   const portraitSourceUrl = safeUrl(musician.image_source_url);
   const facts = [
     { label: "Genre", value: musician.genre?.trim() || null },
@@ -116,6 +119,10 @@ function MusicianPage() {
               {links.length > 0 ? " The links on this page are the best place to read more." : ""}
             </p>
           )}
+
+          {featuredLyric ? (
+            <LyricPullQuote lyric={featuredLyric} artistName={musician.name} />
+          ) : null}
 
           <dl className="mt-10 grid max-w-prose grid-cols-[7rem_minmax(0,1fr)] gap-y-3 rounded-xl border border-border bg-card p-5 text-sm">
             {facts.map((fact) => (
